@@ -1,0 +1,251 @@
+Customer_ID,Age,Gender,Annual_Income_USD,Spending_Score_1to100,Preferred_Category,Membership_Status,Last_Purchase_Amount_USD
+CUST-1039,43,Female,60586.0,64,Electronics,Standard,504.24
+CUST-1029,20,Female,36015.0,22,Electronics,Standard,217.69
+CUST-1015,36,Male,69002.0,60,Home & Kitchen,Premium,487.4
+CUST-1043,37,Male,140594.0,64,Home & Kitchen,Standard,704.74
+CUST-1008,49,,30254.0,93,Sports,Premium,618.7
+CUST-1021,24,Female,41144.0,72,Electronics,Standard,503.2
+CUST-1039,69,Female,48214.0,11,Sports,Standard,202.38
+CUST-1019,58,Female,129654.0,14,Home & Kitchen,Premium,382.31
+CUST-1023,50,Female,104719.0,60,Home & Kitchen,Premium,574.78
+CUST-1011,57,Female,95774.0,30,Electronics,Standard,365.98
+CUST-1011,56,Female,30090.0,35,Beauty,Standard,278.75
+CUST-1024,35,Male,35637.0,85,Clothing,Premium,504.56
+CUST-1036,57,Male,46415.0,37,Home & Kitchen,Standard,337.81
+CUST-1040,18,Female,48071.0,5,Home & Kitchen,Standard,187.32
+CUST-1024,28,Female,82243.0,83,Beauty,Standard,617.41
+CUST-1003,45,Male,134951.0,78,Beauty,Premium,749.25
+CUST-1022,42,Female,132215.0,26,Sports,Standard,413.79
+CUST-1002,67,Male,65240.0,62,Sports,Standard,453.87
+CUST-1024,40,Male,,4,Clothing,Standard,291.23
+CUST-1044,48,,125570.0,89,Clothing,Premium,772.32
+CUST-1030,47,Female,57434.0,42,Electronics,Premium,416.97
+CUST-1038,59,Male,93724.0,89,Sports,Premium,670.98
+CUST-1002,52,Female,139359.0,18,Home & Kitchen,Standard,445.69
+CUST-1021,24,Male,99697.0,40,Sports,Premium,448.43
+CUST-1033,33,Male,52732.0,72,Home & Kitchen,Standard,511.15
+CUST-1012,43,Male,35314.0,39,Beauty,Standard,337.72
+CUST-1022,65,Female,47954.0,14,Sports,Premium,232.22
+CUST-1044,69,Male,81108.0,32,Beauty,Standard,332.81
+CUST-1025,66,Female,111044.0,51,Clothing,Standard,564.0
+CUST-1049,19,Male,111505.0,38,Clothing,Standard,497.51
+CUST-1027,18,Male,135195.0,97,Electronics,Standard,789.75
+CUST-1042,65,Female,127081.0,23,Sports,Standard,429.06
+CUST-1028,29,Non-binary,60668.0,63,Beauty,Premium,498.69
+CUST-1016,22,Male,47061.0,15,Home & Kitchen,Standard,225.64
+CUST-1015,54,Female,103252.0,97,Clothing,Standard,727.75
+CUST-1047,49,Female,63749.0,25,Clothing,Premium,285.71
+CUST-1044,26,Female,128680.0,17,Home & Kitchen,Standard,391.72
+CUST-1003,58,Female,40907.0,97,Beauty,Premium,646.13
+CUST-1037,52,Female,42777.0,66,Beauty,Premium,479.14
+CUST-1007,36,,117229.0,78,Sports,Premium,665.19
+CUST-1021,65,Female,75745.0,53,Sports,Standard,485.78
+CUST-1009,33,Female,132464.0,51,Electronics,Standard,498.71
+CUST-1039,20,Male,115865.0,39,Clothing,Premium,505.45
+CUST-1018,37,Female,136428.0,51,Sports,Standard,534.36
+CUST-1004,41,Male,105818.0,70,Beauty,Premium,602.57
+CUST-1025,50,Female,47624.0,6,Home & Kitchen,Standard,147.26
+CUST-1014,41,Female,47321.0,67,Beauty,Standard,447.27
+CUST-1009,69,Male,34488.0,7,Clothing,Standard,183.0
+CUST-1026,28,Male,46574.0,51,Beauty,Standard,386.46
+CUST-1002,66,Male,29240.0,72,Electronics,Standard,477.14
+CUST-1020,25,Male,67221.0,42,Clothing,Standard,393.27
+CUST-1028,53,Male,34478.0,64,Home & Kitchen,Standard,450.88
+CUST-1047,55,Female,79645.0,15,Electronics,Premium,286.21
+CUST-1007,57,Female,134698.0,29,Clothing,Standard,432.32
+CUST-1044,37,Male,43262.0,33,Home & Kitchen,Standard,326.43
+CUST-1008,52,Male,142831.0,94,Electronics,Premium,793.32
+CUST-1047,65,Non-binary,76796.0,27,Electronics,Standard,299.68
+CUST-1035,42,Female,28432.0,36,Clothing,Standard,276.16
+CUST-1014,52,Female,119257.0,29,Sports,Premium,471.03
+CUST-1017,42,Male,88291.0,38,Electronics,Premium,437.84
+CUST-1036,46,Female,103104.0,57,Electronics,Standard,532.49
+CUST-1040,35,Male,83399.0,97,Home & Kitchen,Premium,693.07
+CUST-1004,63,Male,103714.0,27,Beauty,Standard,384.39
+CUST-1002,35,Female,74428.0,55,Clothing,Standard,525.77
+CUST-1006,19,Male,,33,Clothing,Standard,448.01
+CUST-1042,52,Male,24302.0,68,Sports,Standard,449.36
+CUST-1004,33,Female,106558.0,86,Sports,Standard,718.87
+CUST-1029,58,Male,24055.0,66,Clothing,Premium,434.08
+CUST-1018,53,Female,135317.0,10,Sports,Standard,364.16
+CUST-1026,50,Male,32717.0,5,Home & Kitchen,Standard,135.53
+CUST-1044,21,Female,52699.0,74,Clothing,Premium,523.61
+CUST-1034,50,Male,97686.0,97,Sports,Standard,729.44
+CUST-1010,31,Female,91661.0,38,Clothing,Standard,441.51
+CUST-1036,38,Female,68247.0,13,Beauty,Standard,252.79
+CUST-1014,65,Male,138049.0,31,Electronics,Standard,499.41
+CUST-1031,37,Female,40748.0,47,Clothing,Standard,364.48
+CUST-1048,25,Female,129113.0,100,Electronics,Standard,810.19
+CUST-1015,24,Male,28621.0,88,Sports,Standard,497.29
+CUST-1008,20,Male,39034.0,52,Electronics,Standard,410.98
+CUST-1014,34,Male,135927.0,56,Clothing,Standard,610.52
+CUST-1023,50,Male,29126.0,15,Beauty,Standard,208.2
+CUST-1040,65,Female,29122.0,29,Sports,Standard,180.84
+CUST-1021,29,Female,42030.0,8,Clothing,Standard,226.27
+CUST-1016,68,Female,106838.0,5,Sports,Standard,285.19
+CUST-1045,39,Male,108717.0,29,Home & Kitchen,Standard,440.14
+CUST-1018,39,Male,79658.0,47,Electronics,Premium,418.32
+CUST-1047,63,Male,62638.0,68,Home & Kitchen,Standard,530.6
+CUST-1024,47,Male,91067.0,76,Clothing,Premium,585.8
+CUST-1026,55,Female,130476.0,45,Beauty,Standard,520.36
+CUST-1025,55,Female,142033.0,2,Sports,Standard,391.92
+CUST-1045,62,Female,129977.0,27,Electronics,Premium,440.19
+CUST-1041,68,Male,112869.0,95,Sports,Standard,756.17
+CUST-1029,25,Female,129186.0,36,Clothing,Standard,510.12
+CUST-1015,44,Male,58674.0,36,Sports,Standard,359.74
+CUST-1045,44,Female,59854.0,26,Electronics,Premium,303.47
+CUST-1001,51,Female,70271.0,43,Clothing,Premium,414.67
+CUST-1025,38,Female,97688.0,27,Sports,Standard,440.46
+CUST-1007,47,Male,62518.0,69,Beauty,Standard,518.6
+CUST-1009,50,Male,135076.0,20,Clothing,Standard,425.18
+CUST-1024,45,Female,34267.0,11,Clothing,Standard,199.8
+CUST-1001,64,Female,114825.0,74,Beauty,Standard,677.29
+CUST-1044,50,Male,25062.0,38,Home & Kitchen,Standard,319.8
+CUST-1008,22,Female,140664.0,6,Electronics,Standard,377.3
+CUST-1024,65,Male,74448.0,72,Home & Kitchen,Premium,530.32
+CUST-1011,36,Male,119462.0,23,Sports,Standard,444.76
+CUST-1017,21,Female,30229.0,47,Beauty,Standard,316.8
+CUST-1008,52,Female,80793.0,90,Home & Kitchen,Standard,669.15
+CUST-1035,66,Non-binary,138813.0,46,Clothing,Standard,538.77
+CUST-1035,34,Female,71915.0,12,Sports,Standard,252.23
+CUST-1033,61,Female,28632.0,90,Sports,Standard,565.48
+CUST-1005,45,Male,128592.0,13,Home & Kitchen,Standard,380.22
+CUST-1042,47,Male,,62,Home & Kitchen,Standard,425.74
+CUST-1039,46,Non-binary,133779.0,82,Beauty,Standard,767.9
+CUST-1041,63,Male,30168.0,89,Electronics,Premium,566.67
+CUST-1028,23,Female,,97,Home & Kitchen,Premium,793.09
+CUST-1007,52,Female,31561.0,60,Home & Kitchen,Standard,437.22
+CUST-1009,58,Male,97794.0,43,Clothing,Premium,490.32
+CUST-1008,54,Male,106152.0,76,Sports,Standard,611.61
+CUST-1012,41,Female,50734.0,100,Electronics,Premium,666.4
+CUST-1034,46,Male,30371.0,68,Clothing,Standard,468.27
+CUST-1033,66,Female,,5,Beauty,Standard,353.35
+CUST-1048,63,Female,50069.0,37,Beauty,Standard,369.53
+CUST-1023,48,Female,103905.0,72,Home & Kitchen,Standard,614.06
+CUST-1024,52,Female,36910.0,92,Home & Kitchen,Standard,586.96
+CUST-1037,50,Female,97479.0,31,Beauty,Standard,395.63
+CUST-1035,69,Female,101735.0,9,Home & Kitchen,Standard,298.86
+CUST-1044,38,Female,105264.0,51,Electronics,Standard,488.12
+CUST-1040,49,Male,47275.0,29,Home & Kitchen,Premium,253.55
+CUST-1022,40,Male,96274.0,78,Sports,Premium,672.41
+CUST-1027,50,Male,105449.0,40,Home & Kitchen,Standard,439.72
+CUST-1035,20,Non-binary,124776.0,41,Clothing,Standard,479.77
+CUST-1001,35,Female,84004.0,86,Electronics,Standard,594.17
+CUST-1035,42,Female,86981.0,11,Clothing,Standard,262.99
+CUST-1037,59,Male,108659.0,23,Clothing,Standard,349.24
+CUST-1047,48,Female,78553.0,1,Sports,Standard,253.16
+CUST-1014,20,Non-binary,72447.0,46,Electronics,Standard,450.14
+CUST-1003,57,Female,58529.0,21,Electronics,Standard,254.85
+CUST-1001,63,Non-binary,99703.0,90,Electronics,Premium,755.72
+CUST-1005,41,Female,100090.0,36,Electronics,Premium,454.72
+CUST-1026,67,Male,41260.0,54,Electronics,Standard,394.4
+CUST-1014,49,Male,136581.0,87,Sports,Standard,695.68
+CUST-1039,64,Non-binary,27812.0,57,Home & Kitchen,Premium,447.9
+CUST-1027,39,Female,52024.0,1,Clothing,Standard,124.31
+CUST-1009,40,Male,82656.0,63,Electronics,Standard,489.18
+CUST-1015,19,Non-binary,140148.0,54,Home & Kitchen,Standard,625.86
+CUST-1015,44,Male,51285.0,55,Home & Kitchen,Premium,488.56
+CUST-1026,59,Male,116436.0,40,Clothing,Standard,517.48
+CUST-1042,19,Male,140421.0,15,Sports,Standard,419.94
+CUST-1013,43,Female,,21,Beauty,Standard,221.08
+CUST-1032,34,Male,95158.0,47,Beauty,Standard,496.65
+CUST-1039,57,Male,96303.0,73,Home & Kitchen,Premium,626.58
+CUST-1049,50,Male,51139.0,53,Clothing,Standard,424.31
+CUST-1032,26,Female,101149.0,9,Beauty,Standard,299.9
+CUST-1004,60,Female,80138.0,74,Home & Kitchen,Premium,578.71
+CUST-1030,65,Male,142205.0,52,Sports,Standard,575.56
+CUST-1037,56,Male,100125.0,57,Beauty,Standard,528.23
+CUST-1023,46,Female,37918.0,26,Home & Kitchen,Standard,213.51
+CUST-1039,59,Male,109655.0,41,Home & Kitchen,Premium,471.85
+CUST-1045,43,Female,51446.0,35,Electronics,Premium,303.18
+CUST-1015,52,Female,37046.0,63,Sports,Premium,411.5
+CUST-1043,67,Female,48818.0,25,Electronics,Standard,277.13
+CUST-1029,42,Female,124894.0,90,Clothing,Premium,784.59
+CUST-1036,41,Male,139751.0,75,Electronics,Standard,727.46
+CUST-1013,30,Female,28324.0,38,Electronics,Standard,257.39
+CUST-1032,24,Non-binary,100323.0,2,Beauty,Standard,235.91
+CUST-1007,53,Non-binary,33111.0,7,Home & Kitchen,Standard,174.74
+CUST-1022,62,Male,62110.0,82,Sports,Standard,559.66
+CUST-1028,37,Male,,91,Electronics,Standard,580.16
+CUST-1002,18,Female,65427.0,34,Sports,Standard,364.61
+CUST-1042,25,Male,103579.0,91,Electronics,Standard,687.95
+CUST-1045,63,Male,52746.0,17,Clothing,Standard,243.13
+CUST-1006,33,Female,111886.0,43,Electronics,Standard,455.42
+CUST-1028,31,Male,131141.0,59,Beauty,Premium,592.25
+CUST-1028,29,Male,24117.0,51,Home & Kitchen,Premium,361.23
+CUST-1044,68,Male,136221.0,54,Clothing,Standard,552.62
+CUST-1044,40,Male,108471.0,24,Electronics,Standard,397.95
+CUST-1020,32,Male,136613.0,25,Sports,Standard,447.74
+CUST-1030,45,Female,37234.0,71,Clothing,Premium,493.28
+CUST-1011,51,Male,127864.0,52,Clothing,Premium,571.33
+CUST-1028,19,Male,77441.0,70,Electronics,Premium,588.99
+CUST-1025,49,Female,24846.0,88,Clothing,Standard,542.82
+CUST-1039,40,Female,,33,Sports,Standard,274.17
+CUST-1033,39,Female,103239.0,49,Clothing,Premium,504.54
+CUST-1001,68,Male,137689.0,29,Sports,Standard,483.96
+CUST-1027,42,Non-binary,70514.0,63,Electronics,Premium,507.25
+CUST-1013,39,Female,112236.0,22,Home & Kitchen,Standard,385.49
+CUST-1041,39,Male,121579.0,26,Clothing,Standard,405.61
+CUST-1003,66,Female,30469.0,28,Home & Kitchen,Standard,234.37
+CUST-1039,69,Non-binary,54105.0,85,Sports,Premium,548.14
+CUST-1006,59,Male,66101.0,49,Clothing,Standard,470.94
+CUST-1008,23,Male,88323.0,71,Beauty,Premium,550.55
+CUST-1027,32,Female,115922.0,81,Home & Kitchen,Premium,669.52
+CUST-1009,60,Female,82067.0,84,Clothing,Premium,616.17
+CUST-1037,54,Female,73376.0,49,Home & Kitchen,Standard,464.13
+CUST-1033,50,Female,69587.0,20,Clothing,Standard,281.8
+CUST-1042,25,Male,60976.0,86,Electronics,Premium,633.15
+CUST-1044,61,Male,128587.0,92,Home & Kitchen,Standard,750.34
+CUST-1024,61,Non-binary,91584.0,63,Beauty,Standard,555.14
+CUST-1015,22,Non-binary,128537.0,61,Beauty,Standard,591.19
+CUST-1032,56,Male,102477.0,49,Sports,Premium,553.58
+CUST-1032,21,Male,134911.0,71,Clothing,Premium,645.13
+CUST-1024,23,Male,66533.0,1,Home & Kitchen,Standard,195.81
+CUST-1041,62,Male,25828.0,96,Sports,Premium,597.5
+CUST-1049,49,Female,25917.0,13,Home & Kitchen,Standard,177.18
+CUST-1049,69,Female,44618.0,94,Clothing,Premium,604.6
+CUST-1012,47,Female,56254.0,87,Beauty,Premium,594.26
+CUST-1039,64,Male,129292.0,51,Electronics,Standard,564.68
+CUST-1002,52,Male,140714.0,56,Beauty,Standard,607.75
+CUST-1003,57,Female,71362.0,83,Sports,Premium,631.82
+CUST-1049,69,Male,44128.0,62,Electronics,Premium,503.52
+CUST-1037,33,Male,135281.0,32,Sports,Standard,466.62
+CUST-1049,30,Female,83383.0,30,Clothing,Standard,332.52
+CUST-1017,67,Female,89545.0,29,Electronics,Premium,371.88
+CUST-1049,59,Male,106180.0,49,Sports,Standard,571.85
+CUST-1002,47,Male,111958.0,45,Clothing,Premium,478.82
+CUST-1002,36,Male,33865.0,93,Beauty,Premium,623.71
+CUST-1028,34,Male,26219.0,30,Clothing,Standard,294.38
+CUST-1023,36,Male,63809.0,16,Home & Kitchen,Standard,243.78
+CUST-1037,45,Male,140748.0,40,Clothing,Standard,545.72
+CUST-1032,43,Male,29287.0,19,Clothing,Standard,244.28
+CUST-1033,54,Male,58387.0,18,Home & Kitchen,Standard,247.3
+CUST-1001,43,Female,32512.0,1,Sports,Standard,114.93
+CUST-1019,40,Female,25342.0,78,Sports,Premium,476.14
+CUST-1002,26,Female,87076.0,47,Clothing,Premium,433.78
+CUST-1044,29,Male,132872.0,66,Home & Kitchen,Standard,629.51
+CUST-1026,18,Male,43216.0,92,Home & Kitchen,Standard,565.83
+CUST-1032,18,Male,141512.0,94,Beauty,Premium,803.88
+CUST-1006,64,Female,140682.0,38,Sports,Standard,502.11
+CUST-1032,51,Female,117070.0,51,Electronics,Premium,544.98
+CUST-1004,49,Female,103767.0,63,Sports,Standard,533.64
+CUST-1011,65,Female,121829.0,4,Sports,Standard,321.93
+CUST-1017,42,Male,50614.0,1,Beauty,Standard,177.07
+CUST-1038,57,Female,60258.0,8,Electronics,Standard,160.67
+CUST-1024,62,Female,117789.0,29,Beauty,Standard,439.93
+CUST-1005,18,Male,66078.0,55,Electronics,Premium,487.85
+CUST-1034,33,Female,130288.0,3,Clothing,Standard,295.33
+CUST-1006,56,Male,107524.0,32,Electronics,Premium,466.86
+CUST-1022,22,Male,120573.0,10,Beauty,Standard,351.62
+CUST-1011,39,Female,36219.0,74,Sports,Standard,474.81
+CUST-1048,46,Male,24235.0,83,Electronics,Standard,512.08
+CUST-1016,20,Male,66929.0,34,Electronics,Standard,367.82
+CUST-1033,29,Male,91444.0,97,Home & Kitchen,Premium,719.79
+CUST-1009,43,Female,32567.0,87,Sports,Premium,563.6
+CUST-1006,33,Male,125834.0,55,Clothing,Standard,553.65
+CUST-1016,68,Female,94792.0,92,Beauty,Premium,703.82
+CUST-1029,54,Female,89441.0,32,Clothing,Premium,353.54
+CUST-1003,39,Female,108555.0,50,Sports,Premium,514.33
+CUST-1020,46,Non-binary,97698.0,7,Electronics,Standard,257.8
+CUST-1036,31,Female,141248.0,93,Electronics,Standard,779.11
+CUST-1019,45,,29415.0,8,Sports,Standard,179.73
