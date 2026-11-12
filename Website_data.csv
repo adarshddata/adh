@@ -1,0 +1,2501 @@
+Session_ID,User_ID,Date,Platform,Traffic_Source,Device_Type,Page_Views,Session_Duration_Sec,Is_Bounce,Added_To_Cart,Completed_Purchase,Cart_Value_USD,Cart_Status
+S10001,U2184,2026-08-01,Web,Social Media,Desktop,11,431,0,1,0,248.71,High Shipping Cost
+S10002,U2182,2026-08-01,App,Social Media,Mobile,6,249,0,0,0,0.0,N/A
+S10003,U1466,2026-08-01,App,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S10004,U1105,2026-08-01,Web,Email,Desktop,6,205,0,1,0,41.91,Payment Declined
+S10005,U2195,2026-08-01,Web,Organic Search,Mobile,8,433,0,0,0,0.0,N/A
+S10006,U1983,2026-08-01,Web,Organic Search,Desktop,10,307,0,0,0,0.0,N/A
+S10007,U1349,2026-08-01,Web,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S10008,U2073,2026-08-01,App,Paid Search,Mobile,7,492,0,0,0,0.0,N/A
+S10009,U1778,2026-08-01,Web,Social Media,Desktop,1,21,1,0,0,0.0,N/A
+S10010,U1302,2026-08-01,App,Email,Mobile,6,333,0,1,1,283.07,Completed
+S10011,U1496,2026-08-01,Web,Organic Search,Desktop,2,107,0,0,0,0.0,N/A
+S10012,U1064,2026-08-01,App,Email,Mobile,11,942,0,1,1,215.43,Completed
+S10013,U2172,2026-08-01,App,Paid Search,Mobile,3,127,0,1,1,55.45,Completed
+S10014,U1225,2026-08-01,Web,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S10015,U1390,2026-08-01,Web,Direct,Desktop,1,23,1,0,0,0.0,N/A
+S10016,U1038,2026-08-01,Web,Email,Desktop,3,110,0,1,0,155.44,High Shipping Cost
+S10017,U1903,2026-08-01,Web,Organic Search,Desktop,9,538,0,0,0,0.0,N/A
+S10018,U1642,2026-08-01,Web,Paid Search,Desktop,11,602,0,1,0,75.51,Just Browsing
+S10019,U1857,2026-08-01,Web,Direct,Mobile,1,20,1,0,0,0.0,N/A
+S10020,U1310,2026-08-02,Web,Direct,Mobile,1,22,1,0,0,0.0,N/A
+S10021,U1845,2026-08-02,Web,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S10022,U1417,2026-08-02,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S10023,U1840,2026-08-02,Web,Organic Search,Tablet,6,353,0,0,0,0.0,N/A
+S10024,U2027,2026-08-02,Web,Paid Search,Mobile,3,231,0,0,0,0.0,N/A
+S10025,U1965,2026-08-02,Web,Social Media,Mobile,1,23,1,0,0,0.0,N/A
+S10026,U1127,2026-08-02,App,Organic Search,Mobile,3,270,0,1,0,352.99,Checkout Friction
+S10027,U1282,2026-08-02,Web,Organic Search,Desktop,8,652,0,0,0,0.0,N/A
+S10028,U2062,2026-08-02,Web,Email,Desktop,4,166,0,0,0,0.0,N/A
+S10029,U1424,2026-08-02,Web,Organic Search,Mobile,13,441,0,1,0,77.22,Payment Declined
+S10030,U2148,2026-08-02,Web,Referral,Desktop,4,259,0,0,0,0.0,N/A
+S10031,U1665,2026-08-02,Web,Direct,Desktop,6,261,0,0,0,0.0,N/A
+S10032,U1979,2026-08-02,Web,Social Media,Mobile,3,259,0,0,0,0.0,N/A
+S10033,U2076,2026-08-02,Web,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S10034,U1771,2026-08-02,App,Organic Search,Mobile,9,631,0,0,0,0.0,N/A
+S10035,U1642,2026-08-02,App,Direct,Mobile,11,881,0,0,0,0.0,N/A
+S10036,U1354,2026-08-03,App,Social Media,Mobile,1,5,1,0,0,0.0,N/A
+S10037,U1941,2026-08-03,Web,Social Media,Mobile,9,512,0,0,0,0.0,N/A
+S10038,U2091,2026-08-03,Web,Organic Search,Tablet,6,483,0,1,1,342.83,Completed
+S10039,U1701,2026-08-03,App,Social Media,Mobile,8,519,0,1,1,125.53,Completed
+S10040,U2118,2026-08-03,Web,Social Media,Mobile,2,73,0,0,0,0.0,N/A
+S10041,U1725,2026-08-03,Web,Direct,Mobile,13,595,0,1,0,318.74,Just Browsing
+S10042,U1541,2026-08-03,Web,Social Media,Mobile,1,20,1,0,0,0.0,N/A
+S10043,U1991,2026-08-03,Web,Social Media,Desktop,1,24,1,0,0,0.0,N/A
+S10044,U1393,2026-08-03,App,Direct,Mobile,1,14,1,0,0,0.0,N/A
+S10045,U1504,2026-08-03,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S10046,U1571,2026-08-03,App,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S10047,U2142,2026-08-03,Web,Organic Search,Desktop,8,387,0,1,0,169.43,Checkout Friction
+S10048,U1611,2026-08-03,Web,Paid Search,Mobile,15,1168,0,1,0,334.6,Just Browsing
+S10049,U1460,2026-08-03,Web,Paid Search,Desktop,7,470,0,1,0,146.13,High Shipping Cost
+S10050,U1609,2026-08-03,Web,Organic Search,Desktop,7,532,0,0,0,0.0,N/A
+S10051,U1591,2026-08-03,App,Paid Search,Mobile,5,384,0,0,0,0.0,N/A
+S10052,U1424,2026-08-03,App,Organic Search,Mobile,4,151,0,1,0,183.22,Price Comparison
+S10053,U2001,2026-08-03,App,Social Media,Mobile,8,580,0,1,0,406.01,Payment Declined
+S10054,U1649,2026-08-03,App,Email,Mobile,1,8,1,0,0,0.0,N/A
+S10055,U1982,2026-08-04,Web,Organic Search,Desktop,7,488,0,1,0,128.92,High Shipping Cost
+S10056,U1714,2026-08-04,App,Email,Mobile,3,237,0,0,0,0.0,N/A
+S10057,U2147,2026-08-04,Web,Paid Search,Desktop,3,231,0,1,0,405.59,High Shipping Cost
+S10058,U1560,2026-08-04,Web,Organic Search,Desktop,4,189,0,0,0,0.0,N/A
+S10059,U1589,2026-08-04,Web,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10060,U1249,2026-08-04,Web,Paid Search,Desktop,6,381,0,1,0,334.66,Checkout Friction
+S10061,U2174,2026-08-04,Web,Social Media,Mobile,7,478,0,0,0,0.0,N/A
+S10062,U2112,2026-08-04,Web,Direct,Mobile,1,24,1,0,0,0.0,N/A
+S10063,U1777,2026-08-04,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S10064,U1808,2026-08-04,Web,Organic Search,Desktop,1,12,1,0,0,0.0,N/A
+S10065,U1706,2026-08-04,Web,Paid Search,Mobile,6,322,0,0,0,0.0,N/A
+S10066,U1299,2026-08-04,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S10067,U1594,2026-08-04,Web,Organic Search,Desktop,15,500,0,0,0,0.0,N/A
+S10068,U1086,2026-08-04,App,Organic Search,Mobile,9,607,0,1,0,405.5,Checkout Friction
+S10069,U1589,2026-08-04,Web,Social Media,Mobile,5,224,0,0,0,0.0,N/A
+S10070,U1161,2026-08-04,App,Email,Mobile,5,226,0,1,0,67.05,Payment Declined
+S10071,U1709,2026-08-04,App,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S10072,U1905,2026-08-04,Web,Email,Mobile,6,295,0,0,0,0.0,N/A
+S10073,U1525,2026-08-04,Web,Paid Search,Desktop,6,457,0,0,0,0.0,N/A
+S10074,U1981,2026-08-04,App,Paid Search,Mobile,5,395,0,0,0,0.0,N/A
+S10075,U1438,2026-08-04,App,Organic Search,Tablet,4,250,0,0,0,0.0,N/A
+S10076,U1413,2026-08-04,App,Direct,Mobile,4,232,0,1,1,176.16,Completed
+S10077,U2103,2026-08-04,App,Referral,Mobile,1,26,1,0,0,0.0,N/A
+S10078,U1555,2026-08-04,Web,Direct,Desktop,1,14,1,0,0,0.0,N/A
+S10079,U2151,2026-08-04,Web,Paid Search,Desktop,4,226,0,0,0,0.0,N/A
+S10080,U1556,2026-08-04,Web,Direct,Desktop,3,138,0,1,1,182.58,Completed
+S10081,U1281,2026-08-04,App,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S10082,U1223,2026-08-04,App,Email,Mobile,8,485,0,1,0,378.25,Just Browsing
+S10083,U1490,2026-08-04,Web,Paid Search,Mobile,8,581,0,0,0,0.0,N/A
+S10084,U1496,2026-08-04,Web,Paid Search,Desktop,1,27,1,0,0,0.0,N/A
+S10085,U1103,2026-08-05,Web,Direct,Desktop,1,12,1,0,0,0.0,N/A
+S10086,U2087,2026-08-05,Web,Direct,Desktop,1,10,1,0,0,0.0,N/A
+S10087,U1462,2026-08-05,App,Organic Search,Mobile,16,1352,0,1,0,332.68,Payment Declined
+S10088,U1476,2026-08-05,App,Direct,Mobile,1,25,1,0,0,0.0,N/A
+S10089,U1107,2026-08-05,App,Organic Search,Mobile,5,169,0,0,0,0.0,N/A
+S10090,U1205,2026-08-05,Web,Direct,Desktop,2,130,0,1,1,379.76,Completed
+S10091,U1846,2026-08-05,Web,Social Media,Desktop,6,298,0,1,0,326.88,Payment Declined
+S10092,U1676,2026-08-05,App,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S10093,U1967,2026-08-05,App,Paid Search,Mobile,5,183,0,0,0,0.0,N/A
+S10094,U1205,2026-08-05,Web,Paid Search,Desktop,9,563,0,0,0,0.0,N/A
+S10095,U1281,2026-08-05,App,Organic Search,Mobile,6,434,0,0,0,0.0,N/A
+S10096,U1010,2026-08-05,Web,Social Media,Desktop,1,20,1,0,0,0.0,N/A
+S10097,U2127,2026-08-05,Web,Organic Search,Mobile,10,725,0,1,0,108.25,Just Browsing
+S10098,U1323,2026-08-05,Web,Paid Search,Desktop,1,23,1,0,0,0.0,N/A
+S10099,U1833,2026-08-05,Web,Organic Search,Desktop,17,717,0,1,1,131.42,Completed
+S10100,U1974,2026-08-05,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S10101,U1977,2026-08-05,Web,Direct,Desktop,8,355,0,0,0,0.0,N/A
+S10102,U1408,2026-08-05,App,Organic Search,Mobile,8,682,0,1,0,96.06,High Shipping Cost
+S10103,U1588,2026-08-05,Web,Social Media,Mobile,1,11,1,0,0,0.0,N/A
+S10104,U1657,2026-08-05,Web,Organic Search,Desktop,9,686,0,0,0,0.0,N/A
+S10105,U1584,2026-08-05,App,Organic Search,Mobile,8,681,0,1,1,341.01,Completed
+S10106,U1121,2026-08-06,Web,Paid Search,Desktop,3,86,0,0,0,0.0,N/A
+S10107,U1183,2026-08-06,Web,Organic Search,Desktop,1,24,1,0,0,0.0,N/A
+S10108,U2175,2026-08-06,App,Organic Search,Mobile,13,993,0,0,0,0.0,N/A
+S10109,U1475,2026-08-06,Web,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S10110,U2095,2026-08-06,Web,Organic Search,Tablet,4,142,0,1,0,89.52,Price Comparison
+S10111,U1076,2026-08-06,Web,Social Media,Tablet,1,24,1,0,0,0.0,N/A
+S10112,U1358,2026-08-06,Web,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S10113,U1855,2026-08-06,App,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S10114,U1360,2026-08-06,App,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S10115,U1074,2026-08-06,App,Organic Search,Mobile,8,375,0,1,1,72.89,Completed
+S10116,U1813,2026-08-06,App,Organic Search,Mobile,11,483,0,0,0,0.0,N/A
+S10117,U2014,2026-08-06,App,Paid Search,Mobile,6,249,0,1,0,290.91,Checkout Friction
+S10118,U1381,2026-08-06,Web,Organic Search,Desktop,5,184,0,0,0,0.0,N/A
+S10119,U1592,2026-08-06,App,Social Media,Mobile,1,8,1,0,0,0.0,N/A
+S10120,U1076,2026-08-06,Web,Organic Search,Desktop,6,426,0,0,0,0.0,N/A
+S10121,U1018,2026-08-06,App,Social Media,Mobile,5,264,0,1,0,160.73,High Shipping Cost
+S10122,U1611,2026-08-06,App,Email,Tablet,5,377,0,0,0,0.0,N/A
+S10123,U2163,2026-08-06,Web,Paid Search,Desktop,9,530,0,0,0,0.0,N/A
+S10124,U1219,2026-08-06,Web,Email,Desktop,7,417,0,1,0,362.41,High Shipping Cost
+S10125,U1686,2026-08-06,Web,Paid Search,Mobile,1,12,1,0,0,0.0,N/A
+S10126,U1582,2026-08-06,Web,Referral,Mobile,7,508,0,1,0,181.83,Price Comparison
+S10127,U1930,2026-08-06,App,Organic Search,Mobile,13,800,0,1,0,329.52,High Shipping Cost
+S10128,U2112,2026-08-06,App,Direct,Mobile,18,649,0,0,0,0.0,N/A
+S10129,U2073,2026-08-06,Web,Paid Search,Desktop,1,16,1,0,0,0.0,N/A
+S10130,U2011,2026-08-06,Web,Paid Search,Mobile,1,11,1,0,0,0.0,N/A
+S10131,U1274,2026-08-06,Web,Direct,Mobile,7,431,0,1,0,233.06,High Shipping Cost
+S10132,U2032,2026-08-06,Web,Direct,Desktop,1,15,1,0,0,0.0,N/A
+S10133,U1958,2026-08-06,Web,Organic Search,Desktop,4,215,0,0,0,0.0,N/A
+S10134,U1558,2026-08-06,Web,Organic Search,Desktop,6,302,0,0,0,0.0,N/A
+S10135,U1394,2026-08-06,App,Direct,Tablet,4,315,0,1,0,261.05,High Shipping Cost
+S10136,U1230,2026-08-06,Web,Direct,Desktop,17,1134,0,0,0,0.0,N/A
+S10137,U1677,2026-08-06,Web,Referral,Mobile,4,203,0,0,0,0.0,N/A
+S10138,U1332,2026-08-06,App,Social Media,Mobile,1,6,1,0,0,0.0,N/A
+S10139,U1939,2026-08-07,Web,Email,Mobile,10,541,0,1,0,144.91,Payment Declined
+S10140,U1526,2026-08-07,App,Direct,Tablet,3,245,0,0,0,0.0,N/A
+S10141,U1381,2026-08-07,App,Organic Search,Mobile,3,106,0,0,0,0.0,N/A
+S10142,U1028,2026-08-07,Web,Organic Search,Desktop,5,162,0,0,0,0.0,N/A
+S10143,U1690,2026-08-07,Web,Social Media,Mobile,7,545,0,0,0,0.0,N/A
+S10144,U1604,2026-08-07,Web,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S10145,U2162,2026-08-07,Web,Organic Search,Desktop,3,130,0,0,0,0.0,N/A
+S10146,U1395,2026-08-07,Web,Paid Search,Mobile,9,756,0,1,0,56.29,High Shipping Cost
+S10147,U1359,2026-08-07,Web,Email,Mobile,11,915,0,0,0,0.0,N/A
+S10148,U1830,2026-08-07,Web,Paid Search,Mobile,7,355,0,0,0,0.0,N/A
+S10149,U1875,2026-08-07,Web,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10150,U2055,2026-08-07,Web,Paid Search,Desktop,1,13,1,0,0,0.0,N/A
+S10151,U1671,2026-08-07,App,Organic Search,Mobile,1,18,1,0,0,0.0,N/A
+S10152,U1177,2026-08-07,Web,Paid Search,Desktop,4,212,0,0,0,0.0,N/A
+S10153,U1820,2026-08-07,Web,Paid Search,Mobile,1,8,1,0,0,0.0,N/A
+S10154,U1195,2026-08-07,Web,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S10155,U1378,2026-08-07,App,Social Media,Mobile,1,7,1,0,0,0.0,N/A
+S10156,U1287,2026-08-07,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S10157,U1977,2026-08-07,App,Social Media,Mobile,4,289,0,1,0,84.52,High Shipping Cost
+S10158,U1662,2026-08-07,App,Social Media,Mobile,1,13,1,0,0,0.0,N/A
+S10159,U1508,2026-08-07,Web,Organic Search,Desktop,3,191,0,0,0,0.0,N/A
+S10160,U1013,2026-08-07,App,Direct,Mobile,6,296,0,0,0,0.0,N/A
+S10161,U1534,2026-08-07,Web,Paid Search,Mobile,6,200,0,0,0,0.0,N/A
+S10162,U1785,2026-08-07,App,Email,Mobile,1,19,1,0,0,0.0,N/A
+S10163,U1482,2026-08-07,App,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S10164,U1914,2026-08-07,Web,Direct,Desktop,5,400,0,1,0,328.42,Checkout Friction
+S10165,U1546,2026-08-07,Web,Direct,Desktop,3,174,0,0,0,0.0,N/A
+S10166,U1675,2026-08-07,App,Organic Search,Tablet,1,18,1,0,0,0.0,N/A
+S10167,U1618,2026-08-08,Web,Organic Search,Desktop,7,270,0,0,0,0.0,N/A
+S10168,U2192,2026-08-08,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S10169,U2173,2026-08-08,Web,Direct,Desktop,4,201,0,1,1,312.65,Completed
+S10170,U1023,2026-08-08,Web,Organic Search,Mobile,4,149,0,0,0,0.0,N/A
+S10171,U1535,2026-08-08,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S10172,U1736,2026-08-08,Web,Paid Search,Mobile,8,678,0,0,0,0.0,N/A
+S10173,U1483,2026-08-08,Web,Direct,Desktop,1,17,1,0,0,0.0,N/A
+S10174,U1127,2026-08-08,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S10175,U1242,2026-08-08,App,Email,Mobile,7,461,0,1,1,121.02,Completed
+S10176,U1953,2026-08-08,Web,Organic Search,Mobile,5,385,0,0,0,0.0,N/A
+S10177,U1628,2026-08-08,App,Paid Search,Mobile,1,28,1,0,0,0.0,N/A
+S10178,U1327,2026-08-08,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S10179,U1830,2026-08-08,App,Organic Search,Mobile,4,316,0,1,1,408.01,Completed
+S10180,U2029,2026-08-08,Web,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S10181,U1636,2026-08-08,Web,Organic Search,Desktop,6,463,0,0,0,0.0,N/A
+S10182,U1240,2026-08-08,Web,Social Media,Mobile,1,11,1,0,0,0.0,N/A
+S10183,U1604,2026-08-08,App,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S10184,U1752,2026-08-08,App,Paid Search,Tablet,9,709,0,0,0,0.0,N/A
+S10185,U1452,2026-08-08,Web,Paid Search,Mobile,12,490,0,0,0,0.0,N/A
+S10186,U1448,2026-08-08,App,Organic Search,Tablet,4,153,0,0,0,0.0,N/A
+S10187,U1273,2026-08-08,App,Organic Search,Mobile,5,310,0,1,0,300.33,High Shipping Cost
+S10188,U1979,2026-08-08,Web,Paid Search,Desktop,1,15,1,0,0,0.0,N/A
+S10189,U1313,2026-08-08,Web,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S10190,U1931,2026-08-09,Web,Paid Search,Desktop,1,23,1,0,0,0.0,N/A
+S10191,U1765,2026-08-09,Web,Paid Search,Desktop,7,450,0,1,0,86.24,Checkout Friction
+S10192,U1851,2026-08-09,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S10193,U2124,2026-08-09,App,Organic Search,Mobile,7,578,0,0,0,0.0,N/A
+S10194,U1964,2026-08-09,App,Paid Search,Tablet,5,179,0,0,0,0.0,N/A
+S10195,U2100,2026-08-09,Web,Referral,Desktop,12,545,0,0,0,0.0,N/A
+S10196,U1447,2026-08-09,Web,Paid Search,Mobile,9,585,0,1,0,294.87,Checkout Friction
+S10197,U1506,2026-08-09,App,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S10198,U1167,2026-08-09,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S10199,U2076,2026-08-09,App,Social Media,Mobile,1,7,1,0,0,0.0,N/A
+S10200,U1914,2026-08-09,App,Social Media,Mobile,4,123,0,0,0,0.0,N/A
+S10201,U2081,2026-08-09,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S10202,U1740,2026-08-09,Web,Referral,Tablet,1,19,1,0,0,0.0,N/A
+S10203,U1159,2026-08-09,Web,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S10204,U2155,2026-08-09,App,Organic Search,Mobile,6,507,0,0,0,0.0,N/A
+S10205,U1229,2026-08-09,Web,Social Media,Tablet,10,762,0,1,0,169.71,High Shipping Cost
+S10206,U1126,2026-08-09,Web,Social Media,Desktop,1,10,1,0,0,0.0,N/A
+S10207,U2121,2026-08-09,Web,Organic Search,Mobile,7,571,0,0,0,0.0,N/A
+S10208,U2035,2026-08-09,App,Organic Search,Mobile,10,550,0,0,0,0.0,N/A
+S10209,U1414,2026-08-09,Web,Organic Search,Mobile,3,254,0,0,0,0.0,N/A
+S10210,U2172,2026-08-09,Web,Organic Search,Desktop,1,23,1,0,0,0.0,N/A
+S10211,U2099,2026-08-09,Web,Social Media,Tablet,1,5,1,0,0,0.0,N/A
+S10212,U1306,2026-08-09,App,Paid Search,Mobile,2,170,0,1,0,110.28,High Shipping Cost
+S10213,U1336,2026-08-09,App,Paid Search,Mobile,1,11,1,0,0,0.0,N/A
+S10214,U1671,2026-08-09,Web,Paid Search,Mobile,5,207,0,0,0,0.0,N/A
+S10215,U2065,2026-08-09,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S10216,U1904,2026-08-09,Web,Organic Search,Mobile,10,670,0,1,0,66.68,High Shipping Cost
+S10217,U1238,2026-08-09,Web,Direct,Desktop,17,1015,0,0,0,0.0,N/A
+S10218,U1420,2026-08-09,App,Referral,Mobile,1,9,1,0,0,0.0,N/A
+S10219,U2194,2026-08-09,App,Social Media,Mobile,14,874,0,0,0,0.0,N/A
+S10220,U2001,2026-08-09,App,Organic Search,Mobile,5,353,0,0,0,0.0,N/A
+S10221,U1186,2026-08-09,App,Email,Mobile,6,395,0,0,0,0.0,N/A
+S10222,U2045,2026-08-10,Web,Social Media,Desktop,1,24,1,0,0,0.0,N/A
+S10223,U1912,2026-08-10,Web,Social Media,Desktop,1,27,1,0,0,0.0,N/A
+S10224,U1113,2026-08-10,Web,Paid Search,Desktop,1,11,1,0,0,0.0,N/A
+S10225,U1928,2026-08-10,Web,Paid Search,Desktop,9,396,0,0,0,0.0,N/A
+S10226,U1270,2026-08-10,Web,Organic Search,Desktop,6,284,0,0,0,0.0,N/A
+S10227,U2051,2026-08-10,App,Organic Search,Mobile,5,260,0,0,0,0.0,N/A
+S10228,U1850,2026-08-10,Web,Organic Search,Mobile,3,190,0,0,0,0.0,N/A
+S10229,U1935,2026-08-10,App,Organic Search,Mobile,6,279,0,1,1,112.65,Completed
+S10230,U2154,2026-08-10,App,Paid Search,Mobile,1,26,1,0,0,0.0,N/A
+S10231,U1118,2026-08-10,App,Social Media,Mobile,3,212,0,0,0,0.0,N/A
+S10232,U2144,2026-08-10,Web,Paid Search,Desktop,10,381,0,1,0,165.48,Checkout Friction
+S10233,U1946,2026-08-10,Web,Organic Search,Mobile,1,22,1,0,0,0.0,N/A
+S10234,U1631,2026-08-10,Web,Email,Desktop,6,280,0,1,1,182.92,Completed
+S10235,U1044,2026-08-10,Web,Email,Desktop,6,461,0,0,0,0.0,N/A
+S10236,U1810,2026-08-10,App,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S10237,U1521,2026-08-10,Web,Referral,Mobile,9,729,0,0,0,0.0,N/A
+S10238,U1006,2026-08-10,Web,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S10239,U1446,2026-08-10,App,Referral,Mobile,5,260,0,0,0,0.0,N/A
+S10240,U2184,2026-08-10,Web,Organic Search,Desktop,11,568,0,0,0,0.0,N/A
+S10241,U1149,2026-08-10,App,Paid Search,Tablet,10,842,0,0,0,0.0,N/A
+S10242,U1092,2026-08-10,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S10243,U1867,2026-08-10,App,Organic Search,Mobile,2,85,0,0,0,0.0,N/A
+S10244,U1705,2026-08-10,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10245,U1130,2026-08-10,Web,Direct,Mobile,9,469,0,0,0,0.0,N/A
+S10246,U2108,2026-08-10,App,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S10247,U1123,2026-08-10,Web,Direct,Mobile,1,5,1,0,0,0.0,N/A
+S10248,U1141,2026-08-10,App,Organic Search,Mobile,3,178,0,0,0,0.0,N/A
+S10249,U1966,2026-08-10,App,Social Media,Mobile,13,454,0,1,0,335.62,High Shipping Cost
+S10250,U1064,2026-08-10,App,Direct,Mobile,1,19,1,0,0,0.0,N/A
+S10251,U1587,2026-08-10,Web,Paid Search,Desktop,3,119,0,0,0,0.0,N/A
+S10252,U1837,2026-08-10,Web,Direct,Tablet,1,20,1,0,0,0.0,N/A
+S10253,U1368,2026-08-10,App,Organic Search,Mobile,4,289,0,0,0,0.0,N/A
+S10254,U1277,2026-08-11,Web,Paid Search,Desktop,7,310,0,1,0,250.68,Checkout Friction
+S10255,U1860,2026-08-11,Web,Email,Mobile,3,189,0,1,0,130.17,Checkout Friction
+S10256,U1766,2026-08-11,Web,Organic Search,Desktop,4,254,0,1,0,188.36,Checkout Friction
+S10257,U1783,2026-08-11,App,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S10258,U1918,2026-08-11,App,Email,Mobile,2,66,0,1,1,163.14,Completed
+S10259,U1773,2026-08-11,Web,Direct,Desktop,5,339,0,0,0,0.0,N/A
+S10260,U1769,2026-08-11,Web,Organic Search,Mobile,5,217,0,0,0,0.0,N/A
+S10261,U1164,2026-08-11,Web,Organic Search,Desktop,1,27,1,0,0,0.0,N/A
+S10262,U2104,2026-08-11,App,Organic Search,Mobile,3,99,0,1,0,270.3,Just Browsing
+S10263,U1272,2026-08-11,Web,Direct,Mobile,5,225,0,1,0,342.69,High Shipping Cost
+S10264,U1712,2026-08-11,Web,Paid Search,Desktop,7,355,0,0,0,0.0,N/A
+S10265,U1242,2026-08-11,App,Organic Search,Tablet,1,21,1,0,0,0.0,N/A
+S10266,U1365,2026-08-11,App,Email,Mobile,15,710,0,1,0,313.32,High Shipping Cost
+S10267,U2100,2026-08-11,App,Paid Search,Mobile,7,226,0,0,0,0.0,N/A
+S10268,U1804,2026-08-11,App,Organic Search,Mobile,5,161,0,1,1,137.19,Completed
+S10269,U2083,2026-08-11,Web,Paid Search,Mobile,8,278,0,0,0,0.0,N/A
+S10270,U1260,2026-08-11,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S10271,U1456,2026-08-11,App,Organic Search,Mobile,5,368,0,0,0,0.0,N/A
+S10272,U1007,2026-08-11,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S10273,U1046,2026-08-11,App,Social Media,Mobile,1,16,1,0,0,0.0,N/A
+S10274,U1611,2026-08-11,App,Paid Search,Mobile,6,441,0,0,0,0.0,N/A
+S10275,U1948,2026-08-11,Web,Paid Search,Desktop,9,631,0,1,1,103.56,Completed
+S10276,U2115,2026-08-11,Web,Paid Search,Desktop,5,361,0,1,0,389.3,High Shipping Cost
+S10277,U1868,2026-08-11,App,Organic Search,Mobile,6,457,0,1,0,295.3,Price Comparison
+S10278,U2089,2026-08-11,App,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S10279,U1776,2026-08-11,App,Paid Search,Tablet,1,5,1,0,0,0.0,N/A
+S10280,U1470,2026-08-11,App,Organic Search,Mobile,9,472,0,0,0,0.0,N/A
+S10281,U1506,2026-08-11,App,Organic Search,Tablet,9,390,0,1,0,180.17,High Shipping Cost
+S10282,U1943,2026-08-11,Web,Social Media,Desktop,10,654,0,0,0,0.0,N/A
+S10283,U1708,2026-08-11,Web,Referral,Desktop,5,280,0,0,0,0.0,N/A
+S10284,U1317,2026-08-11,Web,Social Media,Mobile,1,13,1,0,0,0.0,N/A
+S10285,U1564,2026-08-11,Web,Social Media,Desktop,3,166,0,0,0,0.0,N/A
+S10286,U1386,2026-08-11,Web,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S10287,U1231,2026-08-12,Web,Referral,Tablet,12,873,0,0,0,0.0,N/A
+S10288,U1065,2026-08-12,Web,Organic Search,Desktop,1,26,1,0,0,0.0,N/A
+S10289,U1858,2026-08-12,Web,Email,Desktop,5,202,0,0,0,0.0,N/A
+S10290,U1032,2026-08-12,Web,Referral,Mobile,4,177,0,0,0,0.0,N/A
+S10291,U1492,2026-08-12,Web,Direct,Desktop,1,21,1,0,0,0.0,N/A
+S10292,U1422,2026-08-12,Web,Referral,Desktop,4,296,0,1,0,356.61,High Shipping Cost
+S10293,U1137,2026-08-12,App,Direct,Mobile,1,14,1,0,0,0.0,N/A
+S10294,U1206,2026-08-12,Web,Organic Search,Desktop,5,291,0,1,1,319.52,Completed
+S10295,U1068,2026-08-12,Web,Paid Search,Mobile,3,233,0,1,0,99.23,Just Browsing
+S10296,U1914,2026-08-12,Web,Direct,Desktop,1,23,1,0,0,0.0,N/A
+S10297,U1099,2026-08-12,App,Organic Search,Mobile,4,293,0,0,0,0.0,N/A
+S10298,U1501,2026-08-12,Web,Direct,Mobile,7,294,0,1,0,296.82,Checkout Friction
+S10299,U1090,2026-08-12,App,Referral,Mobile,4,287,0,0,0,0.0,N/A
+S10300,U1823,2026-08-12,Web,Organic Search,Desktop,9,765,0,0,0,0.0,N/A
+S10301,U1898,2026-08-12,Web,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S10302,U1479,2026-08-12,Web,Email,Desktop,1,17,1,0,0,0.0,N/A
+S10303,U2105,2026-08-12,Web,Email,Mobile,5,152,0,0,0,0.0,N/A
+S10304,U1444,2026-08-12,App,Referral,Mobile,1,25,1,0,0,0.0,N/A
+S10305,U1115,2026-08-12,App,Paid Search,Mobile,10,778,0,1,1,391.21,Completed
+S10306,U1286,2026-08-12,App,Referral,Mobile,10,615,0,0,0,0.0,N/A
+S10307,U2031,2026-08-12,Web,Social Media,Desktop,8,466,0,0,0,0.0,N/A
+S10308,U1592,2026-08-12,Web,Organic Search,Desktop,9,747,0,0,0,0.0,N/A
+S10309,U1479,2026-08-12,App,Paid Search,Mobile,6,483,0,0,0,0.0,N/A
+S10310,U2179,2026-08-12,Web,Direct,Mobile,5,362,0,0,0,0.0,N/A
+S10311,U1653,2026-08-12,Web,Organic Search,Desktop,11,889,0,0,0,0.0,N/A
+S10312,U2182,2026-08-12,Web,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S10313,U1656,2026-08-12,Web,Direct,Mobile,1,27,1,0,0,0.0,N/A
+S10314,U1485,2026-08-12,App,Organic Search,Tablet,1,16,1,0,0,0.0,N/A
+S10315,U1618,2026-08-13,App,Direct,Mobile,4,268,0,1,1,198.62,Completed
+S10316,U1293,2026-08-13,App,Social Media,Mobile,8,398,0,1,1,141.3,Completed
+S10317,U2067,2026-08-13,Web,Paid Search,Desktop,11,443,0,0,0,0.0,N/A
+S10318,U1452,2026-08-13,Web,Organic Search,Tablet,3,245,0,1,1,332.6,Completed
+S10319,U1846,2026-08-13,Web,Organic Search,Desktop,6,238,0,0,0,0.0,N/A
+S10320,U1615,2026-08-13,Web,Paid Search,Mobile,6,260,0,0,0,0.0,N/A
+S10321,U1563,2026-08-13,Web,Email,Desktop,6,266,0,1,0,153.01,High Shipping Cost
+S10322,U1124,2026-08-13,App,Organic Search,Mobile,6,232,0,1,0,303.96,Just Browsing
+S10323,U2140,2026-08-13,App,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S10324,U1358,2026-08-13,Web,Organic Search,Tablet,4,337,0,0,0,0.0,N/A
+S10325,U1874,2026-08-13,App,Paid Search,Mobile,1,21,1,0,0,0.0,N/A
+S10326,U2138,2026-08-13,App,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S10327,U2015,2026-08-13,Web,Direct,Desktop,1,14,1,0,0,0.0,N/A
+S10328,U1096,2026-08-13,Web,Organic Search,Desktop,6,426,0,1,1,82.12,Completed
+S10329,U1705,2026-08-13,Web,Paid Search,Desktop,1,13,1,0,0,0.0,N/A
+S10330,U1780,2026-08-13,Web,Organic Search,Desktop,1,28,1,0,0,0.0,N/A
+S10331,U2074,2026-08-13,Web,Paid Search,Desktop,5,265,0,1,1,379.92,Completed
+S10332,U1652,2026-08-13,App,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S10333,U1852,2026-08-13,Web,Organic Search,Desktop,1,18,1,0,0,0.0,N/A
+S10334,U1836,2026-08-13,Web,Organic Search,Desktop,5,324,0,0,0,0.0,N/A
+S10335,U1305,2026-08-13,Web,Paid Search,Tablet,5,305,0,1,0,285.49,High Shipping Cost
+S10336,U1614,2026-08-13,Web,Email,Tablet,11,771,0,1,0,373.46,Checkout Friction
+S10337,U1770,2026-08-13,App,Referral,Mobile,3,244,0,1,1,83.56,Completed
+S10338,U1376,2026-08-13,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S10339,U2101,2026-08-13,Web,Social Media,Mobile,8,687,0,1,0,388.55,Price Comparison
+S10340,U1969,2026-08-14,Web,Paid Search,Desktop,6,241,0,0,0,0.0,N/A
+S10341,U1493,2026-08-14,Web,Paid Search,Mobile,5,393,0,0,0,0.0,N/A
+S10342,U1461,2026-08-14,Web,Social Media,Tablet,2,140,0,0,0,0.0,N/A
+S10343,U1615,2026-08-14,Web,Email,Desktop,1,28,1,0,0,0.0,N/A
+S10344,U1295,2026-08-14,Web,Email,Desktop,14,751,0,0,0,0.0,N/A
+S10345,U1948,2026-08-14,Web,Direct,Tablet,9,767,0,1,0,210.97,Payment Declined
+S10346,U1118,2026-08-14,Web,Paid Search,Mobile,8,426,0,1,0,107.89,Checkout Friction
+S10347,U2151,2026-08-14,App,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S10348,U1845,2026-08-14,Web,Organic Search,Desktop,2,158,0,0,0,0.0,N/A
+S10349,U1853,2026-08-14,Web,Direct,Desktop,5,393,0,0,0,0.0,N/A
+S10350,U2141,2026-08-14,App,Paid Search,Mobile,7,348,0,0,0,0.0,N/A
+S10351,U2085,2026-08-14,Web,Direct,Mobile,1,20,1,0,0,0.0,N/A
+S10352,U1274,2026-08-14,App,Organic Search,Tablet,4,283,0,0,0,0.0,N/A
+S10353,U1795,2026-08-14,App,Organic Search,Mobile,3,201,0,0,0,0.0,N/A
+S10354,U1497,2026-08-14,Web,Email,Mobile,5,401,0,0,0,0.0,N/A
+S10355,U1522,2026-08-14,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10356,U1416,2026-08-14,App,Paid Search,Mobile,3,82,0,1,0,272.06,Price Comparison
+S10357,U1676,2026-08-14,Web,Organic Search,Desktop,4,348,0,0,0,0.0,N/A
+S10358,U1161,2026-08-14,Web,Organic Search,Tablet,5,262,0,0,0,0.0,N/A
+S10359,U1921,2026-08-14,App,Organic Search,Mobile,6,205,0,1,1,136.24,Completed
+S10360,U1759,2026-08-14,Web,Organic Search,Desktop,1,20,1,0,0,0.0,N/A
+S10361,U1189,2026-08-14,Web,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S10362,U2096,2026-08-14,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10363,U1390,2026-08-14,Web,Email,Mobile,3,186,0,0,0,0.0,N/A
+S10364,U1105,2026-08-14,Web,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S10365,U1549,2026-08-14,App,Paid Search,Mobile,1,14,1,0,0,0.0,N/A
+S10366,U1772,2026-08-14,Web,Direct,Tablet,6,375,0,0,0,0.0,N/A
+S10367,U1080,2026-08-14,App,Paid Search,Mobile,3,174,0,0,0,0.0,N/A
+S10368,U1149,2026-08-14,App,Social Media,Mobile,4,262,0,0,0,0.0,N/A
+S10369,U1385,2026-08-15,Web,Organic Search,Mobile,6,450,0,0,0,0.0,N/A
+S10370,U2144,2026-08-15,Web,Paid Search,Desktop,1,27,1,0,0,0.0,N/A
+S10371,U1444,2026-08-15,Web,Email,Desktop,3,214,0,1,0,253.07,High Shipping Cost
+S10372,U1981,2026-08-15,Web,Email,Desktop,3,247,0,1,1,83.98,Completed
+S10373,U1427,2026-08-15,Web,Email,Desktop,9,511,0,1,0,90.56,Price Comparison
+S10374,U1681,2026-08-15,App,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S10375,U1620,2026-08-15,Web,Social Media,Desktop,5,394,0,0,0,0.0,N/A
+S10376,U1031,2026-08-15,Web,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S10377,U1433,2026-08-15,App,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10378,U1389,2026-08-15,Web,Organic Search,Desktop,7,323,0,0,0,0.0,N/A
+S10379,U1240,2026-08-15,App,Direct,Mobile,6,276,0,1,1,69.33,Completed
+S10380,U1980,2026-08-15,Web,Organic Search,Desktop,7,258,0,0,0,0.0,N/A
+S10381,U1496,2026-08-15,Web,Paid Search,Desktop,7,428,0,1,0,389.84,High Shipping Cost
+S10382,U1418,2026-08-15,App,Social Media,Mobile,6,479,0,1,1,369.36,Completed
+S10383,U1812,2026-08-15,App,Organic Search,Mobile,9,650,0,1,0,39.44,Price Comparison
+S10384,U1490,2026-08-15,App,Organic Search,Mobile,11,392,0,1,1,42.39,Completed
+S10385,U2130,2026-08-15,App,Organic Search,Mobile,7,371,0,0,0,0.0,N/A
+S10386,U1658,2026-08-15,App,Email,Mobile,1,28,1,0,0,0.0,N/A
+S10387,U1579,2026-08-15,Web,Paid Search,Desktop,5,231,0,0,0,0.0,N/A
+S10388,U1779,2026-08-15,Web,Paid Search,Tablet,1,10,1,0,0,0.0,N/A
+S10389,U1954,2026-08-15,App,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S10390,U2092,2026-08-15,App,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S10391,U1735,2026-08-15,App,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S10392,U1631,2026-08-15,Web,Direct,Mobile,11,511,0,1,1,70.21,Completed
+S10393,U1535,2026-08-15,Web,Social Media,Mobile,1,7,1,0,0,0.0,N/A
+S10394,U1736,2026-08-15,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S10395,U2050,2026-08-15,Web,Organic Search,Mobile,6,276,0,0,0,0.0,N/A
+S10396,U2018,2026-08-15,App,Social Media,Mobile,4,264,0,1,1,147.99,Completed
+S10397,U1954,2026-08-15,App,Paid Search,Mobile,8,257,0,1,0,381.8,Checkout Friction
+S10398,U1201,2026-08-15,Web,Organic Search,Desktop,5,187,0,0,0,0.0,N/A
+S10399,U1961,2026-08-16,App,Paid Search,Mobile,3,226,0,0,0,0.0,N/A
+S10400,U1655,2026-08-16,App,Organic Search,Mobile,5,352,0,1,1,347.89,Completed
+S10401,U1416,2026-08-16,Web,Organic Search,Desktop,5,310,0,0,0,0.0,N/A
+S10402,U1759,2026-08-16,App,Social Media,Tablet,8,493,0,1,1,346.08,Completed
+S10403,U1640,2026-08-16,Web,Organic Search,Tablet,5,299,0,0,0,0.0,N/A
+S10404,U1847,2026-08-16,App,Paid Search,Mobile,9,546,0,1,1,113.4,Completed
+S10405,U1093,2026-08-16,Web,Paid Search,Desktop,3,169,0,1,0,387.32,Just Browsing
+S10406,U2152,2026-08-16,App,Organic Search,Mobile,4,214,0,0,0,0.0,N/A
+S10407,U1453,2026-08-16,Web,Referral,Tablet,1,7,1,0,0,0.0,N/A
+S10408,U1298,2026-08-16,Web,Organic Search,Desktop,5,290,0,1,0,162.7,Checkout Friction
+S10409,U1033,2026-08-16,App,Organic Search,Mobile,9,486,0,1,1,281.53,Completed
+S10410,U1534,2026-08-16,Web,Organic Search,Mobile,5,297,0,0,0,0.0,N/A
+S10411,U2133,2026-08-16,Web,Organic Search,Mobile,4,255,0,0,0,0.0,N/A
+S10412,U2196,2026-08-16,App,Organic Search,Mobile,3,151,0,0,0,0.0,N/A
+S10413,U2186,2026-08-16,App,Direct,Mobile,8,652,0,0,0,0.0,N/A
+S10414,U1855,2026-08-16,Web,Referral,Desktop,1,26,1,0,0,0.0,N/A
+S10415,U1604,2026-08-16,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10416,U1312,2026-08-16,Web,Direct,Desktop,3,252,0,0,0,0.0,N/A
+S10417,U1401,2026-08-16,Web,Social Media,Desktop,1,23,1,0,0,0.0,N/A
+S10418,U1675,2026-08-16,Web,Social Media,Desktop,1,21,1,0,0,0.0,N/A
+S10419,U1471,2026-08-16,App,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S10420,U1777,2026-08-16,App,Organic Search,Mobile,1,16,1,0,0,0.0,N/A
+S10421,U2166,2026-08-16,App,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S10422,U1503,2026-08-16,App,Direct,Mobile,8,553,0,1,0,279.77,Payment Declined
+S10423,U2022,2026-08-16,Web,Social Media,Tablet,1,8,1,0,0,0.0,N/A
+S10424,U2127,2026-08-17,Web,Organic Search,Desktop,5,415,0,0,0,0.0,N/A
+S10425,U1691,2026-08-17,Web,Paid Search,Desktop,4,282,0,0,0,0.0,N/A
+S10426,U1527,2026-08-17,Web,Email,Mobile,1,23,1,0,0,0.0,N/A
+S10427,U2000,2026-08-17,Web,Social Media,Tablet,5,208,0,0,0,0.0,N/A
+S10428,U2004,2026-08-17,App,Referral,Mobile,1,22,1,0,0,0.0,N/A
+S10429,U1943,2026-08-17,Web,Social Media,Mobile,6,442,0,0,0,0.0,N/A
+S10430,U1344,2026-08-17,Web,Paid Search,Mobile,5,382,0,0,0,0.0,N/A
+S10431,U1721,2026-08-17,Web,Direct,Mobile,2,155,0,0,0,0.0,N/A
+S10432,U1346,2026-08-17,App,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S10433,U1286,2026-08-17,Web,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S10434,U2119,2026-08-17,Web,Paid Search,Desktop,8,260,0,0,0,0.0,N/A
+S10435,U2000,2026-08-17,Web,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S10436,U1376,2026-08-17,App,Organic Search,Mobile,5,237,0,0,0,0.0,N/A
+S10437,U2110,2026-08-17,Web,Social Media,Desktop,1,14,1,0,0,0.0,N/A
+S10438,U1120,2026-08-17,App,Direct,Mobile,7,394,0,0,0,0.0,N/A
+S10439,U2073,2026-08-17,App,Email,Mobile,1,9,1,0,0,0.0,N/A
+S10440,U1069,2026-08-17,Web,Organic Search,Mobile,8,356,0,1,1,390.17,Completed
+S10441,U1152,2026-08-17,Web,Organic Search,Desktop,1,25,1,0,0,0.0,N/A
+S10442,U1099,2026-08-17,App,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S10443,U1013,2026-08-17,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S10444,U1844,2026-08-17,Web,Direct,Tablet,1,19,1,0,0,0.0,N/A
+S10445,U1281,2026-08-17,App,Social Media,Mobile,2,66,0,1,1,343.35,Completed
+S10446,U1473,2026-08-17,App,Organic Search,Mobile,8,615,0,0,0,0.0,N/A
+S10447,U1139,2026-08-17,App,Paid Search,Mobile,18,1079,0,1,0,348.93,Just Browsing
+S10448,U1309,2026-08-17,App,Paid Search,Mobile,1,17,1,0,0,0.0,N/A
+S10449,U1018,2026-08-17,Web,Paid Search,Mobile,4,280,0,0,0,0.0,N/A
+S10450,U1447,2026-08-17,Web,Email,Desktop,6,374,0,1,0,240.74,Just Browsing
+S10451,U2035,2026-08-17,App,Social Media,Mobile,3,213,0,0,0,0.0,N/A
+S10452,U1933,2026-08-17,Web,Direct,Desktop,1,19,1,0,0,0.0,N/A
+S10453,U1764,2026-08-17,Web,Direct,Desktop,7,239,0,0,0,0.0,N/A
+S10454,U1123,2026-08-17,App,Paid Search,Mobile,6,506,0,0,0,0.0,N/A
+S10455,U1989,2026-08-17,Web,Email,Mobile,1,23,1,0,0,0.0,N/A
+S10456,U1999,2026-08-17,Web,Direct,Desktop,1,19,1,0,0,0.0,N/A
+S10457,U1032,2026-08-17,Web,Direct,Desktop,5,349,0,0,0,0.0,N/A
+S10458,U1013,2026-08-18,Web,Social Media,Desktop,7,473,0,0,0,0.0,N/A
+S10459,U2089,2026-08-18,Web,Organic Search,Tablet,3,177,0,0,0,0.0,N/A
+S10460,U2129,2026-08-18,Web,Social Media,Tablet,10,621,0,0,0,0.0,N/A
+S10461,U1842,2026-08-18,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10462,U1024,2026-08-18,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S10463,U1034,2026-08-18,App,Paid Search,Mobile,5,344,0,0,0,0.0,N/A
+S10464,U2084,2026-08-18,Web,Referral,Desktop,11,388,0,1,0,91.79,High Shipping Cost
+S10465,U1562,2026-08-18,App,Social Media,Mobile,7,591,0,1,0,216.48,High Shipping Cost
+S10466,U2097,2026-08-18,Web,Direct,Desktop,1,12,1,0,0,0.0,N/A
+S10467,U1587,2026-08-18,Web,Direct,Mobile,1,23,1,0,0,0.0,N/A
+S10468,U1035,2026-08-18,App,Direct,Mobile,1,12,1,0,0,0.0,N/A
+S10469,U2028,2026-08-18,Web,Email,Mobile,1,7,1,0,0,0.0,N/A
+S10470,U1881,2026-08-18,App,Paid Search,Mobile,3,195,0,0,0,0.0,N/A
+S10471,U1367,2026-08-18,Web,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S10472,U1219,2026-08-18,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S10473,U1197,2026-08-18,Web,Social Media,Desktop,1,9,1,0,0,0.0,N/A
+S10474,U2073,2026-08-18,App,Direct,Mobile,12,1007,0,1,0,58.34,High Shipping Cost
+S10475,U1304,2026-08-18,Web,Paid Search,Desktop,8,328,0,0,0,0.0,N/A
+S10476,U1493,2026-08-18,App,Organic Search,Mobile,18,972,0,0,0,0.0,N/A
+S10477,U1393,2026-08-18,Web,Social Media,Desktop,2,78,0,0,0,0.0,N/A
+S10478,U2078,2026-08-18,Web,Organic Search,Mobile,3,100,0,0,0,0.0,N/A
+S10479,U1516,2026-08-18,App,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S10480,U1725,2026-08-18,Web,Referral,Desktop,9,544,0,0,0,0.0,N/A
+S10481,U1547,2026-08-18,App,Paid Search,Mobile,2,127,0,0,0,0.0,N/A
+S10482,U1812,2026-08-18,App,Organic Search,Mobile,7,421,0,1,0,368.76,High Shipping Cost
+S10483,U1161,2026-08-19,Web,Direct,Desktop,6,357,0,0,0,0.0,N/A
+S10484,U1764,2026-08-19,App,Social Media,Mobile,8,571,0,1,0,234.86,Payment Declined
+S10485,U1831,2026-08-19,Web,Paid Search,Mobile,7,485,0,1,0,130.5,Just Browsing
+S10486,U1940,2026-08-19,App,Referral,Tablet,4,234,0,0,0,0.0,N/A
+S10487,U2157,2026-08-19,Web,Organic Search,Desktop,9,706,0,0,0,0.0,N/A
+S10488,U1498,2026-08-19,Web,Paid Search,Mobile,4,288,0,1,0,29.18,Checkout Friction
+S10489,U1462,2026-08-19,App,Direct,Mobile,1,17,1,0,0,0.0,N/A
+S10490,U1614,2026-08-19,App,Social Media,Tablet,1,7,1,0,0,0.0,N/A
+S10491,U1165,2026-08-19,Web,Organic Search,Desktop,3,155,0,0,0,0.0,N/A
+S10492,U1064,2026-08-19,App,Social Media,Mobile,1,5,1,0,0,0.0,N/A
+S10493,U1191,2026-08-19,Web,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10494,U1830,2026-08-19,Web,Paid Search,Desktop,1,23,1,0,0,0.0,N/A
+S10495,U1776,2026-08-19,Web,Organic Search,Desktop,3,247,0,0,0,0.0,N/A
+S10496,U1772,2026-08-19,Web,Social Media,Desktop,12,892,0,1,0,263.85,Just Browsing
+S10497,U2131,2026-08-19,Web,Organic Search,Mobile,6,447,0,0,0,0.0,N/A
+S10498,U1974,2026-08-19,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S10499,U1114,2026-08-19,App,Organic Search,Mobile,10,463,0,1,0,394.79,High Shipping Cost
+S10500,U1019,2026-08-19,App,Social Media,Mobile,4,200,0,0,0,0.0,N/A
+S10501,U1350,2026-08-19,App,Direct,Mobile,6,479,0,1,0,333.39,Price Comparison
+S10502,U1169,2026-08-19,Web,Social Media,Desktop,1,16,1,0,0,0.0,N/A
+S10503,U2023,2026-08-19,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S10504,U1888,2026-08-19,App,Direct,Mobile,1,12,1,0,0,0.0,N/A
+S10505,U1678,2026-08-19,App,Direct,Mobile,1,6,1,0,0,0.0,N/A
+S10506,U2158,2026-08-19,Web,Social Media,Desktop,1,10,1,0,0,0.0,N/A
+S10507,U1195,2026-08-19,App,Email,Mobile,6,262,0,1,0,238.55,Payment Declined
+S10508,U2081,2026-08-20,App,Organic Search,Mobile,10,373,0,0,0,0.0,N/A
+S10509,U1087,2026-08-20,App,Direct,Mobile,1,6,1,0,0,0.0,N/A
+S10510,U1470,2026-08-20,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S10511,U1432,2026-08-20,Web,Paid Search,Desktop,1,18,1,0,0,0.0,N/A
+S10512,U2160,2026-08-20,Web,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S10513,U1973,2026-08-20,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S10514,U1555,2026-08-20,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S10515,U1095,2026-08-20,Web,Direct,Desktop,11,511,0,0,0,0.0,N/A
+S10516,U1152,2026-08-20,Web,Paid Search,Mobile,5,315,0,0,0,0.0,N/A
+S10517,U1574,2026-08-20,Web,Direct,Mobile,3,198,0,0,0,0.0,N/A
+S10518,U2112,2026-08-20,App,Paid Search,Mobile,3,226,0,0,0,0.0,N/A
+S10519,U2154,2026-08-20,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S10520,U1067,2026-08-20,Web,Social Media,Mobile,7,412,0,0,0,0.0,N/A
+S10521,U1367,2026-08-20,Web,Organic Search,Mobile,8,422,0,0,0,0.0,N/A
+S10522,U1644,2026-08-20,Web,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S10523,U1032,2026-08-20,App,Direct,Mobile,8,558,0,1,0,362.07,Payment Declined
+S10524,U1424,2026-08-20,App,Paid Search,Mobile,6,471,0,0,0,0.0,N/A
+S10525,U1295,2026-08-20,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S10526,U1815,2026-08-20,Web,Paid Search,Desktop,10,717,0,1,0,179.09,High Shipping Cost
+S10527,U1157,2026-08-20,Web,Email,Mobile,4,234,0,0,0,0.0,N/A
+S10528,U1612,2026-08-20,Web,Direct,Desktop,6,245,0,1,1,35.02,Completed
+S10529,U1332,2026-08-20,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S10530,U2154,2026-08-20,App,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S10531,U1492,2026-08-20,App,Organic Search,Mobile,5,324,0,0,0,0.0,N/A
+S10532,U2160,2026-08-20,App,Paid Search,Mobile,5,142,0,1,1,158.4,Completed
+S10533,U1796,2026-08-20,App,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S10534,U2107,2026-08-20,Web,Organic Search,Mobile,5,378,0,0,0,0.0,N/A
+S10535,U1679,2026-08-20,App,Organic Search,Mobile,12,1039,0,1,1,253.84,Completed
+S10536,U1786,2026-08-20,App,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S10537,U1286,2026-08-20,App,Paid Search,Mobile,2,77,0,0,0,0.0,N/A
+S10538,U1160,2026-08-20,Web,Referral,Mobile,3,128,0,1,1,274.9,Completed
+S10539,U2025,2026-08-20,Web,Organic Search,Mobile,3,122,0,0,0,0.0,N/A
+S10540,U1708,2026-08-20,Web,Paid Search,Desktop,5,161,0,1,0,260.02,Checkout Friction
+S10541,U1109,2026-08-21,App,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S10542,U1200,2026-08-21,Web,Referral,Mobile,1,27,1,0,0,0.0,N/A
+S10543,U1895,2026-08-21,Web,Organic Search,Mobile,3,142,0,0,0,0.0,N/A
+S10544,U1475,2026-08-21,App,Paid Search,Mobile,6,233,0,0,0,0.0,N/A
+S10545,U1155,2026-08-21,Web,Direct,Mobile,6,455,0,0,0,0.0,N/A
+S10546,U1697,2026-08-21,Web,Direct,Desktop,1,7,1,0,0,0.0,N/A
+S10547,U1812,2026-08-21,Web,Paid Search,Desktop,1,28,1,0,0,0.0,N/A
+S10548,U1668,2026-08-21,App,Paid Search,Mobile,3,230,0,0,0,0.0,N/A
+S10549,U1060,2026-08-21,Web,Paid Search,Desktop,4,255,0,1,0,337.47,High Shipping Cost
+S10550,U1559,2026-08-21,App,Organic Search,Mobile,6,226,0,0,0,0.0,N/A
+S10551,U1922,2026-08-21,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S10552,U2004,2026-08-21,App,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10553,U1467,2026-08-21,Web,Organic Search,Tablet,9,606,0,1,1,343.93,Completed
+S10554,U1728,2026-08-21,Web,Organic Search,Mobile,8,338,0,0,0,0.0,N/A
+S10555,U2132,2026-08-21,App,Direct,Mobile,10,560,0,0,0,0.0,N/A
+S10556,U1768,2026-08-21,Web,Referral,Mobile,5,183,0,1,1,222.46,Completed
+S10557,U1884,2026-08-21,Web,Direct,Desktop,6,484,0,1,0,26.81,Checkout Friction
+S10558,U1380,2026-08-21,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S10559,U2199,2026-08-21,App,Organic Search,Mobile,8,560,0,0,0,0.0,N/A
+S10560,U1778,2026-08-21,App,Email,Mobile,2,123,0,0,0,0.0,N/A
+S10561,U1175,2026-08-21,App,Organic Search,Mobile,6,260,0,1,0,69.51,Checkout Friction
+S10562,U1604,2026-08-21,Web,Organic Search,Tablet,3,196,0,1,0,289.71,Just Browsing
+S10563,U1504,2026-08-21,Web,Direct,Desktop,5,238,0,0,0,0.0,N/A
+S10564,U1150,2026-08-21,Web,Direct,Desktop,1,28,1,0,0,0.0,N/A
+S10565,U1168,2026-08-21,Web,Direct,Mobile,4,132,0,0,0,0.0,N/A
+S10566,U1548,2026-08-21,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S10567,U1315,2026-08-21,Web,Organic Search,Mobile,7,248,0,0,0,0.0,N/A
+S10568,U1778,2026-08-21,Web,Referral,Mobile,5,357,0,1,0,103.51,Price Comparison
+S10569,U1315,2026-08-21,App,Organic Search,Mobile,1,28,1,0,0,0.0,N/A
+S10570,U1797,2026-08-21,Web,Direct,Tablet,1,11,1,0,0,0.0,N/A
+S10571,U1648,2026-08-21,Web,Direct,Tablet,1,27,1,0,0,0.0,N/A
+S10572,U1738,2026-08-22,App,Direct,Mobile,4,177,0,0,0,0.0,N/A
+S10573,U1218,2026-08-22,Web,Organic Search,Mobile,1,22,1,0,0,0.0,N/A
+S10574,U1187,2026-08-22,App,Organic Search,Mobile,5,279,0,1,0,265.73,High Shipping Cost
+S10575,U1010,2026-08-22,App,Direct,Mobile,5,292,0,0,0,0.0,N/A
+S10576,U1631,2026-08-22,App,Social Media,Mobile,5,216,0,1,0,298.42,Checkout Friction
+S10577,U1910,2026-08-22,Web,Email,Mobile,1,18,1,0,0,0.0,N/A
+S10578,U1737,2026-08-22,App,Organic Search,Tablet,6,246,0,1,0,141.59,High Shipping Cost
+S10579,U1552,2026-08-22,Web,Organic Search,Mobile,4,271,0,0,0,0.0,N/A
+S10580,U1209,2026-08-22,Web,Email,Desktop,14,606,0,1,1,231.1,Completed
+S10581,U1271,2026-08-22,Web,Direct,Desktop,1,19,1,0,0,0.0,N/A
+S10582,U1178,2026-08-22,App,Email,Mobile,10,455,0,0,0,0.0,N/A
+S10583,U1383,2026-08-22,Web,Organic Search,Mobile,6,270,0,1,1,253.89,Completed
+S10584,U1882,2026-08-22,Web,Direct,Mobile,4,177,0,0,0,0.0,N/A
+S10585,U1919,2026-08-22,App,Direct,Mobile,7,211,0,0,0,0.0,N/A
+S10586,U2140,2026-08-22,Web,Direct,Desktop,3,173,0,0,0,0.0,N/A
+S10587,U2136,2026-08-22,Web,Paid Search,Desktop,12,963,0,1,0,120.0,Price Comparison
+S10588,U2049,2026-08-22,Web,Organic Search,Desktop,1,27,1,0,0,0.0,N/A
+S10589,U1835,2026-08-22,Web,Direct,Mobile,1,10,1,0,0,0.0,N/A
+S10590,U1211,2026-08-23,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10591,U1053,2026-08-23,Web,Paid Search,Desktop,1,6,1,0,0,0.0,N/A
+S10592,U1183,2026-08-23,App,Email,Mobile,1,25,1,0,0,0.0,N/A
+S10593,U1724,2026-08-23,Web,Paid Search,Desktop,1,26,1,0,0,0.0,N/A
+S10594,U2135,2026-08-23,Web,Social Media,Tablet,1,22,1,0,0,0.0,N/A
+S10595,U1190,2026-08-23,App,Organic Search,Mobile,5,169,0,0,0,0.0,N/A
+S10596,U1664,2026-08-23,Web,Direct,Desktop,1,26,1,0,0,0.0,N/A
+S10597,U1788,2026-08-23,App,Referral,Mobile,7,568,0,0,0,0.0,N/A
+S10598,U1025,2026-08-23,Web,Organic Search,Mobile,5,175,0,1,0,377.91,High Shipping Cost
+S10599,U1597,2026-08-23,Web,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S10600,U1847,2026-08-23,Web,Paid Search,Mobile,3,246,0,0,0,0.0,N/A
+S10601,U1794,2026-08-23,Web,Organic Search,Desktop,4,310,0,0,0,0.0,N/A
+S10602,U1173,2026-08-23,Web,Social Media,Desktop,1,5,1,0,0,0.0,N/A
+S10603,U2145,2026-08-23,Web,Email,Desktop,4,300,0,0,0,0.0,N/A
+S10604,U1497,2026-08-23,Web,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S10605,U2171,2026-08-23,Web,Organic Search,Desktop,7,232,0,1,0,281.03,Payment Declined
+S10606,U2067,2026-08-23,Web,Paid Search,Mobile,8,630,0,1,0,157.3,Price Comparison
+S10607,U1347,2026-08-23,Web,Direct,Mobile,9,715,0,0,0,0.0,N/A
+S10608,U1779,2026-08-23,Web,Organic Search,Mobile,9,701,0,1,0,379.68,High Shipping Cost
+S10609,U1347,2026-08-23,Web,Direct,Desktop,7,220,0,1,0,203.7,Checkout Friction
+S10610,U1284,2026-08-23,App,Direct,Mobile,5,319,0,0,0,0.0,N/A
+S10611,U1550,2026-08-24,Web,Direct,Desktop,6,301,0,0,0,0.0,N/A
+S10612,U1616,2026-08-24,App,Organic Search,Mobile,6,433,0,1,0,374.17,Checkout Friction
+S10613,U1549,2026-08-24,App,Direct,Mobile,3,126,0,0,0,0.0,N/A
+S10614,U2009,2026-08-24,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S10615,U1298,2026-08-24,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S10616,U1129,2026-08-24,App,Social Media,Mobile,1,8,1,0,0,0.0,N/A
+S10617,U1342,2026-08-24,Web,Direct,Mobile,4,277,0,1,0,189.53,Just Browsing
+S10618,U1890,2026-08-24,Web,Organic Search,Desktop,5,307,0,0,0,0.0,N/A
+S10619,U1565,2026-08-24,App,Organic Search,Mobile,7,220,0,1,1,33.7,Completed
+S10620,U1862,2026-08-24,App,Organic Search,Mobile,9,573,0,1,1,160.4,Completed
+S10621,U1613,2026-08-24,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S10622,U1991,2026-08-24,Web,Organic Search,Mobile,10,650,0,1,0,145.11,Price Comparison
+S10623,U1157,2026-08-24,Web,Organic Search,Mobile,6,241,0,1,0,171.9,Checkout Friction
+S10624,U1739,2026-08-24,Web,Paid Search,Mobile,9,358,0,1,0,402.7,High Shipping Cost
+S10625,U1515,2026-08-24,Web,Direct,Desktop,1,21,1,0,0,0.0,N/A
+S10626,U1505,2026-08-24,Web,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S10627,U2015,2026-08-24,Web,Direct,Desktop,10,734,0,1,1,71.18,Completed
+S10628,U1400,2026-08-24,App,Organic Search,Mobile,2,117,0,0,0,0.0,N/A
+S10629,U1937,2026-08-25,Web,Email,Mobile,1,26,1,0,0,0.0,N/A
+S10630,U1219,2026-08-25,Web,Social Media,Desktop,1,14,1,0,0,0.0,N/A
+S10631,U1277,2026-08-25,App,Social Media,Mobile,8,320,0,0,0,0.0,N/A
+S10632,U1623,2026-08-25,App,Social Media,Mobile,10,644,0,1,1,34.85,Completed
+S10633,U1013,2026-08-25,Web,Email,Desktop,6,359,0,1,0,408.21,Checkout Friction
+S10634,U1810,2026-08-25,Web,Paid Search,Desktop,5,358,0,0,0,0.0,N/A
+S10635,U1680,2026-08-25,Web,Organic Search,Desktop,1,28,1,0,0,0.0,N/A
+S10636,U1778,2026-08-25,Web,Direct,Desktop,10,654,0,0,0,0.0,N/A
+S10637,U1674,2026-08-25,Web,Social Media,Mobile,6,354,0,0,0,0.0,N/A
+S10638,U1901,2026-08-25,Web,Direct,Mobile,8,249,0,0,0,0.0,N/A
+S10639,U1685,2026-08-25,Web,Paid Search,Desktop,1,4,1,0,0,0.0,N/A
+S10640,U1881,2026-08-25,Web,Organic Search,Desktop,10,829,0,1,0,61.53,Just Browsing
+S10641,U1278,2026-08-25,Web,Paid Search,Mobile,3,219,0,1,0,394.59,Price Comparison
+S10642,U1615,2026-08-25,Web,Email,Mobile,1,21,1,0,0,0.0,N/A
+S10643,U1656,2026-08-25,Web,Direct,Desktop,3,209,0,0,0,0.0,N/A
+S10644,U1411,2026-08-25,Web,Paid Search,Desktop,3,188,0,0,0,0.0,N/A
+S10645,U1981,2026-08-25,Web,Organic Search,Mobile,13,437,0,1,0,307.81,High Shipping Cost
+S10646,U1643,2026-08-25,App,Paid Search,Mobile,11,333,0,1,0,146.69,High Shipping Cost
+S10647,U1363,2026-08-25,Web,Email,Desktop,7,314,0,0,0,0.0,N/A
+S10648,U1815,2026-08-25,App,Direct,Mobile,9,525,0,1,1,312.56,Completed
+S10649,U1653,2026-08-25,App,Social Media,Mobile,7,385,0,0,0,0.0,N/A
+S10650,U1596,2026-08-25,Web,Paid Search,Mobile,2,76,0,1,0,415.41,Checkout Friction
+S10651,U2005,2026-08-25,Web,Direct,Mobile,1,22,1,0,0,0.0,N/A
+S10652,U2179,2026-08-25,Web,Organic Search,Mobile,5,160,0,0,0,0.0,N/A
+S10653,U1496,2026-08-25,Web,Direct,Desktop,8,444,0,0,0,0.0,N/A
+S10654,U1667,2026-08-26,App,Paid Search,Mobile,5,383,0,1,0,353.75,High Shipping Cost
+S10655,U1770,2026-08-26,Web,Paid Search,Desktop,5,414,0,0,0,0.0,N/A
+S10656,U1574,2026-08-26,Web,Direct,Desktop,1,21,1,0,0,0.0,N/A
+S10657,U1804,2026-08-26,Web,Email,Mobile,5,206,0,0,0,0.0,N/A
+S10658,U1747,2026-08-26,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10659,U1233,2026-08-26,App,Social Media,Tablet,5,440,0,0,0,0.0,N/A
+S10660,U2154,2026-08-26,Web,Organic Search,Mobile,7,347,0,1,0,383.18,Just Browsing
+S10661,U1409,2026-08-26,Web,Paid Search,Desktop,1,28,1,0,0,0.0,N/A
+S10662,U2117,2026-08-26,App,Organic Search,Mobile,1,6,1,0,0,0.0,N/A
+S10663,U1368,2026-08-26,Web,Organic Search,Mobile,6,340,0,0,0,0.0,N/A
+S10664,U2126,2026-08-26,Web,Paid Search,Mobile,12,577,0,0,0,0.0,N/A
+S10665,U1055,2026-08-26,Web,Organic Search,Mobile,6,484,0,1,0,314.52,Just Browsing
+S10666,U1945,2026-08-26,Web,Paid Search,Mobile,1,22,1,0,0,0.0,N/A
+S10667,U1429,2026-08-26,Web,Email,Mobile,1,14,1,0,0,0.0,N/A
+S10668,U1897,2026-08-26,Web,Organic Search,Mobile,6,437,0,1,0,45.89,Checkout Friction
+S10669,U1596,2026-08-26,Web,Social Media,Desktop,7,352,0,1,1,234.2,Completed
+S10670,U1141,2026-08-26,Web,Paid Search,Mobile,2,183,0,1,1,62.33,Completed
+S10671,U1837,2026-08-26,Web,Direct,Mobile,8,685,0,0,0,0.0,N/A
+S10672,U2022,2026-08-26,App,Organic Search,Mobile,7,345,0,0,0,0.0,N/A
+S10673,U1285,2026-08-27,Web,Organic Search,Mobile,13,487,0,0,0,0.0,N/A
+S10674,U1620,2026-08-27,Web,Organic Search,Desktop,4,113,0,0,0,0.0,N/A
+S10675,U1495,2026-08-27,Web,Organic Search,Tablet,5,316,0,1,0,384.76,Price Comparison
+S10676,U1517,2026-08-27,App,Organic Search,Mobile,1,11,1,0,0,0.0,N/A
+S10677,U1315,2026-08-27,Web,Direct,Mobile,9,740,0,0,0,0.0,N/A
+S10678,U1866,2026-08-27,Web,Email,Desktop,10,649,0,0,0,0.0,N/A
+S10679,U1772,2026-08-27,App,Social Media,Mobile,6,478,0,0,0,0.0,N/A
+S10680,U1151,2026-08-27,App,Direct,Mobile,8,289,0,0,0,0.0,N/A
+S10681,U1919,2026-08-27,App,Organic Search,Mobile,5,253,0,1,1,199.57,Completed
+S10682,U1981,2026-08-27,Web,Organic Search,Desktop,3,149,0,0,0,0.0,N/A
+S10683,U2192,2026-08-27,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S10684,U1820,2026-08-27,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S10685,U2094,2026-08-27,App,Paid Search,Mobile,1,11,1,0,0,0.0,N/A
+S10686,U2037,2026-08-27,Web,Paid Search,Mobile,1,10,1,0,0,0.0,N/A
+S10687,U1856,2026-08-28,Web,Paid Search,Desktop,1,6,1,0,0,0.0,N/A
+S10688,U2113,2026-08-28,Web,Paid Search,Mobile,1,28,1,0,0,0.0,N/A
+S10689,U1075,2026-08-28,App,Social Media,Mobile,8,258,0,0,0,0.0,N/A
+S10690,U1736,2026-08-28,Web,Social Media,Mobile,9,285,0,1,0,338.26,Checkout Friction
+S10691,U2099,2026-08-28,Web,Organic Search,Desktop,1,7,1,0,0,0.0,N/A
+S10692,U1174,2026-08-28,Web,Email,Desktop,4,117,0,1,0,29.06,Payment Declined
+S10693,U1223,2026-08-28,Web,Email,Mobile,1,23,1,0,0,0.0,N/A
+S10694,U1508,2026-08-28,Web,Paid Search,Mobile,1,10,1,0,0,0.0,N/A
+S10695,U1727,2026-08-28,Web,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S10696,U1340,2026-08-28,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S10697,U1090,2026-08-28,Web,Email,Desktop,5,257,0,1,0,88.42,High Shipping Cost
+S10698,U2153,2026-08-28,Web,Social Media,Desktop,11,512,0,0,0,0.0,N/A
+S10699,U1818,2026-08-28,Web,Organic Search,Tablet,1,22,1,0,0,0.0,N/A
+S10700,U1679,2026-08-28,Web,Paid Search,Desktop,2,124,0,0,0,0.0,N/A
+S10701,U1881,2026-08-28,Web,Paid Search,Desktop,2,99,0,1,1,311.51,Completed
+S10702,U1216,2026-08-28,Web,Paid Search,Desktop,4,351,0,0,0,0.0,N/A
+S10703,U1021,2026-08-28,Web,Organic Search,Mobile,4,223,0,1,0,165.15,Checkout Friction
+S10704,U1201,2026-08-28,Web,Social Media,Desktop,1,11,1,0,0,0.0,N/A
+S10705,U1529,2026-08-28,Web,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S10706,U1454,2026-08-28,App,Social Media,Mobile,4,162,0,1,1,78.69,Completed
+S10707,U2045,2026-08-28,Web,Social Media,Mobile,2,117,0,1,0,220.02,High Shipping Cost
+S10708,U2062,2026-08-28,App,Social Media,Mobile,1,27,1,0,0,0.0,N/A
+S10709,U2142,2026-08-28,Web,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S10710,U2188,2026-08-28,App,Direct,Tablet,1,17,1,0,0,0.0,N/A
+S10711,U2178,2026-08-28,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S10712,U1452,2026-08-28,Web,Direct,Tablet,1,6,1,0,0,0.0,N/A
+S10713,U1912,2026-08-28,Web,Organic Search,Desktop,5,420,0,0,0,0.0,N/A
+S10714,U1766,2026-08-28,Web,Direct,Tablet,10,316,0,0,0,0.0,N/A
+S10715,U1801,2026-08-29,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S10716,U1948,2026-08-29,App,Organic Search,Mobile,22,762,0,1,0,183.25,Just Browsing
+S10717,U2024,2026-08-29,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S10718,U1308,2026-08-29,App,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S10719,U1706,2026-08-29,Web,Direct,Desktop,1,23,1,0,0,0.0,N/A
+S10720,U1050,2026-08-29,App,Direct,Mobile,6,322,0,1,0,192.76,High Shipping Cost
+S10721,U1988,2026-08-29,App,Paid Search,Mobile,6,496,0,0,0,0.0,N/A
+S10722,U1214,2026-08-29,Web,Organic Search,Desktop,3,253,0,0,0,0.0,N/A
+S10723,U1605,2026-08-29,Web,Organic Search,Mobile,4,236,0,0,0,0.0,N/A
+S10724,U1851,2026-08-29,App,Organic Search,Mobile,1,18,1,0,0,0.0,N/A
+S10725,U1175,2026-08-29,Web,Organic Search,Desktop,1,12,1,0,0,0.0,N/A
+S10726,U1237,2026-08-29,App,Email,Mobile,5,245,0,0,0,0.0,N/A
+S10727,U1290,2026-08-29,Web,Organic Search,Desktop,1,27,1,0,0,0.0,N/A
+S10728,U1713,2026-08-29,App,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10729,U1638,2026-08-29,Web,Organic Search,Desktop,5,151,0,0,0,0.0,N/A
+S10730,U1702,2026-08-29,Web,Organic Search,Mobile,7,277,0,0,0,0.0,N/A
+S10731,U1932,2026-08-29,Web,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S10732,U1423,2026-08-29,App,Direct,Mobile,2,142,0,0,0,0.0,N/A
+S10733,U2067,2026-08-29,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10734,U1989,2026-08-29,Web,Organic Search,Mobile,9,559,0,0,0,0.0,N/A
+S10735,U1713,2026-08-29,Web,Paid Search,Mobile,5,339,0,1,1,326.77,Completed
+S10736,U1975,2026-08-29,App,Organic Search,Mobile,3,120,0,0,0,0.0,N/A
+S10737,U1199,2026-08-29,Web,Organic Search,Mobile,6,362,0,1,0,94.86,Price Comparison
+S10738,U1897,2026-08-29,App,Email,Mobile,5,370,0,0,0,0.0,N/A
+S10739,U1926,2026-08-29,Web,Direct,Desktop,1,26,1,0,0,0.0,N/A
+S10740,U1653,2026-08-29,Web,Paid Search,Desktop,4,304,0,0,0,0.0,N/A
+S10741,U1137,2026-08-29,Web,Paid Search,Mobile,3,214,0,0,0,0.0,N/A
+S10742,U1614,2026-08-29,Web,Paid Search,Mobile,4,331,0,0,0,0.0,N/A
+S10743,U1091,2026-08-29,App,Paid Search,Mobile,6,388,0,0,0,0.0,N/A
+S10744,U1235,2026-08-29,Web,Direct,Tablet,13,679,0,1,0,36.12,Just Browsing
+S10745,U1046,2026-08-30,Web,Direct,Desktop,9,490,0,1,0,377.08,Price Comparison
+S10746,U1702,2026-08-30,App,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S10747,U1223,2026-08-30,Web,Paid Search,Mobile,3,175,0,1,0,121.47,Checkout Friction
+S10748,U1336,2026-08-30,Web,Paid Search,Tablet,1,6,1,0,0,0.0,N/A
+S10749,U1499,2026-08-30,App,Social Media,Tablet,8,276,0,1,0,92.06,High Shipping Cost
+S10750,U2056,2026-08-30,App,Direct,Mobile,1,25,1,0,0,0.0,N/A
+S10751,U1357,2026-08-30,Web,Paid Search,Desktop,7,479,0,0,0,0.0,N/A
+S10752,U2130,2026-08-30,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S10753,U1327,2026-08-30,App,Direct,Mobile,4,129,0,0,0,0.0,N/A
+S10754,U1677,2026-08-30,Web,Organic Search,Mobile,1,22,1,0,0,0.0,N/A
+S10755,U2146,2026-08-30,Web,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S10756,U1873,2026-08-30,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10757,U1946,2026-08-30,App,Direct,Mobile,1,19,1,0,0,0.0,N/A
+S10758,U1474,2026-08-30,Web,Organic Search,Desktop,3,240,0,1,1,143.31,Completed
+S10759,U1829,2026-08-30,App,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S10760,U1377,2026-08-30,App,Email,Mobile,3,229,0,0,0,0.0,N/A
+S10761,U1381,2026-08-30,Web,Organic Search,Mobile,5,241,0,1,0,418.51,High Shipping Cost
+S10762,U1885,2026-08-30,Web,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S10763,U1810,2026-08-30,Web,Paid Search,Tablet,4,322,0,1,0,158.05,Checkout Friction
+S10764,U1059,2026-08-30,App,Organic Search,Mobile,9,552,0,1,0,339.28,Checkout Friction
+S10765,U1404,2026-08-30,Web,Social Media,Mobile,1,13,1,0,0,0.0,N/A
+S10766,U1920,2026-08-30,Web,Organic Search,Mobile,13,837,0,1,0,183.91,Checkout Friction
+S10767,U1879,2026-08-31,App,Paid Search,Mobile,12,956,0,1,1,32.35,Completed
+S10768,U1796,2026-08-31,App,Direct,Mobile,10,676,0,1,1,405.04,Completed
+S10769,U1009,2026-08-31,Web,Direct,Desktop,27,1909,0,0,0,0.0,N/A
+S10770,U1439,2026-08-31,App,Direct,Tablet,3,192,0,0,0,0.0,N/A
+S10771,U1421,2026-08-31,Web,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S10772,U1570,2026-08-31,App,Organic Search,Mobile,7,273,0,1,0,295.7,Price Comparison
+S10773,U1128,2026-08-31,Web,Direct,Desktop,5,239,0,0,0,0.0,N/A
+S10774,U2182,2026-08-31,Web,Paid Search,Mobile,8,379,0,0,0,0.0,N/A
+S10775,U1208,2026-08-31,App,Social Media,Mobile,1,23,1,0,0,0.0,N/A
+S10776,U2099,2026-08-31,Web,Social Media,Desktop,1,11,1,0,0,0.0,N/A
+S10777,U1382,2026-08-31,Web,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S10778,U1749,2026-08-31,App,Paid Search,Mobile,1,13,1,0,0,0.0,N/A
+S10779,U1667,2026-08-31,App,Paid Search,Mobile,5,337,0,0,0,0.0,N/A
+S10780,U1403,2026-08-31,App,Social Media,Mobile,6,247,0,1,1,36.51,Completed
+S10781,U1937,2026-08-31,App,Paid Search,Mobile,1,21,1,0,0,0.0,N/A
+S10782,U1233,2026-08-31,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S10783,U1537,2026-08-31,Web,Social Media,Mobile,8,474,0,1,0,379.12,Checkout Friction
+S10784,U2002,2026-08-31,Web,Email,Desktop,8,283,0,0,0,0.0,N/A
+S10785,U2080,2026-08-31,Web,Paid Search,Desktop,4,150,0,0,0,0.0,N/A
+S10786,U1641,2026-08-31,App,Organic Search,Tablet,4,152,0,1,1,315.12,Completed
+S10787,U1795,2026-08-31,Web,Paid Search,Desktop,4,354,0,0,0,0.0,N/A
+S10788,U1803,2026-08-31,Web,Social Media,Mobile,10,476,0,0,0,0.0,N/A
+S10789,U1233,2026-08-31,Web,Email,Tablet,10,375,0,1,0,255.81,Checkout Friction
+S10790,U1712,2026-08-31,App,Organic Search,Mobile,3,147,0,1,0,67.19,Just Browsing
+S10791,U1720,2026-08-31,Web,Organic Search,Desktop,1,17,1,0,0,0.0,N/A
+S10792,U1937,2026-08-31,Web,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S10793,U1353,2026-08-31,Web,Paid Search,Tablet,1,21,1,0,0,0.0,N/A
+S10794,U1609,2026-08-31,Web,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S10795,U1173,2026-08-31,Web,Referral,Desktop,1,17,1,0,0,0.0,N/A
+S10796,U1274,2026-08-31,App,Organic Search,Mobile,7,317,0,0,0,0.0,N/A
+S10797,U1641,2026-08-31,App,Direct,Mobile,4,227,0,0,0,0.0,N/A
+S10798,U1241,2026-08-31,Web,Organic Search,Tablet,7,240,0,1,1,317.08,Completed
+S10799,U1488,2026-08-31,App,Paid Search,Tablet,1,25,1,0,0,0.0,N/A
+S10800,U1625,2026-08-31,App,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S10801,U1239,2026-08-31,App,Paid Search,Mobile,4,288,0,0,0,0.0,N/A
+S10802,U1374,2026-09-01,Web,Referral,Desktop,6,384,0,0,0,0.0,N/A
+S10803,U1764,2026-09-01,Web,Paid Search,Desktop,3,166,0,1,1,394.85,Completed
+S10804,U1289,2026-09-01,Web,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S10805,U2046,2026-09-01,Web,Organic Search,Desktop,4,285,0,0,0,0.0,N/A
+S10806,U1795,2026-09-01,App,Paid Search,Mobile,9,491,0,1,1,56.64,Completed
+S10807,U1856,2026-09-01,App,Paid Search,Mobile,9,704,0,0,0,0.0,N/A
+S10808,U1282,2026-09-01,App,Organic Search,Tablet,1,17,1,0,0,0.0,N/A
+S10809,U2177,2026-09-01,Web,Paid Search,Mobile,7,565,0,0,0,0.0,N/A
+S10810,U1785,2026-09-01,Web,Paid Search,Desktop,5,299,0,1,1,262.84,Completed
+S10811,U1866,2026-09-01,App,Direct,Mobile,3,163,0,0,0,0.0,N/A
+S10812,U1380,2026-09-01,App,Direct,Tablet,11,476,0,1,0,278.23,Checkout Friction
+S10813,U1996,2026-09-01,Web,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S10814,U2100,2026-09-01,App,Organic Search,Mobile,1,6,1,0,0,0.0,N/A
+S10815,U1354,2026-09-01,App,Organic Search,Mobile,1,11,1,0,0,0.0,N/A
+S10816,U2136,2026-09-01,Web,Direct,Desktop,9,704,0,0,0,0.0,N/A
+S10817,U1341,2026-09-01,Web,Paid Search,Desktop,4,325,0,0,0,0.0,N/A
+S10818,U2002,2026-09-01,Web,Organic Search,Mobile,5,191,0,1,0,259.24,High Shipping Cost
+S10819,U1591,2026-09-01,Web,Social Media,Mobile,1,6,1,0,0,0.0,N/A
+S10820,U1287,2026-09-01,Web,Social Media,Desktop,1,9,1,0,0,0.0,N/A
+S10821,U1383,2026-09-01,App,Paid Search,Mobile,5,291,0,1,1,399.5,Completed
+S10822,U1644,2026-09-01,Web,Organic Search,Desktop,8,559,0,0,0,0.0,N/A
+S10823,U1923,2026-09-01,Web,Social Media,Mobile,3,127,0,0,0,0.0,N/A
+S10824,U1109,2026-09-01,Web,Direct,Mobile,1,16,1,0,0,0.0,N/A
+S10825,U1735,2026-09-01,Web,Social Media,Desktop,4,273,0,1,0,403.42,Just Browsing
+S10826,U1019,2026-09-01,App,Social Media,Mobile,8,258,0,1,0,388.4,Checkout Friction
+S10827,U1992,2026-09-01,Web,Social Media,Mobile,6,221,0,0,0,0.0,N/A
+S10828,U1279,2026-09-01,Web,Paid Search,Desktop,1,12,1,0,0,0.0,N/A
+S10829,U1399,2026-09-01,App,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S10830,U1786,2026-09-01,Web,Direct,Mobile,1,17,1,0,0,0.0,N/A
+S10831,U2150,2026-09-01,Web,Direct,Tablet,10,678,0,0,0,0.0,N/A
+S10832,U2035,2026-09-02,Web,Social Media,Desktop,1,25,1,0,0,0.0,N/A
+S10833,U2013,2026-09-02,Web,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S10834,U1837,2026-09-02,Web,Organic Search,Desktop,7,259,0,1,0,128.41,High Shipping Cost
+S10835,U2007,2026-09-02,Web,Email,Mobile,7,393,0,0,0,0.0,N/A
+S10836,U1851,2026-09-02,Web,Social Media,Mobile,1,4,1,0,0,0.0,N/A
+S10837,U1909,2026-09-02,App,Email,Mobile,6,515,0,0,0,0.0,N/A
+S10838,U2000,2026-09-02,Web,Social Media,Desktop,1,10,1,0,0,0.0,N/A
+S10839,U1342,2026-09-02,Web,Direct,Mobile,5,387,0,0,0,0.0,N/A
+S10840,U1169,2026-09-02,App,Direct,Mobile,1,7,1,0,0,0.0,N/A
+S10841,U2157,2026-09-02,Web,Email,Desktop,6,204,0,0,0,0.0,N/A
+S10842,U1063,2026-09-02,App,Direct,Mobile,5,283,0,0,0,0.0,N/A
+S10843,U1451,2026-09-02,Web,Direct,Desktop,5,327,0,1,0,224.29,Payment Declined
+S10844,U1598,2026-09-02,App,Organic Search,Mobile,11,800,0,1,0,377.43,Payment Declined
+S10845,U1066,2026-09-02,Web,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S10846,U1562,2026-09-02,Web,Direct,Desktop,6,320,0,1,0,150.34,Payment Declined
+S10847,U1460,2026-09-02,Web,Organic Search,Desktop,1,7,1,0,0,0.0,N/A
+S10848,U2101,2026-09-02,App,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S10849,U1591,2026-09-02,Web,Organic Search,Desktop,12,998,0,0,0,0.0,N/A
+S10850,U1344,2026-09-02,Web,Organic Search,Desktop,2,97,0,0,0,0.0,N/A
+S10851,U1936,2026-09-02,Web,Organic Search,Desktop,5,248,0,1,0,377.61,High Shipping Cost
+S10852,U2158,2026-09-02,App,Paid Search,Tablet,4,306,0,0,0,0.0,N/A
+S10853,U2014,2026-09-02,Web,Email,Mobile,5,363,0,1,0,83.71,Just Browsing
+S10854,U2125,2026-09-02,App,Paid Search,Mobile,1,12,1,0,0,0.0,N/A
+S10855,U2046,2026-09-02,Web,Organic Search,Desktop,1,18,1,0,0,0.0,N/A
+S10856,U1231,2026-09-03,Web,Organic Search,Mobile,6,353,0,0,0,0.0,N/A
+S10857,U2172,2026-09-03,Web,Direct,Desktop,9,601,0,1,1,69.43,Completed
+S10858,U1233,2026-09-03,Web,Paid Search,Desktop,1,15,1,0,0,0.0,N/A
+S10859,U1548,2026-09-03,Web,Social Media,Desktop,1,13,1,0,0,0.0,N/A
+S10860,U2112,2026-09-03,Web,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S10861,U1751,2026-09-03,App,Social Media,Mobile,10,822,0,0,0,0.0,N/A
+S10862,U2110,2026-09-03,Web,Organic Search,Desktop,9,409,0,0,0,0.0,N/A
+S10863,U1085,2026-09-03,Web,Direct,Desktop,1,28,1,0,0,0.0,N/A
+S10864,U1903,2026-09-03,Web,Organic Search,Desktop,4,213,0,1,0,221.75,High Shipping Cost
+S10865,U2118,2026-09-03,Web,Email,Mobile,5,232,0,1,1,258.18,Completed
+S10866,U1447,2026-09-03,Web,Direct,Desktop,4,142,0,1,0,353.13,Price Comparison
+S10867,U1870,2026-09-03,Web,Paid Search,Mobile,8,399,0,0,0,0.0,N/A
+S10868,U1209,2026-09-03,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S10869,U1506,2026-09-03,App,Organic Search,Mobile,5,295,0,0,0,0.0,N/A
+S10870,U1609,2026-09-03,App,Direct,Mobile,12,993,0,1,1,366.0,Completed
+S10871,U1066,2026-09-03,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S10872,U1921,2026-09-03,Web,Direct,Desktop,11,738,0,1,0,182.55,Checkout Friction
+S10873,U1538,2026-09-03,App,Organic Search,Mobile,7,605,0,1,0,361.68,High Shipping Cost
+S10874,U1713,2026-09-03,Web,Direct,Mobile,7,330,0,1,0,218.88,Checkout Friction
+S10875,U1178,2026-09-03,Web,Social Media,Desktop,5,268,0,1,1,287.88,Completed
+S10876,U1899,2026-09-03,Web,Social Media,Desktop,11,684,0,0,0,0.0,N/A
+S10877,U1240,2026-09-03,App,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S10878,U1485,2026-09-03,App,Organic Search,Mobile,6,222,0,0,0,0.0,N/A
+S10879,U1429,2026-09-03,Web,Organic Search,Desktop,5,310,0,0,0,0.0,N/A
+S10880,U1718,2026-09-03,Web,Direct,Desktop,1,14,1,0,0,0.0,N/A
+S10881,U1876,2026-09-03,Web,Paid Search,Desktop,13,948,0,0,0,0.0,N/A
+S10882,U1339,2026-09-03,App,Paid Search,Mobile,13,811,0,0,0,0.0,N/A
+S10883,U1285,2026-09-03,Web,Organic Search,Desktop,6,302,0,0,0,0.0,N/A
+S10884,U1423,2026-09-04,Web,Organic Search,Tablet,7,424,0,1,1,75.48,Completed
+S10885,U1423,2026-09-04,App,Organic Search,Mobile,10,642,0,1,0,43.85,High Shipping Cost
+S10886,U1121,2026-09-04,Web,Social Media,Desktop,1,7,1,0,0,0.0,N/A
+S10887,U2167,2026-09-04,App,Organic Search,Mobile,12,663,0,1,1,309.52,Completed
+S10888,U1718,2026-09-04,Web,Paid Search,Mobile,1,22,1,0,0,0.0,N/A
+S10889,U2090,2026-09-04,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S10890,U1575,2026-09-04,Web,Direct,Desktop,1,27,1,0,0,0.0,N/A
+S10891,U2103,2026-09-04,App,Paid Search,Mobile,3,119,0,0,0,0.0,N/A
+S10892,U1344,2026-09-04,App,Email,Mobile,1,17,1,0,0,0.0,N/A
+S10893,U1662,2026-09-04,App,Email,Mobile,4,201,0,0,0,0.0,N/A
+S10894,U1599,2026-09-04,Web,Paid Search,Desktop,9,661,0,0,0,0.0,N/A
+S10895,U1592,2026-09-04,App,Email,Mobile,5,421,0,1,1,55.9,Completed
+S10896,U2172,2026-09-04,Web,Referral,Desktop,1,25,1,0,0,0.0,N/A
+S10897,U1547,2026-09-04,Web,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S10898,U2053,2026-09-04,App,Social Media,Mobile,1,16,1,0,0,0.0,N/A
+S10899,U1195,2026-09-04,Web,Organic Search,Tablet,1,9,1,0,0,0.0,N/A
+S10900,U1277,2026-09-04,Web,Direct,Mobile,7,423,0,0,0,0.0,N/A
+S10901,U1842,2026-09-04,Web,Organic Search,Mobile,3,220,0,1,0,346.19,High Shipping Cost
+S10902,U1121,2026-09-04,Web,Organic Search,Mobile,2,158,0,0,0,0.0,N/A
+S10903,U1567,2026-09-04,Web,Referral,Desktop,1,8,1,0,0,0.0,N/A
+S10904,U1259,2026-09-04,Web,Paid Search,Desktop,1,7,1,0,0,0.0,N/A
+S10905,U1271,2026-09-04,Web,Social Media,Desktop,9,663,0,0,0,0.0,N/A
+S10906,U1511,2026-09-04,App,Social Media,Mobile,1,24,1,0,0,0.0,N/A
+S10907,U1299,2026-09-04,App,Social Media,Mobile,1,11,1,0,0,0.0,N/A
+S10908,U1659,2026-09-04,Web,Referral,Mobile,7,509,0,1,0,143.86,High Shipping Cost
+S10909,U1506,2026-09-04,Web,Organic Search,Desktop,10,302,0,1,1,85.21,Completed
+S10910,U1804,2026-09-05,Web,Organic Search,Desktop,5,286,0,0,0,0.0,N/A
+S10911,U2002,2026-09-05,Web,Paid Search,Desktop,6,255,0,0,0,0.0,N/A
+S10912,U1291,2026-09-05,Web,Organic Search,Mobile,12,402,0,1,0,274.01,High Shipping Cost
+S10913,U2182,2026-09-05,App,Organic Search,Mobile,8,688,0,0,0,0.0,N/A
+S10914,U1550,2026-09-05,Web,Paid Search,Desktop,3,198,0,1,0,182.87,Checkout Friction
+S10915,U1848,2026-09-05,Web,Social Media,Desktop,8,600,0,1,0,48.98,High Shipping Cost
+S10916,U1768,2026-09-05,Web,Direct,Desktop,9,574,0,1,1,281.08,Completed
+S10917,U1925,2026-09-05,Web,Organic Search,Tablet,1,23,1,0,0,0.0,N/A
+S10918,U1154,2026-09-05,App,Direct,Mobile,11,585,0,0,0,0.0,N/A
+S10919,U1190,2026-09-05,App,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10920,U1825,2026-09-05,Web,Organic Search,Mobile,11,667,0,1,0,225.52,High Shipping Cost
+S10921,U2055,2026-09-05,App,Social Media,Mobile,11,762,0,1,1,140.89,Completed
+S10922,U1569,2026-09-05,Web,Direct,Tablet,8,672,0,0,0,0.0,N/A
+S10923,U1755,2026-09-05,App,Social Media,Mobile,5,415,0,0,0,0.0,N/A
+S10924,U1931,2026-09-05,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S10925,U1999,2026-09-05,Web,Social Media,Desktop,1,19,1,0,0,0.0,N/A
+S10926,U1670,2026-09-05,Web,Direct,Mobile,1,10,1,0,0,0.0,N/A
+S10927,U2191,2026-09-05,Web,Direct,Mobile,1,19,1,0,0,0.0,N/A
+S10928,U1005,2026-09-05,Web,Direct,Mobile,1,17,1,0,0,0.0,N/A
+S10929,U1190,2026-09-05,App,Social Media,Mobile,4,248,0,1,1,244.95,Completed
+S10930,U1938,2026-09-05,Web,Direct,Mobile,1,12,1,0,0,0.0,N/A
+S10931,U1733,2026-09-05,Web,Direct,Desktop,4,156,0,0,0,0.0,N/A
+S10932,U1129,2026-09-05,App,Referral,Mobile,6,181,0,1,0,70.02,Price Comparison
+S10933,U2094,2026-09-05,App,Social Media,Mobile,2,123,0,0,0,0.0,N/A
+S10934,U1814,2026-09-05,Web,Paid Search,Tablet,13,1014,0,0,0,0.0,N/A
+S10935,U1446,2026-09-05,Web,Direct,Desktop,6,251,0,0,0,0.0,N/A
+S10936,U1879,2026-09-05,Web,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S10937,U1433,2026-09-05,Web,Organic Search,Mobile,3,188,0,0,0,0.0,N/A
+S10938,U2013,2026-09-05,App,Direct,Mobile,3,132,0,0,0,0.0,N/A
+S10939,U1549,2026-09-05,Web,Email,Desktop,3,128,0,1,0,66.64,High Shipping Cost
+S10940,U1661,2026-09-06,Web,Email,Desktop,8,419,0,0,0,0.0,N/A
+S10941,U1580,2026-09-06,Web,Paid Search,Desktop,5,407,0,0,0,0.0,N/A
+S10942,U1691,2026-09-06,Web,Paid Search,Desktop,5,203,0,1,1,79.42,Completed
+S10943,U2120,2026-09-06,App,Organic Search,Mobile,6,321,0,1,0,344.61,Just Browsing
+S10944,U2183,2026-09-06,App,Referral,Mobile,5,177,0,1,0,323.16,High Shipping Cost
+S10945,U1267,2026-09-06,Web,Referral,Tablet,2,96,0,0,0,0.0,N/A
+S10946,U2159,2026-09-06,Web,Direct,Desktop,1,17,1,0,0,0.0,N/A
+S10947,U1993,2026-09-06,Web,Social Media,Desktop,1,17,1,0,0,0.0,N/A
+S10948,U1703,2026-09-06,App,Direct,Mobile,7,606,0,0,0,0.0,N/A
+S10949,U1099,2026-09-06,App,Direct,Mobile,11,354,0,1,1,28.93,Completed
+S10950,U1094,2026-09-06,Web,Organic Search,Mobile,4,146,0,1,0,412.87,Checkout Friction
+S10951,U1203,2026-09-06,Web,Paid Search,Desktop,1,28,1,0,0,0.0,N/A
+S10952,U1941,2026-09-06,App,Direct,Mobile,1,24,1,0,0,0.0,N/A
+S10953,U1033,2026-09-06,Web,Direct,Mobile,1,22,1,0,0,0.0,N/A
+S10954,U1254,2026-09-06,App,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S10955,U1323,2026-09-06,Web,Email,Desktop,4,342,0,0,0,0.0,N/A
+S10956,U1903,2026-09-06,Web,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S10957,U1934,2026-09-06,Web,Paid Search,Desktop,7,599,0,0,0,0.0,N/A
+S10958,U1001,2026-09-06,Web,Direct,Desktop,1,15,1,0,0,0.0,N/A
+S10959,U1876,2026-09-06,Web,Direct,Mobile,1,12,1,0,0,0.0,N/A
+S10960,U1414,2026-09-06,App,Direct,Mobile,5,339,0,0,0,0.0,N/A
+S10961,U1270,2026-09-06,Web,Organic Search,Desktop,5,234,0,0,0,0.0,N/A
+S10962,U1618,2026-09-06,Web,Organic Search,Tablet,5,297,0,0,0,0.0,N/A
+S10963,U1325,2026-09-06,Web,Direct,Desktop,3,162,0,0,0,0.0,N/A
+S10964,U1561,2026-09-06,Web,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S10965,U1191,2026-09-06,Web,Organic Search,Desktop,1,27,1,0,0,0.0,N/A
+S10966,U1738,2026-09-06,Web,Direct,Mobile,8,322,0,0,0,0.0,N/A
+S10967,U1512,2026-09-06,App,Paid Search,Tablet,1,6,1,0,0,0.0,N/A
+S10968,U1168,2026-09-06,Web,Direct,Desktop,6,312,0,1,0,276.1,Checkout Friction
+S10969,U1761,2026-09-06,Web,Social Media,Mobile,6,406,0,1,0,353.73,Price Comparison
+S10970,U1338,2026-09-06,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S10971,U1106,2026-09-06,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S10972,U1811,2026-09-06,App,Social Media,Mobile,5,255,0,0,0,0.0,N/A
+S10973,U1625,2026-09-07,App,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S10974,U1479,2026-09-07,Web,Direct,Mobile,4,161,0,1,0,316.06,Price Comparison
+S10975,U1879,2026-09-07,Web,Social Media,Desktop,4,346,0,0,0,0.0,N/A
+S10976,U1186,2026-09-07,Web,Social Media,Tablet,4,299,0,0,0,0.0,N/A
+S10977,U1194,2026-09-07,Web,Referral,Desktop,1,13,1,0,0,0.0,N/A
+S10978,U1002,2026-09-07,Web,Paid Search,Desktop,1,26,1,0,0,0.0,N/A
+S10979,U1437,2026-09-07,Web,Paid Search,Mobile,11,427,0,0,0,0.0,N/A
+S10980,U1976,2026-09-07,Web,Paid Search,Mobile,1,14,1,0,0,0.0,N/A
+S10981,U1159,2026-09-07,Web,Organic Search,Mobile,6,260,0,0,0,0.0,N/A
+S10982,U1271,2026-09-07,App,Direct,Mobile,1,17,1,0,0,0.0,N/A
+S10983,U1463,2026-09-07,Web,Organic Search,Tablet,3,95,0,1,0,375.96,Price Comparison
+S10984,U2063,2026-09-07,Web,Email,Desktop,5,283,0,1,1,245.79,Completed
+S10985,U1911,2026-09-07,App,Direct,Mobile,12,820,0,0,0,0.0,N/A
+S10986,U1019,2026-09-07,Web,Direct,Desktop,9,682,0,0,0,0.0,N/A
+S10987,U1016,2026-09-07,App,Paid Search,Mobile,8,314,0,0,0,0.0,N/A
+S10988,U1703,2026-09-07,Web,Organic Search,Mobile,4,229,0,0,0,0.0,N/A
+S10989,U1246,2026-09-07,Web,Organic Search,Mobile,3,181,0,0,0,0.0,N/A
+S10990,U1864,2026-09-07,App,Paid Search,Mobile,4,123,0,0,0,0.0,N/A
+S10991,U1270,2026-09-07,App,Organic Search,Mobile,10,393,0,0,0,0.0,N/A
+S10992,U1978,2026-09-07,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S10993,U1145,2026-09-07,Web,Email,Desktop,3,114,0,1,1,171.73,Completed
+S10994,U1468,2026-09-07,Web,Email,Desktop,15,901,0,0,0,0.0,N/A
+S10995,U1784,2026-09-07,Web,Direct,Desktop,1,22,1,0,0,0.0,N/A
+S10996,U1182,2026-09-07,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S10997,U1209,2026-09-07,App,Social Media,Mobile,6,254,0,0,0,0.0,N/A
+S10998,U1211,2026-09-07,Web,Email,Mobile,14,538,0,1,0,368.82,High Shipping Cost
+S10999,U1641,2026-09-08,App,Organic Search,Mobile,5,343,0,0,0,0.0,N/A
+S11000,U1752,2026-09-08,Web,Direct,Desktop,8,503,0,1,0,79.72,High Shipping Cost
+S11001,U1612,2026-09-08,Web,Organic Search,Mobile,4,301,0,1,0,312.51,High Shipping Cost
+S11002,U1280,2026-09-08,Web,Social Media,Desktop,7,494,0,1,0,380.6,High Shipping Cost
+S11003,U1783,2026-09-08,App,Referral,Mobile,1,25,1,0,0,0.0,N/A
+S11004,U1272,2026-09-08,App,Organic Search,Mobile,6,464,0,0,0,0.0,N/A
+S11005,U1292,2026-09-08,App,Email,Mobile,6,436,0,0,0,0.0,N/A
+S11006,U1140,2026-09-08,App,Direct,Tablet,2,154,0,0,0,0.0,N/A
+S11007,U2086,2026-09-08,App,Referral,Mobile,1,21,1,0,0,0.0,N/A
+S11008,U2153,2026-09-08,App,Paid Search,Mobile,1,23,1,0,0,0.0,N/A
+S11009,U1017,2026-09-08,Web,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S11010,U1336,2026-09-08,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S11011,U1901,2026-09-08,Web,Paid Search,Mobile,5,405,0,0,0,0.0,N/A
+S11012,U1719,2026-09-08,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S11013,U1436,2026-09-08,App,Referral,Tablet,15,601,0,1,1,106.29,Completed
+S11014,U1310,2026-09-08,Web,Social Media,Desktop,5,348,0,1,0,235.75,Price Comparison
+S11015,U1843,2026-09-08,App,Social Media,Mobile,13,779,0,1,0,96.3,Price Comparison
+S11016,U1906,2026-09-08,App,Email,Mobile,3,163,0,1,0,412.02,Just Browsing
+S11017,U1444,2026-09-08,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S11018,U1177,2026-09-08,Web,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S11019,U1205,2026-09-08,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11020,U1286,2026-09-08,Web,Organic Search,Desktop,2,90,0,0,0,0.0,N/A
+S11021,U1252,2026-09-08,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S11022,U1786,2026-09-08,Web,Paid Search,Mobile,1,16,1,0,0,0.0,N/A
+S11023,U1719,2026-09-08,App,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S11024,U1879,2026-09-08,App,Organic Search,Mobile,6,301,0,1,0,351.96,Payment Declined
+S11025,U1644,2026-09-08,App,Organic Search,Mobile,1,28,1,0,0,0.0,N/A
+S11026,U1286,2026-09-08,Web,Organic Search,Desktop,5,241,0,0,0,0.0,N/A
+S11027,U1507,2026-09-08,App,Referral,Mobile,2,76,0,1,0,208.61,High Shipping Cost
+S11028,U1567,2026-09-08,App,Social Media,Mobile,1,17,1,0,0,0.0,N/A
+S11029,U1172,2026-09-09,Web,Referral,Mobile,6,188,0,0,0,0.0,N/A
+S11030,U1508,2026-09-09,App,Paid Search,Mobile,8,288,0,0,0,0.0,N/A
+S11031,U2133,2026-09-09,Web,Organic Search,Mobile,3,118,0,0,0,0.0,N/A
+S11032,U1583,2026-09-09,Web,Social Media,Desktop,1,24,1,0,0,0.0,N/A
+S11033,U1054,2026-09-09,Web,Paid Search,Mobile,2,154,0,0,0,0.0,N/A
+S11034,U1617,2026-09-09,Web,Organic Search,Desktop,5,400,0,0,0,0.0,N/A
+S11035,U1420,2026-09-09,Web,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S11036,U2060,2026-09-09,App,Organic Search,Mobile,23,704,0,0,0,0.0,N/A
+S11037,U2043,2026-09-09,Web,Organic Search,Mobile,6,421,0,1,0,393.74,Payment Declined
+S11038,U1386,2026-09-09,App,Paid Search,Mobile,6,507,0,0,0,0.0,N/A
+S11039,U1802,2026-09-09,Web,Direct,Desktop,9,409,0,0,0,0.0,N/A
+S11040,U1605,2026-09-09,Web,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S11041,U1111,2026-09-09,Web,Organic Search,Mobile,5,319,0,1,0,181.15,Checkout Friction
+S11042,U1490,2026-09-09,App,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S11043,U2013,2026-09-09,Web,Organic Search,Desktop,5,283,0,0,0,0.0,N/A
+S11044,U1790,2026-09-09,App,Paid Search,Mobile,7,356,0,0,0,0.0,N/A
+S11045,U1230,2026-09-09,App,Social Media,Mobile,8,613,0,1,0,286.6,High Shipping Cost
+S11046,U1493,2026-09-09,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S11047,U2023,2026-09-09,Web,Organic Search,Desktop,1,26,1,0,0,0.0,N/A
+S11048,U1145,2026-09-09,Web,Paid Search,Desktop,1,4,1,0,0,0.0,N/A
+S11049,U2081,2026-09-09,App,Organic Search,Mobile,5,135,0,0,0,0.0,N/A
+S11050,U1024,2026-09-09,Web,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S11051,U1739,2026-09-09,App,Social Media,Mobile,4,322,0,0,0,0.0,N/A
+S11052,U1648,2026-09-09,Web,Organic Search,Tablet,4,273,0,0,0,0.0,N/A
+S11053,U1270,2026-09-09,App,Direct,Mobile,6,505,0,0,0,0.0,N/A
+S11054,U1792,2026-09-09,App,Paid Search,Mobile,6,501,0,0,0,0.0,N/A
+S11055,U2164,2026-09-09,App,Organic Search,Mobile,10,395,0,1,0,171.34,Just Browsing
+S11056,U1861,2026-09-09,Web,Direct,Desktop,1,27,1,0,0,0.0,N/A
+S11057,U1748,2026-09-09,App,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S11058,U2118,2026-09-10,Web,Paid Search,Desktop,10,757,0,1,0,347.43,Price Comparison
+S11059,U1353,2026-09-10,Web,Organic Search,Mobile,7,307,0,0,0,0.0,N/A
+S11060,U1964,2026-09-10,App,Paid Search,Mobile,7,226,0,0,0,0.0,N/A
+S11061,U1149,2026-09-10,App,Organic Search,Mobile,6,406,0,1,0,413.78,Price Comparison
+S11062,U1034,2026-09-10,App,Social Media,Mobile,1,12,1,0,0,0.0,N/A
+S11063,U1138,2026-09-10,App,Organic Search,Mobile,6,361,0,0,0,0.0,N/A
+S11064,U1028,2026-09-10,Web,Paid Search,Mobile,4,287,0,0,0,0.0,N/A
+S11065,U1536,2026-09-10,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S11066,U1441,2026-09-10,App,Direct,Mobile,18,685,0,0,0,0.0,N/A
+S11067,U1081,2026-09-10,Web,Direct,Desktop,15,947,0,1,1,292.8,Completed
+S11068,U1123,2026-09-10,Web,Direct,Desktop,6,408,0,1,0,246.25,Price Comparison
+S11069,U1815,2026-09-10,Web,Social Media,Desktop,5,343,0,0,0,0.0,N/A
+S11070,U2037,2026-09-10,Web,Social Media,Desktop,1,17,1,0,0,0.0,N/A
+S11071,U1586,2026-09-10,Web,Organic Search,Tablet,1,25,1,0,0,0.0,N/A
+S11072,U2026,2026-09-10,Web,Paid Search,Desktop,6,374,0,0,0,0.0,N/A
+S11073,U1850,2026-09-10,Web,Social Media,Desktop,1,27,1,0,0,0.0,N/A
+S11074,U1867,2026-09-10,Web,Referral,Desktop,1,12,1,0,0,0.0,N/A
+S11075,U1823,2026-09-10,App,Email,Mobile,9,589,0,1,0,179.78,Price Comparison
+S11076,U1168,2026-09-10,Web,Paid Search,Desktop,9,715,0,0,0,0.0,N/A
+S11077,U2098,2026-09-10,Web,Organic Search,Desktop,1,26,1,0,0,0.0,N/A
+S11078,U2101,2026-09-10,App,Paid Search,Mobile,5,170,0,1,0,155.04,Checkout Friction
+S11079,U1312,2026-09-10,Web,Social Media,Mobile,13,418,0,1,1,34.49,Completed
+S11080,U1568,2026-09-10,App,Paid Search,Mobile,5,416,0,1,1,212.06,Completed
+S11081,U1171,2026-09-10,App,Paid Search,Mobile,6,498,0,0,0,0.0,N/A
+S11082,U1634,2026-09-10,Web,Social Media,Tablet,1,6,1,0,0,0.0,N/A
+S11083,U1161,2026-09-10,Web,Paid Search,Desktop,4,289,0,0,0,0.0,N/A
+S11084,U2047,2026-09-10,App,Social Media,Mobile,10,662,0,1,0,48.97,Checkout Friction
+S11085,U1416,2026-09-10,App,Paid Search,Mobile,1,26,1,0,0,0.0,N/A
+S11086,U1318,2026-09-11,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S11087,U2098,2026-09-11,Web,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S11088,U1669,2026-09-11,Web,Social Media,Desktop,1,23,1,0,0,0.0,N/A
+S11089,U1800,2026-09-11,App,Organic Search,Mobile,10,331,0,0,0,0.0,N/A
+S11090,U1135,2026-09-11,Web,Organic Search,Desktop,2,105,0,0,0,0.0,N/A
+S11091,U1635,2026-09-11,App,Email,Mobile,4,223,0,0,0,0.0,N/A
+S11092,U1895,2026-09-11,App,Organic Search,Mobile,6,399,0,0,0,0.0,N/A
+S11093,U1488,2026-09-11,Web,Direct,Desktop,5,309,0,0,0,0.0,N/A
+S11094,U1118,2026-09-11,Web,Direct,Mobile,1,25,1,0,0,0.0,N/A
+S11095,U1500,2026-09-11,Web,Paid Search,Desktop,4,254,0,1,0,101.03,High Shipping Cost
+S11096,U1176,2026-09-11,Web,Direct,Mobile,10,362,0,0,0,0.0,N/A
+S11097,U1889,2026-09-11,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S11098,U1237,2026-09-11,Web,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S11099,U1928,2026-09-11,App,Paid Search,Mobile,1,17,1,0,0,0.0,N/A
+S11100,U1112,2026-09-11,Web,Direct,Mobile,5,358,0,1,0,79.38,Payment Declined
+S11101,U1633,2026-09-11,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S11102,U1359,2026-09-11,App,Direct,Mobile,3,220,0,1,1,374.66,Completed
+S11103,U1244,2026-09-11,App,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S11104,U1025,2026-09-11,App,Organic Search,Tablet,3,152,0,0,0,0.0,N/A
+S11105,U1281,2026-09-11,App,Organic Search,Mobile,4,282,0,1,1,225.31,Completed
+S11106,U1023,2026-09-11,Web,Organic Search,Desktop,7,406,0,1,1,104.15,Completed
+S11107,U1335,2026-09-11,Web,Social Media,Desktop,2,99,0,0,0,0.0,N/A
+S11108,U2016,2026-09-11,App,Organic Search,Mobile,4,259,0,0,0,0.0,N/A
+S11109,U1710,2026-09-11,App,Email,Mobile,11,732,0,0,0,0.0,N/A
+S11110,U2071,2026-09-11,Web,Referral,Tablet,8,311,0,0,0,0.0,N/A
+S11111,U2059,2026-09-11,App,Direct,Tablet,5,176,0,1,0,26.46,Just Browsing
+S11112,U1530,2026-09-11,Web,Organic Search,Desktop,1,23,1,0,0,0.0,N/A
+S11113,U1341,2026-09-11,Web,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S11114,U1761,2026-09-12,Web,Social Media,Mobile,8,662,0,0,0,0.0,N/A
+S11115,U1259,2026-09-12,Web,Paid Search,Desktop,12,656,0,0,0,0.0,N/A
+S11116,U1550,2026-09-12,Web,Organic Search,Mobile,1,4,1,0,0,0.0,N/A
+S11117,U1241,2026-09-12,Web,Paid Search,Mobile,1,4,1,0,0,0.0,N/A
+S11118,U1060,2026-09-12,App,Social Media,Tablet,6,237,0,0,0,0.0,N/A
+S11119,U1686,2026-09-12,Web,Social Media,Desktop,3,242,0,1,0,36.73,Checkout Friction
+S11120,U1879,2026-09-12,Web,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S11121,U1557,2026-09-12,App,Direct,Mobile,7,377,0,1,0,102.42,High Shipping Cost
+S11122,U2072,2026-09-12,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11123,U1130,2026-09-12,App,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S11124,U1538,2026-09-12,App,Social Media,Tablet,1,24,1,0,0,0.0,N/A
+S11125,U2180,2026-09-12,App,Organic Search,Mobile,7,265,0,0,0,0.0,N/A
+S11126,U1157,2026-09-12,Web,Organic Search,Mobile,1,11,1,0,0,0.0,N/A
+S11127,U2016,2026-09-12,Web,Organic Search,Desktop,10,525,0,0,0,0.0,N/A
+S11128,U1932,2026-09-12,Web,Social Media,Desktop,6,426,0,0,0,0.0,N/A
+S11129,U2046,2026-09-12,Web,Social Media,Desktop,1,8,1,0,0,0.0,N/A
+S11130,U1737,2026-09-12,Web,Direct,Desktop,5,187,0,1,0,174.39,High Shipping Cost
+S11131,U1113,2026-09-12,App,Social Media,Mobile,4,280,0,0,0,0.0,N/A
+S11132,U2023,2026-09-12,Web,Organic Search,Mobile,4,265,0,0,0,0.0,N/A
+S11133,U2160,2026-09-12,Web,Paid Search,Mobile,1,8,1,0,0,0.0,N/A
+S11134,U1341,2026-09-12,Web,Paid Search,Desktop,1,5,1,0,0,0.0,N/A
+S11135,U1753,2026-09-12,App,Organic Search,Mobile,3,134,0,0,0,0.0,N/A
+S11136,U1322,2026-09-12,Web,Paid Search,Desktop,4,242,0,0,0,0.0,N/A
+S11137,U1522,2026-09-12,App,Email,Mobile,6,504,0,1,1,225.9,Completed
+S11138,U1210,2026-09-12,Web,Organic Search,Mobile,11,690,0,0,0,0.0,N/A
+S11139,U2175,2026-09-12,Web,Organic Search,Mobile,9,458,0,0,0,0.0,N/A
+S11140,U1236,2026-09-12,Web,Organic Search,Mobile,3,198,0,1,1,183.37,Completed
+S11141,U1467,2026-09-12,App,Organic Search,Mobile,14,446,0,1,1,105.19,Completed
+S11142,U2042,2026-09-13,Web,Email,Desktop,4,208,0,0,0,0.0,N/A
+S11143,U1005,2026-09-13,App,Paid Search,Mobile,8,672,0,1,1,58.48,Completed
+S11144,U1090,2026-09-13,Web,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S11145,U1025,2026-09-13,Web,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S11146,U1500,2026-09-13,App,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S11147,U1094,2026-09-13,App,Paid Search,Mobile,10,583,0,1,1,186.54,Completed
+S11148,U1966,2026-09-13,App,Paid Search,Mobile,1,16,1,0,0,0.0,N/A
+S11149,U1745,2026-09-13,App,Direct,Mobile,1,18,1,0,0,0.0,N/A
+S11150,U1784,2026-09-13,App,Referral,Tablet,1,24,1,0,0,0.0,N/A
+S11151,U1307,2026-09-13,App,Social Media,Mobile,1,6,1,0,0,0.0,N/A
+S11152,U1366,2026-09-13,App,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S11153,U1072,2026-09-13,App,Social Media,Mobile,8,558,0,0,0,0.0,N/A
+S11154,U2132,2026-09-13,App,Organic Search,Mobile,3,100,0,1,0,40.12,Price Comparison
+S11155,U1858,2026-09-13,Web,Organic Search,Desktop,1,14,1,0,0,0.0,N/A
+S11156,U1459,2026-09-13,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S11157,U1659,2026-09-13,Web,Paid Search,Mobile,5,367,0,1,0,263.59,Checkout Friction
+S11158,U1508,2026-09-13,App,Paid Search,Mobile,7,544,0,0,0,0.0,N/A
+S11159,U1852,2026-09-13,App,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S11160,U1655,2026-09-13,Web,Email,Mobile,1,15,1,0,0,0.0,N/A
+S11161,U1555,2026-09-13,App,Paid Search,Mobile,15,835,0,0,0,0.0,N/A
+S11162,U1159,2026-09-13,Web,Paid Search,Desktop,8,255,0,0,0,0.0,N/A
+S11163,U2170,2026-09-13,Web,Organic Search,Desktop,7,283,0,1,0,310.72,High Shipping Cost
+S11164,U1763,2026-09-13,App,Organic Search,Mobile,1,22,1,0,0,0.0,N/A
+S11165,U1244,2026-09-13,Web,Paid Search,Desktop,9,716,0,0,0,0.0,N/A
+S11166,U2028,2026-09-13,App,Paid Search,Mobile,5,390,0,1,1,99.2,Completed
+S11167,U1107,2026-09-13,App,Social Media,Mobile,8,357,0,0,0,0.0,N/A
+S11168,U1367,2026-09-13,Web,Organic Search,Tablet,7,364,0,0,0,0.0,N/A
+S11169,U1457,2026-09-13,Web,Organic Search,Desktop,1,27,1,0,0,0.0,N/A
+S11170,U2056,2026-09-13,Web,Paid Search,Desktop,1,25,1,0,0,0.0,N/A
+S11171,U1094,2026-09-14,Web,Organic Search,Desktop,6,305,0,0,0,0.0,N/A
+S11172,U1821,2026-09-14,App,Organic Search,Mobile,15,844,0,1,0,256.85,High Shipping Cost
+S11173,U1141,2026-09-14,App,Direct,Mobile,1,8,1,0,0,0.0,N/A
+S11174,U1952,2026-09-14,Web,Organic Search,Mobile,1,14,1,0,0,0.0,N/A
+S11175,U1578,2026-09-14,App,Direct,Mobile,6,509,0,0,0,0.0,N/A
+S11176,U1636,2026-09-14,Web,Organic Search,Mobile,2,119,0,1,0,179.3,Just Browsing
+S11177,U1670,2026-09-14,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11178,U1176,2026-09-14,Web,Paid Search,Desktop,1,18,1,0,0,0.0,N/A
+S11179,U2132,2026-09-14,App,Social Media,Mobile,11,529,0,1,0,291.58,High Shipping Cost
+S11180,U1935,2026-09-14,Web,Paid Search,Desktop,7,492,0,1,1,103.6,Completed
+S11181,U1016,2026-09-14,App,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S11182,U1755,2026-09-14,Web,Organic Search,Desktop,1,25,1,0,0,0.0,N/A
+S11183,U1410,2026-09-14,App,Social Media,Mobile,6,342,0,1,0,29.36,Checkout Friction
+S11184,U1597,2026-09-14,App,Organic Search,Tablet,5,270,0,0,0,0.0,N/A
+S11185,U2154,2026-09-14,Web,Direct,Desktop,1,17,1,0,0,0.0,N/A
+S11186,U1622,2026-09-14,App,Direct,Mobile,8,281,0,0,0,0.0,N/A
+S11187,U1496,2026-09-14,App,Email,Mobile,2,74,0,1,1,348.07,Completed
+S11188,U1950,2026-09-14,Web,Paid Search,Desktop,1,22,1,0,0,0.0,N/A
+S11189,U1754,2026-09-14,Web,Organic Search,Desktop,5,332,0,0,0,0.0,N/A
+S11190,U2010,2026-09-14,App,Organic Search,Mobile,4,185,0,1,0,81.36,High Shipping Cost
+S11191,U1400,2026-09-14,Web,Social Media,Mobile,1,11,1,0,0,0.0,N/A
+S11192,U2119,2026-09-14,Web,Paid Search,Mobile,12,808,0,1,0,252.57,Checkout Friction
+S11193,U1502,2026-09-14,Web,Social Media,Mobile,1,18,1,0,0,0.0,N/A
+S11194,U1308,2026-09-14,App,Organic Search,Tablet,1,26,1,0,0,0.0,N/A
+S11195,U1013,2026-09-15,Web,Paid Search,Mobile,8,464,0,0,0,0.0,N/A
+S11196,U1839,2026-09-15,App,Organic Search,Mobile,2,112,0,1,0,269.01,Checkout Friction
+S11197,U1048,2026-09-15,App,Referral,Mobile,6,428,0,0,0,0.0,N/A
+S11198,U1477,2026-09-15,App,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S11199,U2109,2026-09-15,App,Email,Mobile,3,130,0,1,0,273.09,High Shipping Cost
+S11200,U1709,2026-09-15,Web,Organic Search,Desktop,10,738,0,0,0,0.0,N/A
+S11201,U1019,2026-09-15,App,Direct,Mobile,9,722,0,1,1,170.65,Completed
+S11202,U1686,2026-09-15,Web,Direct,Desktop,6,479,0,0,0,0.0,N/A
+S11203,U1002,2026-09-15,Web,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S11204,U1770,2026-09-15,Web,Social Media,Mobile,1,18,1,0,0,0.0,N/A
+S11205,U1629,2026-09-15,Web,Email,Desktop,1,24,1,0,0,0.0,N/A
+S11206,U1212,2026-09-15,App,Email,Tablet,4,322,0,1,1,319.65,Completed
+S11207,U1420,2026-09-15,App,Direct,Mobile,9,271,0,1,0,387.27,Checkout Friction
+S11208,U2085,2026-09-15,Web,Organic Search,Desktop,6,380,0,1,0,241.63,Price Comparison
+S11209,U1487,2026-09-15,Web,Organic Search,Desktop,4,167,0,0,0,0.0,N/A
+S11210,U1859,2026-09-15,App,Referral,Mobile,9,346,0,0,0,0.0,N/A
+S11211,U2007,2026-09-15,Web,Organic Search,Desktop,1,7,1,0,0,0.0,N/A
+S11212,U1122,2026-09-15,Web,Direct,Desktop,7,380,0,1,0,326.62,Just Browsing
+S11213,U1291,2026-09-15,Web,Direct,Desktop,1,15,1,0,0,0.0,N/A
+S11214,U1573,2026-09-15,App,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S11215,U1190,2026-09-15,App,Referral,Mobile,1,25,1,0,0,0.0,N/A
+S11216,U1089,2026-09-15,Web,Organic Search,Mobile,7,394,0,0,0,0.0,N/A
+S11217,U1474,2026-09-15,Web,Paid Search,Desktop,3,204,0,0,0,0.0,N/A
+S11218,U2064,2026-09-16,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S11219,U1845,2026-09-16,App,Paid Search,Mobile,3,108,0,0,0,0.0,N/A
+S11220,U1762,2026-09-16,Web,Organic Search,Desktop,4,212,0,1,0,31.34,High Shipping Cost
+S11221,U1938,2026-09-16,App,Paid Search,Mobile,1,10,1,0,0,0.0,N/A
+S11222,U1173,2026-09-16,Web,Social Media,Mobile,3,101,0,0,0,0.0,N/A
+S11223,U2189,2026-09-16,Web,Email,Desktop,1,25,1,0,0,0.0,N/A
+S11224,U1195,2026-09-16,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S11225,U2035,2026-09-16,Web,Paid Search,Desktop,1,20,1,0,0,0.0,N/A
+S11226,U1273,2026-09-16,App,Email,Mobile,1,14,1,0,0,0.0,N/A
+S11227,U1807,2026-09-16,Web,Organic Search,Desktop,1,24,1,0,0,0.0,N/A
+S11228,U1153,2026-09-16,Web,Organic Search,Tablet,1,10,1,0,0,0.0,N/A
+S11229,U2162,2026-09-16,App,Organic Search,Mobile,4,232,0,1,0,109.44,Checkout Friction
+S11230,U1127,2026-09-16,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S11231,U1890,2026-09-16,App,Organic Search,Mobile,10,309,0,1,1,111.94,Completed
+S11232,U1267,2026-09-16,Web,Referral,Mobile,1,23,1,0,0,0.0,N/A
+S11233,U1484,2026-09-16,Web,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S11234,U1597,2026-09-16,Web,Paid Search,Desktop,5,284,0,0,0,0.0,N/A
+S11235,U1534,2026-09-16,App,Organic Search,Mobile,5,199,0,0,0,0.0,N/A
+S11236,U1645,2026-09-16,Web,Paid Search,Mobile,9,589,0,1,0,62.42,High Shipping Cost
+S11237,U1804,2026-09-16,App,Direct,Mobile,5,263,0,1,1,275.96,Completed
+S11238,U1668,2026-09-16,Web,Social Media,Mobile,1,25,1,0,0,0.0,N/A
+S11239,U1651,2026-09-16,App,Social Media,Mobile,1,14,1,0,0,0.0,N/A
+S11240,U1927,2026-09-16,Web,Direct,Mobile,1,22,1,0,0,0.0,N/A
+S11241,U1556,2026-09-16,App,Email,Tablet,11,707,0,0,0,0.0,N/A
+S11242,U1478,2026-09-16,App,Social Media,Mobile,6,435,0,1,1,268.46,Completed
+S11243,U1152,2026-09-16,App,Social Media,Mobile,1,27,1,0,0,0.0,N/A
+S11244,U1415,2026-09-16,App,Organic Search,Mobile,6,294,0,1,0,79.33,Checkout Friction
+S11245,U1278,2026-09-16,App,Organic Search,Mobile,1,16,1,0,0,0.0,N/A
+S11246,U2197,2026-09-16,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S11247,U1223,2026-09-16,Web,Direct,Desktop,1,27,1,0,0,0.0,N/A
+S11248,U1318,2026-09-17,Web,Paid Search,Mobile,9,528,0,1,1,150.43,Completed
+S11249,U1216,2026-09-17,App,Paid Search,Mobile,1,17,1,0,0,0.0,N/A
+S11250,U1336,2026-09-17,Web,Email,Desktop,5,226,0,1,0,314.48,Just Browsing
+S11251,U1920,2026-09-17,App,Email,Mobile,1,5,1,0,0,0.0,N/A
+S11252,U1954,2026-09-17,Web,Email,Desktop,7,504,0,0,0,0.0,N/A
+S11253,U1643,2026-09-17,Web,Organic Search,Desktop,5,243,0,0,0,0.0,N/A
+S11254,U1832,2026-09-17,Web,Direct,Desktop,8,341,0,0,0,0.0,N/A
+S11255,U1247,2026-09-17,App,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S11256,U2097,2026-09-17,Web,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S11257,U1733,2026-09-17,Web,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S11258,U1425,2026-09-17,Web,Paid Search,Mobile,9,332,0,1,1,241.79,Completed
+S11259,U1925,2026-09-17,Web,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S11260,U1631,2026-09-17,Web,Social Media,Desktop,1,27,1,0,0,0.0,N/A
+S11261,U1948,2026-09-17,Web,Organic Search,Desktop,3,117,0,1,0,94.69,Payment Declined
+S11262,U1542,2026-09-17,App,Direct,Mobile,1,18,1,0,0,0.0,N/A
+S11263,U1245,2026-09-17,Web,Paid Search,Desktop,5,212,0,0,0,0.0,N/A
+S11264,U1185,2026-09-17,Web,Organic Search,Tablet,4,222,0,0,0,0.0,N/A
+S11265,U1322,2026-09-17,Web,Paid Search,Mobile,3,188,0,0,0,0.0,N/A
+S11266,U1623,2026-09-17,Web,Organic Search,Desktop,5,210,0,1,1,175.66,Completed
+S11267,U1082,2026-09-17,Web,Direct,Tablet,5,268,0,0,0,0.0,N/A
+S11268,U1440,2026-09-17,Web,Paid Search,Desktop,13,534,0,1,0,145.81,Price Comparison
+S11269,U1671,2026-09-17,Web,Organic Search,Desktop,6,349,0,1,0,307.37,Checkout Friction
+S11270,U1303,2026-09-17,Web,Organic Search,Mobile,6,165,0,0,0,0.0,N/A
+S11271,U1186,2026-09-17,App,Paid Search,Mobile,4,228,0,0,0,0.0,N/A
+S11272,U1508,2026-09-17,App,Email,Tablet,13,723,0,1,1,146.59,Completed
+S11273,U1728,2026-09-17,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S11274,U1811,2026-09-17,Web,Direct,Mobile,17,638,0,0,0,0.0,N/A
+S11275,U2051,2026-09-17,Web,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S11276,U1100,2026-09-17,Web,Email,Mobile,3,145,0,0,0,0.0,N/A
+S11277,U1612,2026-09-17,Web,Social Media,Desktop,1,26,1,0,0,0.0,N/A
+S11278,U1532,2026-09-17,App,Direct,Mobile,7,240,0,0,0,0.0,N/A
+S11279,U1356,2026-09-17,Web,Direct,Mobile,2,105,0,1,0,346.18,Payment Declined
+S11280,U1063,2026-09-17,Web,Email,Desktop,8,586,0,1,1,204.91,Completed
+S11281,U1828,2026-09-18,Web,Paid Search,Mobile,1,23,1,0,0,0.0,N/A
+S11282,U1926,2026-09-18,App,Paid Search,Mobile,4,283,0,1,0,329.53,Price Comparison
+S11283,U2138,2026-09-18,Web,Organic Search,Mobile,7,407,0,0,0,0.0,N/A
+S11284,U2126,2026-09-18,Web,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S11285,U1511,2026-09-18,Web,Social Media,Desktop,10,412,0,1,1,144.38,Completed
+S11286,U1193,2026-09-18,Web,Organic Search,Mobile,5,292,0,1,1,187.59,Completed
+S11287,U1946,2026-09-18,Web,Direct,Mobile,11,376,0,0,0,0.0,N/A
+S11288,U1208,2026-09-18,Web,Paid Search,Desktop,8,410,0,1,1,107.76,Completed
+S11289,U1286,2026-09-18,Web,Organic Search,Tablet,4,115,0,0,0,0.0,N/A
+S11290,U1248,2026-09-18,Web,Referral,Desktop,1,6,1,0,0,0.0,N/A
+S11291,U1024,2026-09-18,Web,Organic Search,Desktop,3,186,0,0,0,0.0,N/A
+S11292,U1126,2026-09-18,Web,Organic Search,Desktop,1,17,1,0,0,0.0,N/A
+S11293,U1455,2026-09-18,Web,Direct,Tablet,1,15,1,0,0,0.0,N/A
+S11294,U1267,2026-09-18,App,Direct,Mobile,1,8,1,0,0,0.0,N/A
+S11295,U1405,2026-09-18,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S11296,U1820,2026-09-18,Web,Direct,Mobile,4,161,0,0,0,0.0,N/A
+S11297,U1762,2026-09-18,Web,Paid Search,Desktop,1,10,1,0,0,0.0,N/A
+S11298,U1172,2026-09-18,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S11299,U2192,2026-09-18,App,Organic Search,Mobile,5,211,0,0,0,0.0,N/A
+S11300,U2200,2026-09-18,App,Direct,Mobile,8,489,0,0,0,0.0,N/A
+S11301,U1530,2026-09-18,Web,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S11302,U1153,2026-09-18,App,Email,Mobile,1,13,1,0,0,0.0,N/A
+S11303,U1044,2026-09-18,Web,Social Media,Desktop,1,7,1,0,0,0.0,N/A
+S11304,U1132,2026-09-18,Web,Referral,Mobile,1,14,1,0,0,0.0,N/A
+S11305,U1404,2026-09-18,App,Organic Search,Mobile,1,11,1,0,0,0.0,N/A
+S11306,U1908,2026-09-18,App,Referral,Mobile,6,429,0,1,1,130.1,Completed
+S11307,U1263,2026-09-19,App,Paid Search,Mobile,9,707,0,1,0,231.32,Just Browsing
+S11308,U1188,2026-09-19,App,Paid Search,Mobile,11,860,0,0,0,0.0,N/A
+S11309,U1679,2026-09-19,Web,Organic Search,Mobile,14,737,0,1,1,171.46,Completed
+S11310,U1250,2026-09-19,App,Organic Search,Mobile,6,492,0,0,0,0.0,N/A
+S11311,U1087,2026-09-19,Web,Direct,Desktop,6,348,0,1,0,165.63,Checkout Friction
+S11312,U1944,2026-09-19,App,Paid Search,Mobile,1,18,1,0,0,0.0,N/A
+S11313,U1103,2026-09-19,Web,Organic Search,Mobile,5,268,0,1,0,73.54,Payment Declined
+S11314,U1344,2026-09-19,App,Direct,Mobile,6,468,0,1,0,269.25,Checkout Friction
+S11315,U2175,2026-09-19,Web,Organic Search,Desktop,9,501,0,1,1,277.04,Completed
+S11316,U1887,2026-09-19,App,Direct,Tablet,1,24,1,0,0,0.0,N/A
+S11317,U1808,2026-09-19,Web,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S11318,U2016,2026-09-19,App,Social Media,Mobile,3,236,0,0,0,0.0,N/A
+S11319,U1060,2026-09-19,Web,Social Media,Mobile,1,19,1,0,0,0.0,N/A
+S11320,U1783,2026-09-19,Web,Paid Search,Desktop,3,197,0,0,0,0.0,N/A
+S11321,U1873,2026-09-19,Web,Paid Search,Mobile,7,411,0,0,0,0.0,N/A
+S11322,U1353,2026-09-19,Web,Paid Search,Desktop,1,10,1,0,0,0.0,N/A
+S11323,U1724,2026-09-19,App,Social Media,Mobile,2,188,0,0,0,0.0,N/A
+S11324,U1439,2026-09-19,Web,Paid Search,Desktop,5,392,0,1,0,221.68,Just Browsing
+S11325,U1383,2026-09-19,App,Organic Search,Mobile,3,209,0,1,0,201.28,High Shipping Cost
+S11326,U1563,2026-09-19,Web,Organic Search,Desktop,4,180,0,1,0,322.53,Checkout Friction
+S11327,U1573,2026-09-19,Web,Paid Search,Tablet,1,17,1,0,0,0.0,N/A
+S11328,U1913,2026-09-19,App,Paid Search,Mobile,12,367,0,0,0,0.0,N/A
+S11329,U1304,2026-09-19,App,Social Media,Mobile,1,16,1,0,0,0.0,N/A
+S11330,U1070,2026-09-19,Web,Organic Search,Desktop,3,133,0,0,0,0.0,N/A
+S11331,U1503,2026-09-20,Web,Paid Search,Desktop,4,280,0,0,0,0.0,N/A
+S11332,U1604,2026-09-20,App,Social Media,Mobile,4,296,0,1,1,298.25,Completed
+S11333,U2021,2026-09-20,Web,Social Media,Mobile,7,576,0,1,1,160.57,Completed
+S11334,U1843,2026-09-20,App,Paid Search,Mobile,8,617,0,0,0,0.0,N/A
+S11335,U2127,2026-09-20,App,Paid Search,Mobile,8,684,0,0,0,0.0,N/A
+S11336,U1981,2026-09-20,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11337,U1124,2026-09-20,Web,Email,Desktop,9,323,0,1,0,258.92,Price Comparison
+S11338,U1179,2026-09-20,App,Organic Search,Mobile,10,668,0,1,0,148.78,Price Comparison
+S11339,U1572,2026-09-20,Web,Email,Desktop,7,331,0,0,0,0.0,N/A
+S11340,U1784,2026-09-20,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S11341,U1281,2026-09-20,Web,Paid Search,Desktop,9,458,0,0,0,0.0,N/A
+S11342,U1858,2026-09-20,Web,Organic Search,Mobile,5,208,0,0,0,0.0,N/A
+S11343,U1408,2026-09-20,App,Paid Search,Mobile,3,118,0,1,0,361.68,Just Browsing
+S11344,U2076,2026-09-20,App,Paid Search,Mobile,3,143,0,0,0,0.0,N/A
+S11345,U1510,2026-09-20,App,Organic Search,Mobile,3,207,0,1,1,287.81,Completed
+S11346,U2113,2026-09-20,Web,Direct,Desktop,5,345,0,1,0,416.18,Payment Declined
+S11347,U1039,2026-09-20,Web,Referral,Desktop,5,396,0,0,0,0.0,N/A
+S11348,U1783,2026-09-20,Web,Direct,Tablet,3,186,0,0,0,0.0,N/A
+S11349,U1735,2026-09-20,App,Direct,Mobile,9,735,0,1,1,308.12,Completed
+S11350,U1982,2026-09-20,Web,Organic Search,Mobile,6,252,0,0,0,0.0,N/A
+S11351,U2115,2026-09-21,App,Paid Search,Mobile,5,436,0,0,0,0.0,N/A
+S11352,U1992,2026-09-21,Web,Organic Search,Desktop,1,25,1,0,0,0.0,N/A
+S11353,U1704,2026-09-21,Web,Direct,Desktop,2,66,0,0,0,0.0,N/A
+S11354,U2158,2026-09-21,App,Email,Mobile,6,453,0,0,0,0.0,N/A
+S11355,U2028,2026-09-21,Web,Direct,Mobile,10,539,0,0,0,0.0,N/A
+S11356,U1658,2026-09-21,App,Organic Search,Tablet,1,26,1,0,0,0.0,N/A
+S11357,U1795,2026-09-21,App,Paid Search,Mobile,8,612,0,1,1,76.71,Completed
+S11358,U1553,2026-09-21,Web,Paid Search,Desktop,4,312,0,0,0,0.0,N/A
+S11359,U1368,2026-09-21,Web,Paid Search,Tablet,4,231,0,0,0,0.0,N/A
+S11360,U1053,2026-09-21,Web,Social Media,Mobile,1,19,1,0,0,0.0,N/A
+S11361,U1653,2026-09-21,App,Social Media,Mobile,1,8,1,0,0,0.0,N/A
+S11362,U1448,2026-09-21,Web,Direct,Desktop,1,27,1,0,0,0.0,N/A
+S11363,U1060,2026-09-21,App,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S11364,U1575,2026-09-21,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S11365,U1119,2026-09-21,App,Organic Search,Mobile,6,210,0,1,1,413.17,Completed
+S11366,U1966,2026-09-21,Web,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S11367,U2084,2026-09-21,App,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S11368,U1732,2026-09-21,App,Direct,Mobile,1,5,1,0,0,0.0,N/A
+S11369,U2196,2026-09-21,Web,Direct,Desktop,1,20,1,0,0,0.0,N/A
+S11370,U1476,2026-09-21,Web,Organic Search,Mobile,3,213,0,0,0,0.0,N/A
+S11371,U1326,2026-09-21,App,Paid Search,Mobile,8,440,0,1,0,120.14,Checkout Friction
+S11372,U1205,2026-09-21,Web,Organic Search,Desktop,3,132,0,0,0,0.0,N/A
+S11373,U1507,2026-09-21,App,Organic Search,Tablet,10,710,0,0,0,0.0,N/A
+S11374,U1493,2026-09-21,Web,Social Media,Mobile,4,293,0,1,0,283.01,Just Browsing
+S11375,U1545,2026-09-21,Web,Organic Search,Desktop,1,6,1,0,0,0.0,N/A
+S11376,U2092,2026-09-21,App,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S11377,U1114,2026-09-21,Web,Organic Search,Mobile,5,309,0,1,0,251.33,Checkout Friction
+S11378,U1449,2026-09-21,Web,Social Media,Mobile,1,27,1,0,0,0.0,N/A
+S11379,U2179,2026-09-21,Web,Paid Search,Tablet,1,22,1,0,0,0.0,N/A
+S11380,U1795,2026-09-21,Web,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S11381,U1726,2026-09-22,Web,Paid Search,Mobile,12,900,0,1,0,74.47,Checkout Friction
+S11382,U1355,2026-09-22,Web,Direct,Mobile,8,699,0,1,0,346.08,Checkout Friction
+S11383,U1360,2026-09-22,App,Email,Mobile,6,402,0,1,0,229.97,Checkout Friction
+S11384,U1484,2026-09-22,Web,Organic Search,Desktop,7,552,0,0,0,0.0,N/A
+S11385,U1651,2026-09-22,App,Email,Mobile,1,25,1,0,0,0.0,N/A
+S11386,U1734,2026-09-22,Web,Email,Mobile,11,474,0,0,0,0.0,N/A
+S11387,U1057,2026-09-22,App,Email,Mobile,1,18,1,0,0,0.0,N/A
+S11388,U1720,2026-09-22,Web,Direct,Mobile,4,135,0,1,0,106.46,Price Comparison
+S11389,U2162,2026-09-22,App,Direct,Mobile,3,239,0,1,0,74.26,Checkout Friction
+S11390,U2154,2026-09-22,Web,Paid Search,Mobile,5,212,0,0,0,0.0,N/A
+S11391,U1291,2026-09-22,Web,Social Media,Desktop,10,454,0,1,1,398.59,Completed
+S11392,U2153,2026-09-22,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S11393,U1385,2026-09-22,Web,Direct,Mobile,7,478,0,0,0,0.0,N/A
+S11394,U2008,2026-09-22,Web,Paid Search,Mobile,13,699,0,0,0,0.0,N/A
+S11395,U2110,2026-09-22,Web,Direct,Tablet,1,7,1,0,0,0.0,N/A
+S11396,U1632,2026-09-22,App,Social Media,Mobile,8,256,0,1,1,80.96,Completed
+S11397,U1359,2026-09-22,Web,Organic Search,Desktop,1,8,1,0,0,0.0,N/A
+S11398,U2004,2026-09-22,Web,Social Media,Desktop,4,194,0,1,0,75.75,High Shipping Cost
+S11399,U1077,2026-09-22,Web,Paid Search,Desktop,1,12,1,0,0,0.0,N/A
+S11400,U1184,2026-09-22,App,Social Media,Mobile,1,24,1,0,0,0.0,N/A
+S11401,U1115,2026-09-22,Web,Paid Search,Mobile,6,344,0,1,0,125.4,Checkout Friction
+S11402,U1476,2026-09-22,Web,Paid Search,Mobile,6,382,0,1,1,314.41,Completed
+S11403,U1448,2026-09-22,Web,Email,Desktop,5,218,0,0,0,0.0,N/A
+S11404,U1040,2026-09-22,App,Organic Search,Mobile,8,519,0,1,0,349.52,Checkout Friction
+S11405,U2078,2026-09-22,App,Social Media,Mobile,4,202,0,0,0,0.0,N/A
+S11406,U1978,2026-09-23,Web,Paid Search,Mobile,1,12,1,0,0,0.0,N/A
+S11407,U1001,2026-09-23,App,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S11408,U1679,2026-09-23,App,Organic Search,Mobile,4,213,0,1,1,60.14,Completed
+S11409,U1412,2026-09-23,Web,Direct,Desktop,5,194,0,1,1,63.69,Completed
+S11410,U1267,2026-09-23,App,Paid Search,Tablet,1,7,1,0,0,0.0,N/A
+S11411,U1697,2026-09-23,Web,Organic Search,Desktop,12,440,0,0,0,0.0,N/A
+S11412,U1363,2026-09-23,Web,Organic Search,Desktop,5,351,0,1,0,162.82,High Shipping Cost
+S11413,U1662,2026-09-23,Web,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S11414,U1121,2026-09-23,Web,Referral,Desktop,8,259,0,1,0,321.99,Just Browsing
+S11415,U1044,2026-09-23,Web,Referral,Desktop,12,895,0,0,0,0.0,N/A
+S11416,U1302,2026-09-23,App,Paid Search,Mobile,5,290,0,0,0,0.0,N/A
+S11417,U1290,2026-09-23,Web,Direct,Desktop,1,25,1,0,0,0.0,N/A
+S11418,U1227,2026-09-23,Web,Paid Search,Mobile,10,383,0,1,0,249.19,High Shipping Cost
+S11419,U2077,2026-09-23,Web,Direct,Mobile,3,218,0,0,0,0.0,N/A
+S11420,U1747,2026-09-23,App,Social Media,Mobile,1,23,1,0,0,0.0,N/A
+S11421,U1148,2026-09-23,Web,Email,Tablet,3,173,0,1,0,164.83,Just Browsing
+S11422,U1765,2026-09-23,Web,Paid Search,Desktop,1,17,1,0,0,0.0,N/A
+S11423,U1810,2026-09-23,Web,Social Media,Desktop,9,674,0,1,1,363.88,Completed
+S11424,U2200,2026-09-23,Web,Organic Search,Desktop,4,190,0,0,0,0.0,N/A
+S11425,U1206,2026-09-23,App,Referral,Mobile,1,11,1,0,0,0.0,N/A
+S11426,U1689,2026-09-23,App,Organic Search,Mobile,5,221,0,1,0,318.65,High Shipping Cost
+S11427,U1618,2026-09-23,Web,Direct,Tablet,4,325,0,0,0,0.0,N/A
+S11428,U1660,2026-09-23,App,Direct,Mobile,4,241,0,0,0,0.0,N/A
+S11429,U1279,2026-09-23,App,Direct,Mobile,8,603,0,0,0,0.0,N/A
+S11430,U1322,2026-09-23,App,Organic Search,Mobile,6,411,0,0,0,0.0,N/A
+S11431,U1894,2026-09-23,Web,Email,Mobile,8,612,0,0,0,0.0,N/A
+S11432,U1997,2026-09-23,Web,Organic Search,Tablet,3,153,0,0,0,0.0,N/A
+S11433,U1649,2026-09-23,Web,Direct,Mobile,1,18,1,0,0,0.0,N/A
+S11434,U1356,2026-09-23,App,Organic Search,Mobile,8,602,0,0,0,0.0,N/A
+S11435,U2150,2026-09-24,Web,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S11436,U1730,2026-09-24,Web,Paid Search,Mobile,4,255,0,0,0,0.0,N/A
+S11437,U1457,2026-09-24,Web,Paid Search,Mobile,1,16,1,0,0,0.0,N/A
+S11438,U1359,2026-09-24,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11439,U1774,2026-09-24,Web,Organic Search,Desktop,1,25,1,0,0,0.0,N/A
+S11440,U1628,2026-09-24,App,Paid Search,Mobile,1,21,1,0,0,0.0,N/A
+S11441,U1603,2026-09-24,App,Social Media,Mobile,11,916,0,1,0,215.83,Checkout Friction
+S11442,U1260,2026-09-24,Web,Email,Desktop,1,24,1,0,0,0.0,N/A
+S11443,U1363,2026-09-24,App,Organic Search,Mobile,5,219,0,0,0,0.0,N/A
+S11444,U1003,2026-09-24,Web,Paid Search,Desktop,13,793,0,0,0,0.0,N/A
+S11445,U2173,2026-09-24,App,Organic Search,Mobile,3,268,0,1,0,27.33,Payment Declined
+S11446,U1801,2026-09-24,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11447,U2162,2026-09-24,App,Direct,Tablet,1,27,1,0,0,0.0,N/A
+S11448,U1066,2026-09-24,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S11449,U1372,2026-09-24,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11450,U1651,2026-09-24,App,Organic Search,Mobile,6,228,0,0,0,0.0,N/A
+S11451,U1452,2026-09-24,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S11452,U2158,2026-09-24,Web,Social Media,Tablet,8,234,0,0,0,0.0,N/A
+S11453,U1213,2026-09-24,App,Referral,Mobile,1,19,1,0,0,0.0,N/A
+S11454,U2016,2026-09-24,Web,Organic Search,Desktop,6,302,0,0,0,0.0,N/A
+S11455,U1288,2026-09-24,Web,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S11456,U1678,2026-09-24,App,Social Media,Mobile,1,18,1,0,0,0.0,N/A
+S11457,U1159,2026-09-24,App,Email,Mobile,3,169,0,1,0,320.1,Checkout Friction
+S11458,U1487,2026-09-24,App,Paid Search,Mobile,8,597,0,1,0,137.54,Checkout Friction
+S11459,U1710,2026-09-24,Web,Organic Search,Desktop,5,242,0,1,0,103.6,Checkout Friction
+S11460,U1654,2026-09-24,App,Organic Search,Mobile,5,227,0,0,0,0.0,N/A
+S11461,U1343,2026-09-24,Web,Direct,Desktop,8,641,0,1,1,326.94,Completed
+S11462,U1181,2026-09-24,App,Paid Search,Mobile,11,856,0,1,1,403.28,Completed
+S11463,U1687,2026-09-24,Web,Organic Search,Tablet,1,15,1,0,0,0.0,N/A
+S11464,U1914,2026-09-25,App,Direct,Mobile,9,711,0,1,0,352.79,Payment Declined
+S11465,U1023,2026-09-25,App,Organic Search,Mobile,4,132,0,0,0,0.0,N/A
+S11466,U1543,2026-09-25,Web,Social Media,Desktop,1,6,1,0,0,0.0,N/A
+S11467,U1429,2026-09-25,App,Organic Search,Mobile,2,114,0,1,0,226.94,Payment Declined
+S11468,U1511,2026-09-25,Web,Organic Search,Desktop,4,341,0,0,0,0.0,N/A
+S11469,U1138,2026-09-25,App,Direct,Tablet,1,17,1,0,0,0.0,N/A
+S11470,U1717,2026-09-25,App,Paid Search,Mobile,1,26,1,0,0,0.0,N/A
+S11471,U1525,2026-09-25,Web,Referral,Mobile,3,125,0,0,0,0.0,N/A
+S11472,U1221,2026-09-25,App,Paid Search,Mobile,1,22,1,0,0,0.0,N/A
+S11473,U1002,2026-09-25,App,Organic Search,Mobile,8,311,0,1,0,183.51,Checkout Friction
+S11474,U1098,2026-09-25,Web,Direct,Tablet,1,8,1,0,0,0.0,N/A
+S11475,U1790,2026-09-25,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S11476,U1897,2026-09-25,App,Email,Tablet,1,5,1,0,0,0.0,N/A
+S11477,U1859,2026-09-25,App,Paid Search,Mobile,12,760,0,0,0,0.0,N/A
+S11478,U1340,2026-09-25,App,Paid Search,Mobile,6,270,0,0,0,0.0,N/A
+S11479,U1847,2026-09-25,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11480,U2009,2026-09-25,Web,Paid Search,Desktop,9,433,0,1,0,135.82,Just Browsing
+S11481,U1775,2026-09-25,App,Social Media,Mobile,1,14,1,0,0,0.0,N/A
+S11482,U1719,2026-09-25,Web,Social Media,Desktop,4,151,0,1,0,285.87,High Shipping Cost
+S11483,U2118,2026-09-25,Web,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S11484,U1768,2026-09-25,Web,Organic Search,Desktop,4,156,0,1,0,399.59,Just Browsing
+S11485,U1207,2026-09-25,Web,Social Media,Desktop,1,7,1,0,0,0.0,N/A
+S11486,U1981,2026-09-25,Web,Email,Desktop,7,531,0,0,0,0.0,N/A
+S11487,U2183,2026-09-25,Web,Organic Search,Tablet,1,15,1,0,0,0.0,N/A
+S11488,U1461,2026-09-25,App,Paid Search,Mobile,6,340,0,0,0,0.0,N/A
+S11489,U1333,2026-09-25,Web,Paid Search,Desktop,6,428,0,1,1,176.7,Completed
+S11490,U1924,2026-09-25,Web,Social Media,Mobile,1,27,1,0,0,0.0,N/A
+S11491,U1150,2026-09-25,Web,Organic Search,Mobile,4,150,0,0,0,0.0,N/A
+S11492,U1068,2026-09-25,Web,Organic Search,Desktop,6,489,0,1,0,201.08,High Shipping Cost
+S11493,U1603,2026-09-25,Web,Social Media,Desktop,4,282,0,1,1,212.31,Completed
+S11494,U1041,2026-09-26,Web,Organic Search,Desktop,8,299,0,1,1,190.19,Completed
+S11495,U1652,2026-09-26,Web,Paid Search,Tablet,6,488,0,0,0,0.0,N/A
+S11496,U1534,2026-09-26,App,Paid Search,Mobile,4,257,0,0,0,0.0,N/A
+S11497,U1214,2026-09-26,Web,Paid Search,Desktop,4,151,0,0,0,0.0,N/A
+S11498,U1151,2026-09-26,Web,Paid Search,Desktop,7,420,0,1,1,133.29,Completed
+S11499,U1700,2026-09-26,Web,Paid Search,Desktop,1,22,1,0,0,0.0,N/A
+S11500,U1348,2026-09-26,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S11501,U1768,2026-09-26,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S11502,U1329,2026-09-26,Web,Social Media,Desktop,1,21,1,0,0,0.0,N/A
+S11503,U1153,2026-09-26,Web,Social Media,Desktop,3,97,0,0,0,0.0,N/A
+S11504,U2120,2026-09-26,Web,Organic Search,Desktop,12,789,0,1,0,132.24,Checkout Friction
+S11505,U1190,2026-09-26,Web,Organic Search,Desktop,1,10,1,0,0,0.0,N/A
+S11506,U1692,2026-09-26,Web,Organic Search,Mobile,4,137,0,0,0,0.0,N/A
+S11507,U1988,2026-09-26,Web,Paid Search,Mobile,8,505,0,1,0,112.03,Payment Declined
+S11508,U1063,2026-09-26,Web,Paid Search,Mobile,5,199,0,1,0,119.1,Just Browsing
+S11509,U1883,2026-09-26,Web,Direct,Mobile,1,12,1,0,0,0.0,N/A
+S11510,U1337,2026-09-26,App,Organic Search,Mobile,4,176,0,0,0,0.0,N/A
+S11511,U1889,2026-09-26,App,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S11512,U1321,2026-09-26,App,Paid Search,Mobile,4,127,0,0,0,0.0,N/A
+S11513,U1109,2026-09-26,App,Direct,Mobile,8,390,0,0,0,0.0,N/A
+S11514,U1207,2026-09-26,Web,Organic Search,Mobile,9,407,0,1,0,266.54,Just Browsing
+S11515,U1678,2026-09-26,Web,Direct,Desktop,1,4,1,0,0,0.0,N/A
+S11516,U1420,2026-09-26,Web,Organic Search,Desktop,9,398,0,1,0,408.78,High Shipping Cost
+S11517,U1389,2026-09-26,App,Email,Mobile,8,654,0,1,0,319.58,High Shipping Cost
+S11518,U1838,2026-09-26,App,Email,Mobile,9,790,0,0,0,0.0,N/A
+S11519,U2134,2026-09-26,Web,Organic Search,Tablet,6,505,0,1,0,131.17,High Shipping Cost
+S11520,U2106,2026-09-26,App,Organic Search,Mobile,8,634,0,1,1,116.53,Completed
+S11521,U1543,2026-09-26,Web,Paid Search,Desktop,5,290,0,0,0,0.0,N/A
+S11522,U1576,2026-09-26,App,Organic Search,Mobile,8,652,0,1,1,218.75,Completed
+S11523,U1609,2026-09-26,Web,Direct,Mobile,6,190,0,1,0,95.21,High Shipping Cost
+S11524,U1486,2026-09-26,Web,Social Media,Desktop,3,96,0,1,1,121.88,Completed
+S11525,U1196,2026-09-26,Web,Direct,Desktop,5,198,0,1,0,321.43,Payment Declined
+S11526,U1101,2026-09-26,Web,Social Media,Tablet,1,16,1,0,0,0.0,N/A
+S11527,U1804,2026-09-26,Web,Paid Search,Desktop,1,4,1,0,0,0.0,N/A
+S11528,U2170,2026-09-26,Web,Organic Search,Mobile,4,271,0,1,0,329.2,Price Comparison
+S11529,U2125,2026-09-26,App,Direct,Mobile,6,393,0,0,0,0.0,N/A
+S11530,U2005,2026-09-26,Web,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S11531,U1314,2026-09-27,Web,Direct,Mobile,5,416,0,0,0,0.0,N/A
+S11532,U1111,2026-09-27,Web,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S11533,U1738,2026-09-27,App,Organic Search,Tablet,5,343,0,0,0,0.0,N/A
+S11534,U1007,2026-09-27,Web,Referral,Desktop,1,19,1,0,0,0.0,N/A
+S11535,U1875,2026-09-27,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S11536,U1179,2026-09-27,Web,Referral,Desktop,6,307,0,0,0,0.0,N/A
+S11537,U1603,2026-09-27,Web,Referral,Mobile,1,5,1,0,0,0.0,N/A
+S11538,U1983,2026-09-27,App,Social Media,Mobile,1,13,1,0,0,0.0,N/A
+S11539,U1408,2026-09-27,Web,Direct,Desktop,1,17,1,0,0,0.0,N/A
+S11540,U1198,2026-09-27,Web,Direct,Mobile,1,11,1,0,0,0.0,N/A
+S11541,U1052,2026-09-27,App,Social Media,Mobile,1,17,1,0,0,0.0,N/A
+S11542,U1423,2026-09-27,Web,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S11543,U1349,2026-09-27,Web,Paid Search,Tablet,4,185,0,0,0,0.0,N/A
+S11544,U1597,2026-09-27,Web,Direct,Desktop,3,127,0,1,0,68.5,High Shipping Cost
+S11545,U1167,2026-09-27,App,Paid Search,Mobile,9,457,0,0,0,0.0,N/A
+S11546,U1969,2026-09-27,Web,Paid Search,Desktop,1,6,1,0,0,0.0,N/A
+S11547,U1236,2026-09-27,App,Paid Search,Mobile,2,130,0,1,0,234.54,Payment Declined
+S11548,U1631,2026-09-27,Web,Direct,Desktop,8,316,0,0,0,0.0,N/A
+S11549,U1814,2026-09-27,Web,Social Media,Desktop,1,7,1,0,0,0.0,N/A
+S11550,U1964,2026-09-27,App,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S11551,U2001,2026-09-27,App,Email,Mobile,4,173,0,0,0,0.0,N/A
+S11552,U1542,2026-09-27,Web,Direct,Mobile,4,150,0,1,0,179.29,Just Browsing
+S11553,U1186,2026-09-27,App,Social Media,Mobile,3,169,0,1,1,193.84,Completed
+S11554,U2114,2026-09-27,App,Paid Search,Mobile,1,14,1,0,0,0.0,N/A
+S11555,U1793,2026-09-27,Web,Social Media,Mobile,8,337,0,1,0,220.21,Checkout Friction
+S11556,U1378,2026-09-27,Web,Organic Search,Mobile,5,365,0,1,0,341.85,Just Browsing
+S11557,U1759,2026-09-27,Web,Social Media,Desktop,1,17,1,0,0,0.0,N/A
+S11558,U1781,2026-09-27,Web,Organic Search,Desktop,22,1427,0,0,0,0.0,N/A
+S11559,U1756,2026-09-27,App,Email,Mobile,4,185,0,1,0,307.39,Price Comparison
+S11560,U1382,2026-09-28,App,Referral,Tablet,7,566,0,0,0,0.0,N/A
+S11561,U1912,2026-09-28,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S11562,U1091,2026-09-28,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S11563,U1539,2026-09-28,App,Social Media,Mobile,1,19,1,0,0,0.0,N/A
+S11564,U1900,2026-09-28,Web,Organic Search,Mobile,6,210,0,0,0,0.0,N/A
+S11565,U1952,2026-09-28,App,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S11566,U1539,2026-09-28,Web,Organic Search,Desktop,4,206,0,1,1,362.06,Completed
+S11567,U1463,2026-09-28,App,Organic Search,Mobile,3,133,0,0,0,0.0,N/A
+S11568,U1550,2026-09-28,Web,Referral,Mobile,1,8,1,0,0,0.0,N/A
+S11569,U2155,2026-09-28,App,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S11570,U1126,2026-09-28,Web,Social Media,Desktop,11,580,0,0,0,0.0,N/A
+S11571,U1309,2026-09-28,Web,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S11572,U1198,2026-09-28,Web,Direct,Desktop,2,166,0,1,1,355.79,Completed
+S11573,U1175,2026-09-28,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S11574,U1704,2026-09-28,App,Direct,Mobile,1,11,1,0,0,0.0,N/A
+S11575,U2108,2026-09-28,Web,Direct,Desktop,1,22,1,0,0,0.0,N/A
+S11576,U1847,2026-09-28,Web,Direct,Mobile,8,442,0,0,0,0.0,N/A
+S11577,U1465,2026-09-28,Web,Paid Search,Mobile,5,208,0,0,0,0.0,N/A
+S11578,U2133,2026-09-28,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11579,U1124,2026-09-28,Web,Social Media,Desktop,11,623,0,1,1,86.58,Completed
+S11580,U1792,2026-09-28,Web,Organic Search,Mobile,1,28,1,0,0,0.0,N/A
+S11581,U2070,2026-09-28,Web,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S11582,U1857,2026-09-28,Web,Organic Search,Tablet,1,17,1,0,0,0.0,N/A
+S11583,U2096,2026-09-28,Web,Direct,Mobile,5,315,0,0,0,0.0,N/A
+S11584,U1972,2026-09-28,Web,Social Media,Desktop,1,22,1,0,0,0.0,N/A
+S11585,U2172,2026-09-28,App,Organic Search,Mobile,6,449,0,0,0,0.0,N/A
+S11586,U1482,2026-09-28,Web,Organic Search,Desktop,1,6,1,0,0,0.0,N/A
+S11587,U1975,2026-09-28,App,Organic Search,Mobile,5,188,0,0,0,0.0,N/A
+S11588,U1612,2026-09-28,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S11589,U1161,2026-09-28,Web,Social Media,Desktop,1,27,1,0,0,0.0,N/A
+S11590,U1808,2026-09-28,App,Organic Search,Mobile,8,533,0,0,0,0.0,N/A
+S11591,U1071,2026-09-28,App,Direct,Mobile,4,210,0,0,0,0.0,N/A
+S11592,U2028,2026-09-28,App,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S11593,U2169,2026-09-28,Web,Paid Search,Desktop,4,170,0,1,0,55.73,Just Browsing
+S11594,U2058,2026-09-29,Web,Email,Mobile,6,186,0,1,0,238.92,Just Browsing
+S11595,U2170,2026-09-29,App,Paid Search,Mobile,5,394,0,1,1,104.68,Completed
+S11596,U1301,2026-09-29,Web,Paid Search,Desktop,1,6,1,0,0,0.0,N/A
+S11597,U1246,2026-09-29,Web,Organic Search,Desktop,7,449,0,0,0,0.0,N/A
+S11598,U1919,2026-09-29,Web,Organic Search,Desktop,6,180,0,1,0,397.69,High Shipping Cost
+S11599,U1354,2026-09-29,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S11600,U1342,2026-09-29,App,Organic Search,Mobile,5,307,0,1,0,179.3,High Shipping Cost
+S11601,U1433,2026-09-29,Web,Direct,Mobile,1,25,1,0,0,0.0,N/A
+S11602,U1394,2026-09-29,Web,Paid Search,Mobile,1,17,1,0,0,0.0,N/A
+S11603,U1258,2026-09-29,Web,Paid Search,Desktop,5,301,0,0,0,0.0,N/A
+S11604,U1087,2026-09-29,Web,Organic Search,Mobile,7,239,0,0,0,0.0,N/A
+S11605,U1867,2026-09-29,Web,Organic Search,Mobile,9,752,0,1,0,84.86,Price Comparison
+S11606,U1160,2026-09-29,Web,Direct,Desktop,3,104,0,0,0,0.0,N/A
+S11607,U1891,2026-09-29,Web,Referral,Desktop,11,775,0,0,0,0.0,N/A
+S11608,U1413,2026-09-29,App,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S11609,U1302,2026-09-29,Web,Email,Mobile,4,327,0,0,0,0.0,N/A
+S11610,U1528,2026-09-29,Web,Direct,Desktop,6,319,0,0,0,0.0,N/A
+S11611,U1654,2026-09-29,App,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S11612,U1137,2026-09-29,App,Paid Search,Mobile,7,386,0,0,0,0.0,N/A
+S11613,U1178,2026-09-29,Web,Organic Search,Desktop,3,162,0,1,0,266.1,High Shipping Cost
+S11614,U1794,2026-09-29,Web,Organic Search,Desktop,1,24,1,0,0,0.0,N/A
+S11615,U2139,2026-09-29,Web,Direct,Desktop,9,309,0,1,0,368.83,Checkout Friction
+S11616,U1813,2026-09-29,App,Paid Search,Mobile,6,470,0,0,0,0.0,N/A
+S11617,U2130,2026-09-29,App,Email,Mobile,12,483,0,1,0,135.65,High Shipping Cost
+S11618,U1667,2026-09-29,App,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S11619,U1565,2026-09-29,Web,Organic Search,Desktop,5,296,0,0,0,0.0,N/A
+S11620,U2064,2026-09-29,App,Direct,Mobile,6,481,0,0,0,0.0,N/A
+S11621,U1938,2026-09-29,Web,Organic Search,Desktop,1,7,1,0,0,0.0,N/A
+S11622,U1025,2026-09-29,Web,Paid Search,Desktop,5,292,0,1,0,138.22,Payment Declined
+S11623,U2070,2026-09-29,Web,Direct,Desktop,10,723,0,1,0,227.43,Price Comparison
+S11624,U1859,2026-09-30,App,Email,Mobile,9,326,0,1,1,128.82,Completed
+S11625,U1230,2026-09-30,Web,Social Media,Mobile,8,540,0,0,0,0.0,N/A
+S11626,U1848,2026-09-30,App,Direct,Mobile,1,21,1,0,0,0.0,N/A
+S11627,U1306,2026-09-30,Web,Direct,Mobile,1,7,1,0,0,0.0,N/A
+S11628,U1303,2026-09-30,Web,Email,Mobile,1,9,1,0,0,0.0,N/A
+S11629,U2160,2026-09-30,Web,Organic Search,Mobile,10,829,0,1,0,370.29,High Shipping Cost
+S11630,U2193,2026-09-30,Web,Organic Search,Mobile,1,18,1,0,0,0.0,N/A
+S11631,U1205,2026-09-30,App,Organic Search,Mobile,5,424,0,1,0,96.21,Price Comparison
+S11632,U1216,2026-09-30,Web,Organic Search,Desktop,3,177,0,1,0,154.84,Checkout Friction
+S11633,U2152,2026-09-30,App,Direct,Mobile,6,364,0,0,0,0.0,N/A
+S11634,U1206,2026-09-30,App,Direct,Mobile,16,766,0,1,0,86.52,Just Browsing
+S11635,U1585,2026-09-30,App,Direct,Mobile,12,621,0,1,0,262.43,High Shipping Cost
+S11636,U2096,2026-09-30,Web,Organic Search,Desktop,5,277,0,0,0,0.0,N/A
+S11637,U1704,2026-09-30,Web,Direct,Mobile,1,10,1,0,0,0.0,N/A
+S11638,U1841,2026-09-30,Web,Paid Search,Mobile,10,792,0,1,0,276.1,Checkout Friction
+S11639,U1540,2026-09-30,App,Direct,Mobile,1,16,1,0,0,0.0,N/A
+S11640,U1784,2026-09-30,App,Paid Search,Mobile,1,26,1,0,0,0.0,N/A
+S11641,U1994,2026-09-30,Web,Paid Search,Mobile,5,298,0,1,0,377.76,Just Browsing
+S11642,U2171,2026-09-30,App,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11643,U1968,2026-09-30,Web,Organic Search,Desktop,1,28,1,0,0,0.0,N/A
+S11644,U1076,2026-09-30,App,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S11645,U1352,2026-09-30,Web,Email,Desktop,4,239,0,0,0,0.0,N/A
+S11646,U1564,2026-09-30,App,Direct,Mobile,4,172,0,1,0,298.7,Price Comparison
+S11647,U1825,2026-09-30,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S11648,U1294,2026-09-30,App,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S11649,U1822,2026-09-30,App,Direct,Mobile,11,753,0,1,1,414.62,Completed
+S11650,U1079,2026-09-30,App,Social Media,Mobile,3,236,0,1,1,379.12,Completed
+S11651,U1810,2026-09-30,Web,Organic Search,Desktop,2,92,0,0,0,0.0,N/A
+S11652,U1678,2026-09-30,Web,Organic Search,Mobile,6,294,0,0,0,0.0,N/A
+S11653,U1486,2026-09-30,Web,Direct,Desktop,4,325,0,0,0,0.0,N/A
+S11654,U1100,2026-09-30,Web,Paid Search,Desktop,6,393,0,1,0,319.55,Payment Declined
+S11655,U1973,2026-09-30,Web,Organic Search,Desktop,7,548,0,0,0,0.0,N/A
+S11656,U1550,2026-10-01,App,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S11657,U1762,2026-10-01,Web,Paid Search,Desktop,5,386,0,0,0,0.0,N/A
+S11658,U1041,2026-10-01,Web,Social Media,Desktop,1,15,1,0,0,0.0,N/A
+S11659,U1691,2026-10-01,Web,Email,Desktop,1,13,1,0,0,0.0,N/A
+S11660,U1620,2026-10-01,Web,Direct,Desktop,7,587,0,0,0,0.0,N/A
+S11661,U1636,2026-10-01,Web,Paid Search,Mobile,8,483,0,1,0,164.12,Checkout Friction
+S11662,U1574,2026-10-01,Web,Organic Search,Desktop,7,552,0,1,0,94.45,Price Comparison
+S11663,U2006,2026-10-01,App,Paid Search,Mobile,1,23,1,0,0,0.0,N/A
+S11664,U1201,2026-10-01,Web,Paid Search,Mobile,1,17,1,0,0,0.0,N/A
+S11665,U1466,2026-10-01,App,Direct,Mobile,10,852,0,0,0,0.0,N/A
+S11666,U1275,2026-10-01,App,Paid Search,Mobile,4,327,0,0,0,0.0,N/A
+S11667,U1615,2026-10-01,Web,Organic Search,Desktop,16,566,0,0,0,0.0,N/A
+S11668,U1907,2026-10-01,App,Organic Search,Mobile,7,383,0,0,0,0.0,N/A
+S11669,U1657,2026-10-01,Web,Organic Search,Desktop,4,247,0,0,0,0.0,N/A
+S11670,U1551,2026-10-01,App,Organic Search,Mobile,6,473,0,0,0,0.0,N/A
+S11671,U1853,2026-10-01,Web,Organic Search,Desktop,5,214,0,0,0,0.0,N/A
+S11672,U1182,2026-10-01,App,Referral,Mobile,11,404,0,0,0,0.0,N/A
+S11673,U1384,2026-10-01,App,Paid Search,Mobile,8,430,0,1,1,349.07,Completed
+S11674,U1904,2026-10-02,App,Paid Search,Mobile,5,158,0,0,0,0.0,N/A
+S11675,U1432,2026-10-02,App,Social Media,Mobile,10,471,0,1,1,381.56,Completed
+S11676,U1833,2026-10-02,Web,Referral,Mobile,6,191,0,1,1,35.37,Completed
+S11677,U1992,2026-10-02,Web,Direct,Mobile,6,401,0,1,0,92.31,High Shipping Cost
+S11678,U2057,2026-10-02,Web,Social Media,Desktop,1,21,1,0,0,0.0,N/A
+S11679,U1765,2026-10-02,Web,Paid Search,Mobile,7,318,0,0,0,0.0,N/A
+S11680,U1115,2026-10-02,App,Organic Search,Mobile,5,426,0,0,0,0.0,N/A
+S11681,U2055,2026-10-02,Web,Paid Search,Mobile,4,212,0,0,0,0.0,N/A
+S11682,U1325,2026-10-02,App,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S11683,U1134,2026-10-02,App,Direct,Mobile,5,173,0,0,0,0.0,N/A
+S11684,U1637,2026-10-02,App,Organic Search,Mobile,3,250,0,0,0,0.0,N/A
+S11685,U2037,2026-10-02,Web,Organic Search,Mobile,11,526,0,1,0,152.35,Checkout Friction
+S11686,U1826,2026-10-02,App,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S11687,U1277,2026-10-02,App,Organic Search,Mobile,2,128,0,1,1,304.49,Completed
+S11688,U2073,2026-10-02,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S11689,U2164,2026-10-02,Web,Direct,Mobile,1,27,1,0,0,0.0,N/A
+S11690,U1059,2026-10-02,App,Direct,Mobile,1,18,1,0,0,0.0,N/A
+S11691,U1355,2026-10-02,Web,Social Media,Mobile,5,402,0,1,0,282.75,Just Browsing
+S11692,U1394,2026-10-02,Web,Social Media,Desktop,1,11,1,0,0,0.0,N/A
+S11693,U1411,2026-10-02,Web,Paid Search,Mobile,12,981,0,0,0,0.0,N/A
+S11694,U1118,2026-10-02,Web,Direct,Mobile,2,84,0,0,0,0.0,N/A
+S11695,U1510,2026-10-02,Web,Direct,Mobile,4,302,0,0,0,0.0,N/A
+S11696,U1067,2026-10-02,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S11697,U1934,2026-10-02,Web,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S11698,U1103,2026-10-02,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S11699,U1738,2026-10-02,App,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S11700,U1407,2026-10-03,Web,Direct,Desktop,10,828,0,1,0,218.96,High Shipping Cost
+S11701,U1561,2026-10-03,App,Social Media,Mobile,1,24,1,0,0,0.0,N/A
+S11702,U1754,2026-10-03,Web,Organic Search,Mobile,1,25,1,0,0,0.0,N/A
+S11703,U1950,2026-10-03,Web,Organic Search,Desktop,6,325,0,0,0,0.0,N/A
+S11704,U2034,2026-10-03,Web,Referral,Desktop,3,127,0,1,0,95.58,Price Comparison
+S11705,U1812,2026-10-03,Web,Organic Search,Desktop,9,280,0,0,0,0.0,N/A
+S11706,U1253,2026-10-03,Web,Paid Search,Mobile,6,384,0,0,0,0.0,N/A
+S11707,U1062,2026-10-03,App,Direct,Tablet,1,20,1,0,0,0.0,N/A
+S11708,U1495,2026-10-03,Web,Paid Search,Mobile,7,256,0,0,0,0.0,N/A
+S11709,U1762,2026-10-03,Web,Organic Search,Mobile,6,395,0,0,0,0.0,N/A
+S11710,U2001,2026-10-03,App,Organic Search,Tablet,1,15,1,0,0,0.0,N/A
+S11711,U1913,2026-10-03,Web,Organic Search,Desktop,1,10,1,0,0,0.0,N/A
+S11712,U1363,2026-10-03,Web,Direct,Desktop,1,8,1,0,0,0.0,N/A
+S11713,U1971,2026-10-03,App,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S11714,U2129,2026-10-03,Web,Organic Search,Mobile,3,116,0,1,0,103.7,High Shipping Cost
+S11715,U1716,2026-10-03,Web,Direct,Mobile,5,358,0,0,0,0.0,N/A
+S11716,U1705,2026-10-03,App,Social Media,Mobile,5,302,0,0,0,0.0,N/A
+S11717,U1334,2026-10-03,Web,Organic Search,Desktop,6,272,0,1,0,359.18,High Shipping Cost
+S11718,U1529,2026-10-03,App,Paid Search,Mobile,5,202,0,0,0,0.0,N/A
+S11719,U1185,2026-10-03,App,Direct,Mobile,9,358,0,0,0,0.0,N/A
+S11720,U1583,2026-10-03,Web,Organic Search,Desktop,6,360,0,0,0,0.0,N/A
+S11721,U1056,2026-10-03,Web,Organic Search,Mobile,1,14,1,0,0,0.0,N/A
+S11722,U1791,2026-10-03,Web,Direct,Desktop,7,485,0,0,0,0.0,N/A
+S11723,U1101,2026-10-03,Web,Email,Mobile,2,131,0,0,0,0.0,N/A
+S11724,U1333,2026-10-04,Web,Social Media,Desktop,1,5,1,0,0,0.0,N/A
+S11725,U2171,2026-10-04,App,Direct,Mobile,14,666,0,1,1,263.53,Completed
+S11726,U1438,2026-10-04,Web,Direct,Desktop,7,448,0,1,1,70.29,Completed
+S11727,U1453,2026-10-04,Web,Paid Search,Desktop,6,253,0,1,0,110.0,Just Browsing
+S11728,U1461,2026-10-04,App,Direct,Mobile,1,14,1,0,0,0.0,N/A
+S11729,U1423,2026-10-04,App,Paid Search,Tablet,1,14,1,0,0,0.0,N/A
+S11730,U1551,2026-10-04,Web,Organic Search,Mobile,2,156,0,1,0,249.15,Just Browsing
+S11731,U1838,2026-10-04,Web,Direct,Desktop,1,6,1,0,0,0.0,N/A
+S11732,U2051,2026-10-04,App,Paid Search,Mobile,12,814,0,0,0,0.0,N/A
+S11733,U1041,2026-10-04,Web,Paid Search,Mobile,1,12,1,0,0,0.0,N/A
+S11734,U1018,2026-10-04,Web,Email,Desktop,7,556,0,0,0,0.0,N/A
+S11735,U1970,2026-10-04,Web,Organic Search,Desktop,7,523,0,1,0,151.45,Checkout Friction
+S11736,U1270,2026-10-04,App,Organic Search,Mobile,2,109,0,0,0,0.0,N/A
+S11737,U1354,2026-10-04,Web,Organic Search,Tablet,7,272,0,1,0,154.12,High Shipping Cost
+S11738,U1017,2026-10-04,Web,Social Media,Desktop,4,178,0,0,0,0.0,N/A
+S11739,U1458,2026-10-04,Web,Direct,Desktop,8,254,0,1,0,357.45,Checkout Friction
+S11740,U1516,2026-10-04,Web,Paid Search,Mobile,5,302,0,1,0,31.43,Just Browsing
+S11741,U1625,2026-10-04,App,Direct,Mobile,7,396,0,1,0,322.71,Payment Declined
+S11742,U1563,2026-10-04,App,Paid Search,Mobile,4,216,0,0,0,0.0,N/A
+S11743,U1867,2026-10-04,App,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S11744,U1771,2026-10-04,Web,Paid Search,Mobile,2,114,0,0,0,0.0,N/A
+S11745,U1714,2026-10-04,Web,Paid Search,Desktop,4,130,0,1,0,351.06,Checkout Friction
+S11746,U1940,2026-10-04,Web,Email,Tablet,7,607,0,1,1,59.77,Completed
+S11747,U1516,2026-10-04,Web,Organic Search,Mobile,6,511,0,0,0,0.0,N/A
+S11748,U1446,2026-10-04,Web,Organic Search,Desktop,17,1433,0,1,0,335.05,Checkout Friction
+S11749,U1955,2026-10-04,App,Direct,Tablet,5,171,0,1,1,267.04,Completed
+S11750,U1618,2026-10-04,Web,Referral,Desktop,1,9,1,0,0,0.0,N/A
+S11751,U2066,2026-10-04,Web,Paid Search,Desktop,2,148,0,1,0,151.14,Just Browsing
+S11752,U1813,2026-10-04,Web,Organic Search,Mobile,3,263,0,0,0,0.0,N/A
+S11753,U2197,2026-10-04,Web,Paid Search,Desktop,5,333,0,1,0,213.78,Payment Declined
+S11754,U1209,2026-10-04,Web,Paid Search,Desktop,1,28,1,0,0,0.0,N/A
+S11755,U1015,2026-10-04,App,Organic Search,Mobile,4,166,0,1,0,142.01,Checkout Friction
+S11756,U2047,2026-10-04,App,Direct,Mobile,5,425,0,0,0,0.0,N/A
+S11757,U1766,2026-10-05,App,Referral,Mobile,15,634,0,1,0,220.37,Checkout Friction
+S11758,U2149,2026-10-05,Web,Paid Search,Mobile,9,540,0,1,0,66.29,High Shipping Cost
+S11759,U1578,2026-10-05,Web,Paid Search,Tablet,4,269,0,0,0,0.0,N/A
+S11760,U1611,2026-10-05,Web,Paid Search,Desktop,6,308,0,0,0,0.0,N/A
+S11761,U1221,2026-10-05,Web,Organic Search,Desktop,5,173,0,1,1,168.64,Completed
+S11762,U1986,2026-10-05,App,Email,Mobile,8,493,0,0,0,0.0,N/A
+S11763,U1130,2026-10-05,Web,Paid Search,Desktop,1,12,1,0,0,0.0,N/A
+S11764,U1688,2026-10-05,Web,Paid Search,Desktop,4,296,0,0,0,0.0,N/A
+S11765,U1566,2026-10-05,Web,Direct,Mobile,5,174,0,0,0,0.0,N/A
+S11766,U1665,2026-10-05,Web,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S11767,U1567,2026-10-05,App,Direct,Tablet,1,18,1,0,0,0.0,N/A
+S11768,U1534,2026-10-05,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S11769,U1611,2026-10-05,Web,Social Media,Mobile,1,20,1,0,0,0.0,N/A
+S11770,U1385,2026-10-05,Web,Email,Desktop,3,130,0,0,0,0.0,N/A
+S11771,U1307,2026-10-05,Web,Direct,Desktop,1,17,1,0,0,0.0,N/A
+S11772,U2059,2026-10-05,App,Email,Mobile,1,16,1,0,0,0.0,N/A
+S11773,U1492,2026-10-05,App,Organic Search,Mobile,7,440,0,1,0,132.67,High Shipping Cost
+S11774,U1116,2026-10-05,App,Paid Search,Mobile,8,620,0,1,0,99.83,High Shipping Cost
+S11775,U1827,2026-10-05,App,Direct,Mobile,1,23,1,0,0,0.0,N/A
+S11776,U1654,2026-10-05,Web,Direct,Desktop,4,219,0,0,0,0.0,N/A
+S11777,U1286,2026-10-05,App,Paid Search,Mobile,9,332,0,1,0,378.55,Just Browsing
+S11778,U1052,2026-10-05,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S11779,U2018,2026-10-05,Web,Organic Search,Tablet,1,11,1,0,0,0.0,N/A
+S11780,U1605,2026-10-05,App,Paid Search,Mobile,6,454,0,1,1,65.02,Completed
+S11781,U1531,2026-10-05,Web,Organic Search,Desktop,3,157,0,1,0,335.36,Price Comparison
+S11782,U1857,2026-10-06,App,Direct,Mobile,1,23,1,0,0,0.0,N/A
+S11783,U1828,2026-10-06,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S11784,U1795,2026-10-06,App,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S11785,U1072,2026-10-06,App,Paid Search,Mobile,5,360,0,0,0,0.0,N/A
+S11786,U2194,2026-10-06,App,Direct,Mobile,2,148,0,1,0,294.17,Checkout Friction
+S11787,U2171,2026-10-06,App,Social Media,Tablet,1,18,1,0,0,0.0,N/A
+S11788,U1388,2026-10-06,Web,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S11789,U1702,2026-10-06,Web,Paid Search,Mobile,13,747,0,1,1,409.88,Completed
+S11790,U1455,2026-10-06,Web,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S11791,U2094,2026-10-06,Web,Paid Search,Mobile,8,551,0,0,0,0.0,N/A
+S11792,U1974,2026-10-06,App,Organic Search,Mobile,4,244,0,0,0,0.0,N/A
+S11793,U1734,2026-10-06,Web,Direct,Desktop,1,4,1,0,0,0.0,N/A
+S11794,U2038,2026-10-06,App,Email,Mobile,6,287,0,0,0,0.0,N/A
+S11795,U1614,2026-10-06,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S11796,U1348,2026-10-06,Web,Organic Search,Desktop,7,256,0,0,0,0.0,N/A
+S11797,U2143,2026-10-06,App,Organic Search,Tablet,1,19,1,0,0,0.0,N/A
+S11798,U1370,2026-10-06,Web,Organic Search,Desktop,4,257,0,0,0,0.0,N/A
+S11799,U1601,2026-10-06,Web,Paid Search,Desktop,1,18,1,0,0,0.0,N/A
+S11800,U1199,2026-10-06,Web,Direct,Mobile,1,15,1,0,0,0.0,N/A
+S11801,U1964,2026-10-07,App,Organic Search,Mobile,1,14,1,0,0,0.0,N/A
+S11802,U1262,2026-10-07,App,Email,Mobile,5,418,0,0,0,0.0,N/A
+S11803,U1529,2026-10-07,Web,Social Media,Desktop,1,20,1,0,0,0.0,N/A
+S11804,U2144,2026-10-07,Web,Direct,Desktop,10,304,0,0,0,0.0,N/A
+S11805,U1374,2026-10-07,Web,Social Media,Desktop,8,570,0,1,0,37.21,Checkout Friction
+S11806,U1687,2026-10-07,App,Organic Search,Mobile,5,293,0,1,1,60.26,Completed
+S11807,U1182,2026-10-07,App,Paid Search,Mobile,3,110,0,0,0,0.0,N/A
+S11808,U1455,2026-10-07,Web,Direct,Desktop,6,366,0,1,0,384.58,Just Browsing
+S11809,U1727,2026-10-07,Web,Social Media,Desktop,1,22,1,0,0,0.0,N/A
+S11810,U1457,2026-10-07,Web,Social Media,Desktop,1,12,1,0,0,0.0,N/A
+S11811,U1628,2026-10-07,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S11812,U1861,2026-10-07,App,Email,Mobile,8,598,0,0,0,0.0,N/A
+S11813,U1678,2026-10-07,Web,Organic Search,Desktop,1,18,1,0,0,0.0,N/A
+S11814,U1761,2026-10-07,Web,Social Media,Mobile,1,15,1,0,0,0.0,N/A
+S11815,U1533,2026-10-07,Web,Referral,Desktop,1,4,1,0,0,0.0,N/A
+S11816,U2199,2026-10-07,App,Organic Search,Mobile,9,651,0,0,0,0.0,N/A
+S11817,U1602,2026-10-07,Web,Direct,Desktop,1,13,1,0,0,0.0,N/A
+S11818,U1949,2026-10-07,App,Organic Search,Tablet,6,427,0,1,1,138.86,Completed
+S11819,U1241,2026-10-07,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S11820,U1963,2026-10-07,Web,Paid Search,Mobile,1,22,1,0,0,0.0,N/A
+S11821,U1109,2026-10-07,Web,Direct,Desktop,1,19,1,0,0,0.0,N/A
+S11822,U2195,2026-10-07,Web,Email,Mobile,1,17,1,0,0,0.0,N/A
+S11823,U2188,2026-10-07,Web,Direct,Tablet,6,483,0,1,1,79.4,Completed
+S11824,U1145,2026-10-07,App,Paid Search,Tablet,6,392,0,1,0,58.97,Checkout Friction
+S11825,U1967,2026-10-07,App,Social Media,Mobile,9,390,0,0,0,0.0,N/A
+S11826,U1398,2026-10-07,Web,Email,Mobile,1,11,1,0,0,0.0,N/A
+S11827,U2024,2026-10-08,Web,Organic Search,Desktop,1,15,1,0,0,0.0,N/A
+S11828,U1245,2026-10-08,App,Referral,Mobile,1,25,1,0,0,0.0,N/A
+S11829,U1781,2026-10-08,App,Organic Search,Mobile,6,352,0,0,0,0.0,N/A
+S11830,U2085,2026-10-08,Web,Social Media,Desktop,1,12,1,0,0,0.0,N/A
+S11831,U1611,2026-10-08,App,Organic Search,Tablet,13,888,0,1,1,197.15,Completed
+S11832,U1846,2026-10-08,Web,Organic Search,Desktop,3,111,0,1,0,189.44,High Shipping Cost
+S11833,U1110,2026-10-08,Web,Paid Search,Desktop,1,13,1,0,0,0.0,N/A
+S11834,U1308,2026-10-08,App,Direct,Tablet,6,434,0,0,0,0.0,N/A
+S11835,U1281,2026-10-08,App,Paid Search,Tablet,8,676,0,1,1,233.0,Completed
+S11836,U1410,2026-10-08,App,Organic Search,Mobile,3,226,0,0,0,0.0,N/A
+S11837,U1701,2026-10-08,Web,Direct,Desktop,8,459,0,0,0,0.0,N/A
+S11838,U1838,2026-10-08,Web,Email,Mobile,8,259,0,1,1,80.53,Completed
+S11839,U2166,2026-10-08,App,Paid Search,Mobile,5,352,0,1,1,270.25,Completed
+S11840,U1937,2026-10-08,Web,Organic Search,Tablet,7,241,0,1,0,289.68,High Shipping Cost
+S11841,U1293,2026-10-08,Web,Paid Search,Mobile,16,1022,0,0,0,0.0,N/A
+S11842,U1647,2026-10-08,Web,Organic Search,Desktop,1,12,1,0,0,0.0,N/A
+S11843,U1369,2026-10-08,Web,Social Media,Desktop,3,204,0,1,0,63.47,Just Browsing
+S11844,U1165,2026-10-08,Web,Social Media,Desktop,1,14,1,0,0,0.0,N/A
+S11845,U1998,2026-10-08,App,Direct,Tablet,9,355,0,0,0,0.0,N/A
+S11846,U1681,2026-10-08,Web,Paid Search,Desktop,5,163,0,0,0,0.0,N/A
+S11847,U1362,2026-10-08,Web,Social Media,Desktop,5,298,0,1,1,291.89,Completed
+S11848,U1641,2026-10-08,Web,Paid Search,Desktop,1,13,1,0,0,0.0,N/A
+S11849,U1118,2026-10-08,App,Social Media,Mobile,16,496,0,0,0,0.0,N/A
+S11850,U1009,2026-10-08,App,Direct,Mobile,1,6,1,0,0,0.0,N/A
+S11851,U1925,2026-10-08,Web,Social Media,Desktop,1,23,1,0,0,0.0,N/A
+S11852,U1560,2026-10-09,App,Direct,Tablet,6,369,0,1,0,65.92,High Shipping Cost
+S11853,U1428,2026-10-09,App,Paid Search,Tablet,2,98,0,0,0,0.0,N/A
+S11854,U1345,2026-10-09,App,Email,Mobile,8,476,0,0,0,0.0,N/A
+S11855,U2180,2026-10-09,App,Paid Search,Mobile,7,449,0,0,0,0.0,N/A
+S11856,U1324,2026-10-09,Web,Direct,Desktop,4,360,0,1,0,82.77,Checkout Friction
+S11857,U2002,2026-10-09,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S11858,U1180,2026-10-09,Web,Direct,Desktop,5,217,0,0,0,0.0,N/A
+S11859,U1265,2026-10-09,App,Direct,Tablet,11,675,0,1,1,288.68,Completed
+S11860,U1888,2026-10-09,App,Organic Search,Mobile,6,434,0,1,0,300.57,Checkout Friction
+S11861,U1879,2026-10-09,App,Organic Search,Mobile,5,279,0,1,0,205.55,Price Comparison
+S11862,U1826,2026-10-09,App,Direct,Tablet,1,13,1,0,0,0.0,N/A
+S11863,U1878,2026-10-09,Web,Social Media,Tablet,1,24,1,0,0,0.0,N/A
+S11864,U1977,2026-10-09,Web,Paid Search,Desktop,5,358,0,1,1,383.29,Completed
+S11865,U1785,2026-10-09,App,Organic Search,Mobile,3,242,0,1,0,412.79,Just Browsing
+S11866,U1009,2026-10-09,App,Direct,Mobile,19,1176,0,1,0,303.96,Just Browsing
+S11867,U1077,2026-10-09,Web,Organic Search,Desktop,1,24,1,0,0,0.0,N/A
+S11868,U2093,2026-10-09,Web,Paid Search,Desktop,1,24,1,0,0,0.0,N/A
+S11869,U1408,2026-10-09,Web,Organic Search,Mobile,9,473,0,0,0,0.0,N/A
+S11870,U1764,2026-10-09,App,Organic Search,Tablet,4,192,0,0,0,0.0,N/A
+S11871,U1028,2026-10-09,App,Organic Search,Mobile,1,24,1,0,0,0.0,N/A
+S11872,U1659,2026-10-09,Web,Paid Search,Desktop,13,803,0,0,0,0.0,N/A
+S11873,U2087,2026-10-09,Web,Organic Search,Mobile,2,142,0,1,0,300.62,Payment Declined
+S11874,U1390,2026-10-09,App,Paid Search,Mobile,5,359,0,0,0,0.0,N/A
+S11875,U1036,2026-10-09,App,Paid Search,Mobile,1,4,1,0,0,0.0,N/A
+S11876,U1008,2026-10-09,Web,Paid Search,Desktop,6,239,0,1,1,66.96,Completed
+S11877,U1509,2026-10-09,Web,Paid Search,Desktop,8,623,0,0,0,0.0,N/A
+S11878,U1463,2026-10-09,Web,Social Media,Desktop,7,532,0,1,0,372.9,Checkout Friction
+S11879,U1705,2026-10-09,Web,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S11880,U1639,2026-10-09,Web,Paid Search,Desktop,3,123,0,1,1,39.78,Completed
+S11881,U1264,2026-10-09,App,Organic Search,Mobile,4,235,0,0,0,0.0,N/A
+S11882,U1210,2026-10-10,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S11883,U1785,2026-10-10,App,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S11884,U2030,2026-10-10,App,Direct,Mobile,10,405,0,0,0,0.0,N/A
+S11885,U1626,2026-10-10,Web,Social Media,Tablet,1,12,1,0,0,0.0,N/A
+S11886,U1342,2026-10-10,Web,Paid Search,Mobile,9,660,0,1,0,318.15,High Shipping Cost
+S11887,U1133,2026-10-10,Web,Email,Desktop,2,157,0,1,1,34.58,Completed
+S11888,U1093,2026-10-10,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S11889,U1610,2026-10-10,App,Organic Search,Mobile,2,68,0,0,0,0.0,N/A
+S11890,U1595,2026-10-10,App,Organic Search,Mobile,8,669,0,1,1,294.53,Completed
+S11891,U1933,2026-10-10,Web,Organic Search,Desktop,17,1087,0,1,1,106.95,Completed
+S11892,U2065,2026-10-10,Web,Paid Search,Mobile,5,284,0,0,0,0.0,N/A
+S11893,U2073,2026-10-10,App,Direct,Tablet,7,556,0,0,0,0.0,N/A
+S11894,U1691,2026-10-10,Web,Organic Search,Desktop,14,1179,0,0,0,0.0,N/A
+S11895,U1888,2026-10-10,Web,Email,Desktop,1,20,1,0,0,0.0,N/A
+S11896,U1274,2026-10-10,App,Social Media,Mobile,1,7,1,0,0,0.0,N/A
+S11897,U1701,2026-10-10,Web,Organic Search,Mobile,2,89,0,0,0,0.0,N/A
+S11898,U2003,2026-10-10,Web,Organic Search,Desktop,1,13,1,0,0,0.0,N/A
+S11899,U1735,2026-10-10,Web,Organic Search,Desktop,3,147,0,0,0,0.0,N/A
+S11900,U1385,2026-10-10,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S11901,U1337,2026-10-10,Web,Organic Search,Desktop,6,223,0,0,0,0.0,N/A
+S11902,U1826,2026-10-10,Web,Paid Search,Desktop,4,293,0,1,0,269.36,High Shipping Cost
+S11903,U1039,2026-10-10,App,Organic Search,Mobile,4,283,0,0,0,0.0,N/A
+S11904,U1467,2026-10-10,Web,Paid Search,Mobile,20,1406,0,1,0,191.46,Just Browsing
+S11905,U1459,2026-10-10,App,Referral,Mobile,7,224,0,1,0,347.62,Price Comparison
+S11906,U1268,2026-10-10,Web,Direct,Desktop,6,198,0,0,0,0.0,N/A
+S11907,U1432,2026-10-10,App,Email,Mobile,4,288,0,0,0,0.0,N/A
+S11908,U1044,2026-10-10,Web,Organic Search,Mobile,5,167,0,0,0,0.0,N/A
+S11909,U2033,2026-10-10,Web,Paid Search,Mobile,14,976,0,0,0,0.0,N/A
+S11910,U1346,2026-10-10,Web,Paid Search,Desktop,13,773,0,1,0,41.49,High Shipping Cost
+S11911,U1252,2026-10-10,Web,Organic Search,Desktop,5,362,0,0,0,0.0,N/A
+S11912,U1750,2026-10-10,App,Organic Search,Tablet,1,11,1,0,0,0.0,N/A
+S11913,U1076,2026-10-10,App,Direct,Mobile,1,5,1,0,0,0.0,N/A
+S11914,U1768,2026-10-10,Web,Direct,Desktop,1,10,1,0,0,0.0,N/A
+S11915,U1523,2026-10-10,Web,Paid Search,Desktop,9,774,0,0,0,0.0,N/A
+S11916,U2095,2026-10-10,App,Paid Search,Mobile,9,600,0,1,1,327.44,Completed
+S11917,U1099,2026-10-10,App,Paid Search,Mobile,7,419,0,1,1,197.99,Completed
+S11918,U1098,2026-10-11,Web,Organic Search,Mobile,13,696,0,1,0,197.43,High Shipping Cost
+S11919,U1221,2026-10-11,Web,Paid Search,Mobile,1,22,1,0,0,0.0,N/A
+S11920,U1040,2026-10-11,Web,Organic Search,Desktop,1,17,1,0,0,0.0,N/A
+S11921,U1098,2026-10-11,App,Organic Search,Tablet,11,910,0,0,0,0.0,N/A
+S11922,U1237,2026-10-11,Web,Email,Desktop,6,180,0,0,0,0.0,N/A
+S11923,U1853,2026-10-11,Web,Direct,Desktop,1,8,1,0,0,0.0,N/A
+S11924,U1909,2026-10-11,Web,Direct,Mobile,5,227,0,1,1,262.95,Completed
+S11925,U1778,2026-10-11,App,Organic Search,Mobile,19,745,0,1,0,284.75,High Shipping Cost
+S11926,U1253,2026-10-11,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S11927,U2120,2026-10-11,Web,Organic Search,Desktop,1,26,1,0,0,0.0,N/A
+S11928,U1517,2026-10-11,Web,Organic Search,Mobile,3,155,0,0,0,0.0,N/A
+S11929,U1971,2026-10-11,App,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S11930,U1313,2026-10-11,Web,Social Media,Mobile,6,288,0,0,0,0.0,N/A
+S11931,U1420,2026-10-11,Web,Direct,Desktop,1,26,1,0,0,0.0,N/A
+S11932,U1019,2026-10-11,Web,Paid Search,Desktop,6,204,0,1,1,187.28,Completed
+S11933,U1616,2026-10-11,Web,Paid Search,Desktop,3,103,0,0,0,0.0,N/A
+S11934,U1861,2026-10-11,Web,Email,Desktop,13,818,0,1,0,243.42,Just Browsing
+S11935,U1206,2026-10-11,App,Organic Search,Tablet,16,1274,0,1,0,117.87,Checkout Friction
+S11936,U2065,2026-10-11,App,Organic Search,Mobile,9,319,0,0,0,0.0,N/A
+S11937,U1552,2026-10-11,Web,Paid Search,Desktop,1,12,1,0,0,0.0,N/A
+S11938,U1280,2026-10-11,App,Social Media,Mobile,8,382,0,1,0,362.56,Checkout Friction
+S11939,U1857,2026-10-11,Web,Referral,Desktop,1,16,1,0,0,0.0,N/A
+S11940,U1214,2026-10-11,Web,Organic Search,Desktop,3,95,0,1,0,97.85,Payment Declined
+S11941,U2047,2026-10-11,Web,Social Media,Mobile,1,13,1,0,0,0.0,N/A
+S11942,U1241,2026-10-11,Web,Social Media,Mobile,1,28,1,0,0,0.0,N/A
+S11943,U1578,2026-10-11,App,Organic Search,Mobile,1,4,1,0,0,0.0,N/A
+S11944,U1233,2026-10-12,App,Paid Search,Mobile,7,552,0,0,0,0.0,N/A
+S11945,U1217,2026-10-12,App,Paid Search,Mobile,8,670,0,1,1,35.8,Completed
+S11946,U2019,2026-10-12,Web,Referral,Mobile,4,352,0,0,0,0.0,N/A
+S11947,U1406,2026-10-12,Web,Organic Search,Desktop,7,534,0,0,0,0.0,N/A
+S11948,U1409,2026-10-12,Web,Social Media,Desktop,9,687,0,0,0,0.0,N/A
+S11949,U1538,2026-10-12,Web,Paid Search,Mobile,6,366,0,0,0,0.0,N/A
+S11950,U2071,2026-10-12,Web,Direct,Desktop,5,316,0,1,1,175.61,Completed
+S11951,U1413,2026-10-12,Web,Paid Search,Mobile,3,99,0,1,0,294.63,Price Comparison
+S11952,U1733,2026-10-12,Web,Direct,Desktop,6,493,0,1,0,250.58,Checkout Friction
+S11953,U1839,2026-10-12,Web,Social Media,Desktop,1,12,1,0,0,0.0,N/A
+S11954,U1604,2026-10-12,App,Social Media,Mobile,7,583,0,1,1,146.22,Completed
+S11955,U1328,2026-10-12,App,Social Media,Mobile,19,1592,0,1,0,31.82,High Shipping Cost
+S11956,U1080,2026-10-12,App,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S11957,U2122,2026-10-12,App,Direct,Mobile,10,860,0,1,1,48.14,Completed
+S11958,U2016,2026-10-12,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S11959,U1425,2026-10-12,App,Paid Search,Mobile,7,251,0,1,0,327.56,Just Browsing
+S11960,U1984,2026-10-12,App,Paid Search,Tablet,5,189,0,0,0,0.0,N/A
+S11961,U1677,2026-10-12,Web,Paid Search,Mobile,1,23,1,0,0,0.0,N/A
+S11962,U1480,2026-10-12,Web,Paid Search,Desktop,7,300,0,0,0,0.0,N/A
+S11963,U1005,2026-10-12,App,Referral,Tablet,1,20,1,0,0,0.0,N/A
+S11964,U1026,2026-10-12,Web,Organic Search,Mobile,3,206,0,1,0,308.36,Price Comparison
+S11965,U1182,2026-10-12,Web,Direct,Desktop,7,323,0,1,1,358.75,Completed
+S11966,U1226,2026-10-12,Web,Paid Search,Desktop,10,343,0,1,0,68.12,Checkout Friction
+S11967,U2175,2026-10-12,Web,Organic Search,Mobile,1,6,1,0,0,0.0,N/A
+S11968,U2011,2026-10-13,Web,Organic Search,Desktop,1,14,1,0,0,0.0,N/A
+S11969,U1305,2026-10-13,Web,Email,Mobile,2,177,0,1,0,193.46,Checkout Friction
+S11970,U1184,2026-10-13,Web,Social Media,Desktop,1,23,1,0,0,0.0,N/A
+S11971,U2047,2026-10-13,Web,Email,Desktop,13,674,0,0,0,0.0,N/A
+S11972,U1153,2026-10-13,App,Referral,Mobile,5,264,0,1,0,170.48,High Shipping Cost
+S11973,U1207,2026-10-13,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S11974,U1524,2026-10-13,Web,Paid Search,Desktop,1,23,1,0,0,0.0,N/A
+S11975,U1473,2026-10-13,Web,Direct,Mobile,1,14,1,0,0,0.0,N/A
+S11976,U1935,2026-10-13,App,Paid Search,Mobile,10,807,0,0,0,0.0,N/A
+S11977,U1606,2026-10-13,Web,Paid Search,Mobile,9,396,0,0,0,0.0,N/A
+S11978,U1540,2026-10-13,Web,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S11979,U1950,2026-10-13,App,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S11980,U1102,2026-10-13,App,Direct,Mobile,3,94,0,0,0,0.0,N/A
+S11981,U1204,2026-10-13,Web,Organic Search,Desktop,4,281,0,0,0,0.0,N/A
+S11982,U1357,2026-10-13,App,Paid Search,Mobile,4,315,0,0,0,0.0,N/A
+S11983,U1080,2026-10-13,Web,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S11984,U1595,2026-10-13,Web,Direct,Mobile,7,491,0,0,0,0.0,N/A
+S11985,U1737,2026-10-13,Web,Organic Search,Mobile,7,352,0,1,1,252.22,Completed
+S11986,U1640,2026-10-13,Web,Social Media,Desktop,1,28,1,0,0,0.0,N/A
+S11987,U1872,2026-10-13,App,Organic Search,Mobile,5,234,0,1,1,409.1,Completed
+S11988,U1237,2026-10-13,Web,Paid Search,Desktop,2,120,0,1,0,246.38,Just Browsing
+S11989,U1194,2026-10-13,Web,Social Media,Desktop,1,19,1,0,0,0.0,N/A
+S11990,U1093,2026-10-13,App,Direct,Mobile,2,127,0,1,1,351.99,Completed
+S11991,U1019,2026-10-13,App,Organic Search,Tablet,4,191,0,0,0,0.0,N/A
+S11992,U1283,2026-10-13,Web,Direct,Desktop,4,273,0,0,0,0.0,N/A
+S11993,U1349,2026-10-13,Web,Direct,Desktop,1,7,1,0,0,0.0,N/A
+S11994,U1673,2026-10-13,Web,Social Media,Desktop,1,17,1,0,0,0.0,N/A
+S11995,U1732,2026-10-13,App,Direct,Tablet,8,333,0,0,0,0.0,N/A
+S11996,U1896,2026-10-14,App,Direct,Mobile,6,248,0,0,0,0.0,N/A
+S11997,U1549,2026-10-14,App,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S11998,U1190,2026-10-14,Web,Organic Search,Mobile,1,28,1,0,0,0.0,N/A
+S11999,U1763,2026-10-14,Web,Organic Search,Desktop,6,351,0,1,0,38.46,Just Browsing
+S12000,U1701,2026-10-14,Web,Paid Search,Mobile,3,95,0,0,0,0.0,N/A
+S12001,U1374,2026-10-14,Web,Direct,Desktop,5,282,0,1,0,183.92,Price Comparison
+S12002,U1233,2026-10-14,Web,Paid Search,Desktop,6,228,0,0,0,0.0,N/A
+S12003,U1820,2026-10-14,App,Organic Search,Mobile,4,291,0,0,0,0.0,N/A
+S12004,U1819,2026-10-14,Web,Organic Search,Mobile,4,117,0,0,0,0.0,N/A
+S12005,U1934,2026-10-14,Web,Paid Search,Desktop,7,417,0,0,0,0.0,N/A
+S12006,U1556,2026-10-14,App,Organic Search,Mobile,4,231,0,0,0,0.0,N/A
+S12007,U1789,2026-10-14,Web,Direct,Mobile,4,300,0,0,0,0.0,N/A
+S12008,U1979,2026-10-14,App,Organic Search,Mobile,3,263,0,1,0,378.76,Price Comparison
+S12009,U1863,2026-10-14,Web,Direct,Desktop,8,582,0,1,0,198.24,Checkout Friction
+S12010,U1341,2026-10-14,Web,Email,Desktop,4,307,0,1,0,219.85,Payment Declined
+S12011,U1231,2026-10-14,Web,Organic Search,Desktop,2,148,0,0,0,0.0,N/A
+S12012,U1271,2026-10-14,Web,Paid Search,Mobile,7,341,0,1,1,324.13,Completed
+S12013,U1120,2026-10-14,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S12014,U1326,2026-10-14,Web,Direct,Desktop,8,606,0,1,1,134.91,Completed
+S12015,U1212,2026-10-14,Web,Paid Search,Desktop,1,15,1,0,0,0.0,N/A
+S12016,U1852,2026-10-14,Web,Paid Search,Mobile,1,7,1,0,0,0.0,N/A
+S12017,U1988,2026-10-14,Web,Paid Search,Desktop,1,19,1,0,0,0.0,N/A
+S12018,U2165,2026-10-14,App,Email,Mobile,8,323,0,0,0,0.0,N/A
+S12019,U1897,2026-10-14,Web,Organic Search,Desktop,1,23,1,0,0,0.0,N/A
+S12020,U1371,2026-10-14,App,Organic Search,Mobile,4,178,0,1,1,106.7,Completed
+S12021,U1777,2026-10-15,App,Social Media,Mobile,5,178,0,0,0,0.0,N/A
+S12022,U1734,2026-10-15,Web,Direct,Mobile,5,339,0,0,0,0.0,N/A
+S12023,U1059,2026-10-15,App,Email,Tablet,1,4,1,0,0,0.0,N/A
+S12024,U1267,2026-10-15,Web,Direct,Mobile,1,13,1,0,0,0.0,N/A
+S12025,U1989,2026-10-15,Web,Social Media,Mobile,2,144,0,0,0,0.0,N/A
+S12026,U1999,2026-10-15,Web,Paid Search,Desktop,12,1010,0,1,1,68.3,Completed
+S12027,U1231,2026-10-15,App,Social Media,Mobile,5,302,0,0,0,0.0,N/A
+S12028,U1842,2026-10-15,App,Email,Tablet,1,8,1,0,0,0.0,N/A
+S12029,U1902,2026-10-15,Web,Direct,Desktop,10,752,0,0,0,0.0,N/A
+S12030,U1094,2026-10-15,App,Organic Search,Mobile,10,769,0,0,0,0.0,N/A
+S12031,U1129,2026-10-15,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S12032,U1535,2026-10-15,Web,Organic Search,Desktop,1,18,1,0,0,0.0,N/A
+S12033,U1643,2026-10-15,Web,Organic Search,Mobile,15,919,0,0,0,0.0,N/A
+S12034,U1025,2026-10-15,App,Organic Search,Mobile,1,5,1,0,0,0.0,N/A
+S12035,U2074,2026-10-15,Web,Paid Search,Desktop,3,243,0,1,0,357.37,High Shipping Cost
+S12036,U2180,2026-10-15,Web,Direct,Mobile,7,249,0,0,0,0.0,N/A
+S12037,U2157,2026-10-15,Web,Paid Search,Desktop,1,22,1,0,0,0.0,N/A
+S12038,U1458,2026-10-15,Web,Direct,Desktop,6,261,0,1,1,84.82,Completed
+S12039,U1692,2026-10-15,Web,Organic Search,Mobile,4,185,0,1,1,370.97,Completed
+S12040,U2063,2026-10-15,Web,Organic Search,Mobile,8,614,0,1,0,51.57,Checkout Friction
+S12041,U2071,2026-10-15,App,Organic Search,Mobile,1,9,1,0,0,0.0,N/A
+S12042,U1195,2026-10-15,Web,Paid Search,Desktop,1,26,1,0,0,0.0,N/A
+S12043,U1886,2026-10-15,Web,Organic Search,Mobile,1,16,1,0,0,0.0,N/A
+S12044,U1509,2026-10-15,Web,Organic Search,Desktop,10,475,0,1,1,234.53,Completed
+S12045,U1986,2026-10-15,App,Paid Search,Tablet,4,331,0,0,0,0.0,N/A
+S12046,U1708,2026-10-16,App,Social Media,Mobile,18,1123,0,1,0,166.07,High Shipping Cost
+S12047,U1788,2026-10-16,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S12048,U1304,2026-10-16,App,Direct,Mobile,10,783,0,1,0,201.63,High Shipping Cost
+S12049,U2143,2026-10-16,Web,Direct,Desktop,4,178,0,0,0,0.0,N/A
+S12050,U1111,2026-10-16,Web,Social Media,Desktop,9,478,0,0,0,0.0,N/A
+S12051,U1023,2026-10-16,Web,Email,Mobile,6,376,0,0,0,0.0,N/A
+S12052,U1321,2026-10-16,Web,Organic Search,Mobile,10,313,0,1,1,109.97,Completed
+S12053,U2035,2026-10-16,Web,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S12054,U1961,2026-10-16,App,Email,Mobile,4,189,0,1,0,344.57,High Shipping Cost
+S12055,U2015,2026-10-16,App,Paid Search,Mobile,1,5,1,0,0,0.0,N/A
+S12056,U1338,2026-10-16,App,Direct,Mobile,1,27,1,0,0,0.0,N/A
+S12057,U1153,2026-10-16,Web,Direct,Mobile,1,24,1,0,0,0.0,N/A
+S12058,U2006,2026-10-16,Web,Direct,Desktop,5,258,0,0,0,0.0,N/A
+S12059,U1656,2026-10-16,App,Email,Mobile,3,139,0,1,1,271.99,Completed
+S12060,U1493,2026-10-16,Web,Referral,Mobile,5,248,0,0,0,0.0,N/A
+S12061,U1677,2026-10-16,Web,Direct,Tablet,1,27,1,0,0,0.0,N/A
+S12062,U1569,2026-10-16,Web,Organic Search,Mobile,1,16,1,0,0,0.0,N/A
+S12063,U1103,2026-10-16,App,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S12064,U2038,2026-10-16,Web,Organic Search,Mobile,1,15,1,0,0,0.0,N/A
+S12065,U1456,2026-10-16,Web,Organic Search,Desktop,6,379,0,0,0,0.0,N/A
+S12066,U2127,2026-10-16,App,Email,Mobile,4,231,0,1,0,87.01,Checkout Friction
+S12067,U1775,2026-10-16,Web,Organic Search,Desktop,3,135,0,0,0,0.0,N/A
+S12068,U1825,2026-10-16,Web,Organic Search,Desktop,5,266,0,1,1,314.67,Completed
+S12069,U1481,2026-10-16,Web,Organic Search,Desktop,1,4,1,0,0,0.0,N/A
+S12070,U1161,2026-10-16,Web,Social Media,Desktop,7,432,0,0,0,0.0,N/A
+S12071,U1940,2026-10-16,App,Paid Search,Mobile,9,283,0,1,1,34.58,Completed
+S12072,U1909,2026-10-16,Web,Direct,Desktop,6,194,0,0,0,0.0,N/A
+S12073,U2173,2026-10-16,Web,Organic Search,Mobile,5,280,0,1,0,317.51,Price Comparison
+S12074,U1917,2026-10-17,App,Social Media,Mobile,1,6,1,0,0,0.0,N/A
+S12075,U1180,2026-10-17,App,Social Media,Mobile,2,161,0,1,0,318.35,Payment Declined
+S12076,U2020,2026-10-17,App,Organic Search,Mobile,5,202,0,0,0,0.0,N/A
+S12077,U1915,2026-10-17,Web,Paid Search,Mobile,1,23,1,0,0,0.0,N/A
+S12078,U1647,2026-10-17,Web,Organic Search,Mobile,6,485,0,0,0,0.0,N/A
+S12079,U1243,2026-10-17,App,Referral,Mobile,3,149,0,0,0,0.0,N/A
+S12080,U2018,2026-10-17,App,Direct,Mobile,1,24,1,0,0,0.0,N/A
+S12081,U1036,2026-10-17,Web,Email,Desktop,6,327,0,1,0,112.79,High Shipping Cost
+S12082,U1210,2026-10-17,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S12083,U1826,2026-10-17,Web,Social Media,Desktop,8,529,0,1,0,31.8,Price Comparison
+S12084,U1844,2026-10-17,App,Social Media,Mobile,1,15,1,0,0,0.0,N/A
+S12085,U1073,2026-10-17,Web,Direct,Mobile,6,441,0,0,0,0.0,N/A
+S12086,U2141,2026-10-17,Web,Referral,Desktop,10,320,0,0,0,0.0,N/A
+S12087,U2124,2026-10-17,Web,Paid Search,Mobile,6,381,0,1,0,147.69,High Shipping Cost
+S12088,U1000,2026-10-17,App,Organic Search,Mobile,9,306,0,0,0,0.0,N/A
+S12089,U1186,2026-10-17,App,Direct,Mobile,1,19,1,0,0,0.0,N/A
+S12090,U1623,2026-10-17,Web,Direct,Desktop,6,204,0,0,0,0.0,N/A
+S12091,U2041,2026-10-17,App,Direct,Mobile,2,147,0,0,0,0.0,N/A
+S12092,U2151,2026-10-17,App,Organic Search,Tablet,1,19,1,0,0,0.0,N/A
+S12093,U1423,2026-10-17,Web,Paid Search,Mobile,1,13,1,0,0,0.0,N/A
+S12094,U1934,2026-10-17,Web,Organic Search,Desktop,6,492,0,1,0,297.15,High Shipping Cost
+S12095,U1698,2026-10-17,Web,Paid Search,Desktop,13,609,0,0,0,0.0,N/A
+S12096,U1744,2026-10-17,App,Direct,Mobile,7,464,0,1,0,282.54,Payment Declined
+S12097,U1111,2026-10-17,Web,Social Media,Mobile,5,330,0,0,0,0.0,N/A
+S12098,U1456,2026-10-17,App,Organic Search,Mobile,7,236,0,0,0,0.0,N/A
+S12099,U1930,2026-10-17,App,Paid Search,Mobile,1,8,1,0,0,0.0,N/A
+S12100,U1679,2026-10-17,Web,Organic Search,Mobile,2,98,0,0,0,0.0,N/A
+S12101,U2147,2026-10-17,App,Organic Search,Mobile,1,18,1,0,0,0.0,N/A
+S12102,U1968,2026-10-17,Web,Social Media,Desktop,7,246,0,0,0,0.0,N/A
+S12103,U1744,2026-10-17,Web,Email,Tablet,3,228,0,0,0,0.0,N/A
+S12104,U1926,2026-10-17,App,Paid Search,Mobile,8,531,0,1,0,142.22,Checkout Friction
+S12105,U1233,2026-10-17,App,Social Media,Mobile,1,25,1,0,0,0.0,N/A
+S12106,U1199,2026-10-17,Web,Email,Desktop,4,224,0,0,0,0.0,N/A
+S12107,U1454,2026-10-18,App,Social Media,Mobile,6,234,0,1,1,295.58,Completed
+S12108,U1004,2026-10-18,App,Organic Search,Mobile,5,283,0,0,0,0.0,N/A
+S12109,U1699,2026-10-18,Web,Email,Mobile,4,178,0,0,0,0.0,N/A
+S12110,U1727,2026-10-18,App,Paid Search,Mobile,5,413,0,1,0,307.46,Just Browsing
+S12111,U1597,2026-10-18,Web,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S12112,U2121,2026-10-18,Web,Organic Search,Mobile,1,6,1,0,0,0.0,N/A
+S12113,U2069,2026-10-18,Web,Paid Search,Desktop,6,184,0,0,0,0.0,N/A
+S12114,U1765,2026-10-18,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S12115,U1217,2026-10-18,App,Organic Search,Mobile,5,246,0,1,0,210.13,High Shipping Cost
+S12116,U1093,2026-10-18,Web,Organic Search,Mobile,1,21,1,0,0,0.0,N/A
+S12117,U1336,2026-10-18,Web,Social Media,Mobile,10,545,0,1,0,101.09,High Shipping Cost
+S12118,U2008,2026-10-18,Web,Social Media,Desktop,5,307,0,0,0,0.0,N/A
+S12119,U1287,2026-10-18,Web,Organic Search,Mobile,1,28,1,0,0,0.0,N/A
+S12120,U1838,2026-10-18,App,Social Media,Mobile,1,12,1,0,0,0.0,N/A
+S12121,U1219,2026-10-18,App,Social Media,Tablet,4,281,0,1,1,85.21,Completed
+S12122,U1520,2026-10-18,Web,Social Media,Desktop,1,12,1,0,0,0.0,N/A
+S12123,U1401,2026-10-18,App,Organic Search,Mobile,8,322,0,0,0,0.0,N/A
+S12124,U1384,2026-10-18,Web,Direct,Mobile,10,531,0,0,0,0.0,N/A
+S12125,U1247,2026-10-18,App,Email,Mobile,4,212,0,0,0,0.0,N/A
+S12126,U1804,2026-10-18,App,Direct,Mobile,7,265,0,0,0,0.0,N/A
+S12127,U1441,2026-10-18,App,Paid Search,Mobile,5,199,0,1,1,90.1,Completed
+S12128,U1936,2026-10-18,Web,Paid Search,Desktop,1,5,1,0,0,0.0,N/A
+S12129,U1390,2026-10-18,App,Direct,Mobile,1,18,1,0,0,0.0,N/A
+S12130,U1692,2026-10-18,Web,Paid Search,Tablet,6,365,0,1,0,325.2,High Shipping Cost
+S12131,U1220,2026-10-18,Web,Organic Search,Desktop,4,325,0,0,0,0.0,N/A
+S12132,U1848,2026-10-19,Web,Organic Search,Desktop,3,267,0,1,0,55.89,Just Browsing
+S12133,U1095,2026-10-19,Web,Social Media,Mobile,1,9,1,0,0,0.0,N/A
+S12134,U1252,2026-10-19,Web,Social Media,Desktop,9,749,0,0,0,0.0,N/A
+S12135,U1922,2026-10-19,App,Organic Search,Mobile,5,338,0,0,0,0.0,N/A
+S12136,U1936,2026-10-19,App,Email,Mobile,10,722,0,1,0,196.99,Just Browsing
+S12137,U2032,2026-10-19,Web,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S12138,U1275,2026-10-19,App,Direct,Mobile,3,244,0,0,0,0.0,N/A
+S12139,U2021,2026-10-19,Web,Social Media,Mobile,1,21,1,0,0,0.0,N/A
+S12140,U1008,2026-10-19,App,Social Media,Mobile,4,177,0,0,0,0.0,N/A
+S12141,U2086,2026-10-19,App,Email,Tablet,6,177,0,1,0,232.77,High Shipping Cost
+S12142,U1099,2026-10-19,Web,Organic Search,Desktop,1,7,1,0,0,0.0,N/A
+S12143,U2133,2026-10-19,App,Social Media,Mobile,5,247,0,0,0,0.0,N/A
+S12144,U1886,2026-10-19,Web,Organic Search,Desktop,11,354,0,0,0,0.0,N/A
+S12145,U2198,2026-10-19,Web,Direct,Mobile,1,26,1,0,0,0.0,N/A
+S12146,U1989,2026-10-19,App,Social Media,Mobile,3,166,0,1,0,251.01,High Shipping Cost
+S12147,U2041,2026-10-19,Web,Direct,Mobile,4,263,0,0,0,0.0,N/A
+S12148,U1362,2026-10-19,Web,Organic Search,Desktop,8,499,0,0,0,0.0,N/A
+S12149,U2184,2026-10-19,Web,Social Media,Desktop,1,4,1,0,0,0.0,N/A
+S12150,U1355,2026-10-19,App,Organic Search,Mobile,5,369,0,0,0,0.0,N/A
+S12151,U1262,2026-10-19,Web,Organic Search,Mobile,1,8,1,0,0,0.0,N/A
+S12152,U1212,2026-10-19,Web,Direct,Desktop,1,7,1,0,0,0.0,N/A
+S12153,U1793,2026-10-19,App,Paid Search,Tablet,1,24,1,0,0,0.0,N/A
+S12154,U1659,2026-10-19,App,Social Media,Mobile,10,491,0,0,0,0.0,N/A
+S12155,U2032,2026-10-19,Web,Paid Search,Desktop,1,10,1,0,0,0.0,N/A
+S12156,U1787,2026-10-19,Web,Organic Search,Mobile,5,371,0,1,1,290.44,Completed
+S12157,U1857,2026-10-19,Web,Social Media,Desktop,9,382,0,0,0,0.0,N/A
+S12158,U1508,2026-10-19,Web,Paid Search,Desktop,9,280,0,1,0,288.75,High Shipping Cost
+S12159,U1560,2026-10-20,Web,Organic Search,Desktop,1,28,1,0,0,0.0,N/A
+S12160,U1814,2026-10-20,App,Direct,Mobile,5,382,0,1,0,200.14,Payment Declined
+S12161,U1702,2026-10-20,App,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S12162,U1602,2026-10-20,App,Direct,Mobile,5,335,0,1,0,246.42,High Shipping Cost
+S12163,U1927,2026-10-20,Web,Paid Search,Mobile,3,239,0,0,0,0.0,N/A
+S12164,U1273,2026-10-20,App,Social Media,Mobile,1,7,1,0,0,0.0,N/A
+S12165,U1282,2026-10-20,Web,Social Media,Mobile,5,195,0,1,1,258.5,Completed
+S12166,U1845,2026-10-20,App,Direct,Mobile,13,1025,0,1,0,172.94,Checkout Friction
+S12167,U2049,2026-10-20,App,Organic Search,Mobile,13,589,0,0,0,0.0,N/A
+S12168,U1612,2026-10-20,Web,Social Media,Desktop,8,677,0,0,0,0.0,N/A
+S12169,U2121,2026-10-20,App,Direct,Mobile,3,135,0,0,0,0.0,N/A
+S12170,U1642,2026-10-20,Web,Direct,Desktop,1,12,1,0,0,0.0,N/A
+S12171,U2133,2026-10-20,App,Paid Search,Mobile,1,14,1,0,0,0.0,N/A
+S12172,U1445,2026-10-20,Web,Social Media,Mobile,1,10,1,0,0,0.0,N/A
+S12173,U1411,2026-10-20,Web,Direct,Desktop,1,10,1,0,0,0.0,N/A
+S12174,U1429,2026-10-20,App,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S12175,U1595,2026-10-20,Web,Paid Search,Desktop,1,18,1,0,0,0.0,N/A
+S12176,U1707,2026-10-20,App,Email,Mobile,4,251,0,0,0,0.0,N/A
+S12177,U1271,2026-10-20,Web,Organic Search,Tablet,1,24,1,0,0,0.0,N/A
+S12178,U1364,2026-10-20,App,Referral,Mobile,10,855,0,0,0,0.0,N/A
+S12179,U2031,2026-10-20,App,Direct,Mobile,1,22,1,0,0,0.0,N/A
+S12180,U2111,2026-10-20,Web,Direct,Desktop,11,725,0,1,0,302.36,Checkout Friction
+S12181,U1660,2026-10-20,Web,Organic Search,Desktop,5,403,0,1,0,301.36,Payment Declined
+S12182,U1236,2026-10-20,Web,Organic Search,Desktop,9,722,0,1,0,330.5,Checkout Friction
+S12183,U1721,2026-10-20,Web,Email,Mobile,3,88,0,0,0,0.0,N/A
+S12184,U2151,2026-10-20,Web,Organic Search,Mobile,6,353,0,0,0,0.0,N/A
+S12185,U1983,2026-10-21,App,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S12186,U2193,2026-10-21,App,Paid Search,Tablet,9,590,0,1,0,66.32,Checkout Friction
+S12187,U2168,2026-10-21,App,Organic Search,Mobile,7,291,0,0,0,0.0,N/A
+S12188,U1854,2026-10-21,App,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S12189,U2093,2026-10-21,App,Paid Search,Mobile,1,15,1,0,0,0.0,N/A
+S12190,U1585,2026-10-21,App,Referral,Mobile,1,18,1,0,0,0.0,N/A
+S12191,U1865,2026-10-21,Web,Paid Search,Mobile,7,532,0,0,0,0.0,N/A
+S12192,U1026,2026-10-21,App,Paid Search,Mobile,6,423,0,0,0,0.0,N/A
+S12193,U2070,2026-10-21,App,Paid Search,Mobile,7,420,0,1,0,172.42,Checkout Friction
+S12194,U1218,2026-10-21,Web,Paid Search,Desktop,8,379,0,0,0,0.0,N/A
+S12195,U1051,2026-10-21,Web,Paid Search,Mobile,6,485,0,1,0,193.23,Checkout Friction
+S12196,U1780,2026-10-21,Web,Social Media,Mobile,1,22,1,0,0,0.0,N/A
+S12197,U1297,2026-10-21,Web,Paid Search,Desktop,1,20,1,0,0,0.0,N/A
+S12198,U1108,2026-10-21,App,Paid Search,Mobile,1,13,1,0,0,0.0,N/A
+S12199,U1115,2026-10-21,Web,Organic Search,Mobile,9,684,0,1,0,409.11,Checkout Friction
+S12200,U1409,2026-10-21,Web,Referral,Tablet,1,14,1,0,0,0.0,N/A
+S12201,U1546,2026-10-21,App,Organic Search,Mobile,12,386,0,1,1,327.5,Completed
+S12202,U1329,2026-10-21,Web,Organic Search,Desktop,4,174,0,1,1,83.26,Completed
+S12203,U1586,2026-10-21,Web,Direct,Desktop,1,6,1,0,0,0.0,N/A
+S12204,U1513,2026-10-21,Web,Direct,Desktop,1,10,1,0,0,0.0,N/A
+S12205,U1299,2026-10-21,App,Paid Search,Tablet,3,228,0,1,1,244.36,Completed
+S12206,U1127,2026-10-21,App,Paid Search,Mobile,1,9,1,0,0,0.0,N/A
+S12207,U1604,2026-10-21,Web,Social Media,Desktop,1,19,1,0,0,0.0,N/A
+S12208,U1417,2026-10-21,App,Organic Search,Mobile,8,438,0,0,0,0.0,N/A
+S12209,U2108,2026-10-21,Web,Social Media,Desktop,13,1093,0,0,0,0.0,N/A
+S12210,U1066,2026-10-21,App,Direct,Mobile,8,297,0,1,0,326.4,Checkout Friction
+S12211,U1734,2026-10-21,App,Paid Search,Mobile,3,156,0,0,0,0.0,N/A
+S12212,U1926,2026-10-21,App,Paid Search,Mobile,3,172,0,0,0,0.0,N/A
+S12213,U1209,2026-10-21,Web,Organic Search,Desktop,7,216,0,0,0,0.0,N/A
+S12214,U2150,2026-10-21,App,Social Media,Mobile,1,11,1,0,0,0.0,N/A
+S12215,U1459,2026-10-21,App,Paid Search,Mobile,4,221,0,0,0,0.0,N/A
+S12216,U2149,2026-10-21,Web,Paid Search,Mobile,10,790,0,0,0,0.0,N/A
+S12217,U1796,2026-10-21,App,Direct,Mobile,3,130,0,1,0,108.44,Just Browsing
+S12218,U1486,2026-10-22,Web,Referral,Mobile,1,24,1,0,0,0.0,N/A
+S12219,U2046,2026-10-22,App,Paid Search,Tablet,1,8,1,0,0,0.0,N/A
+S12220,U1589,2026-10-22,Web,Email,Mobile,1,16,1,0,0,0.0,N/A
+S12221,U1096,2026-10-22,App,Paid Search,Tablet,5,287,0,1,0,402.23,Just Browsing
+S12222,U1781,2026-10-22,Web,Organic Search,Desktop,6,369,0,0,0,0.0,N/A
+S12223,U1793,2026-10-22,Web,Organic Search,Desktop,1,25,1,0,0,0.0,N/A
+S12224,U1853,2026-10-22,Web,Paid Search,Desktop,6,436,0,0,0,0.0,N/A
+S12225,U1640,2026-10-22,Web,Organic Search,Mobile,1,14,1,0,0,0.0,N/A
+S12226,U2130,2026-10-22,Web,Organic Search,Tablet,1,20,1,0,0,0.0,N/A
+S12227,U1110,2026-10-22,Web,Email,Mobile,2,103,0,0,0,0.0,N/A
+S12228,U1026,2026-10-22,Web,Social Media,Desktop,5,287,0,0,0,0.0,N/A
+S12229,U1514,2026-10-22,Web,Social Media,Tablet,1,12,1,0,0,0.0,N/A
+S12230,U1415,2026-10-22,Web,Organic Search,Desktop,8,319,0,0,0,0.0,N/A
+S12231,U1907,2026-10-22,App,Organic Search,Mobile,2,132,0,0,0,0.0,N/A
+S12232,U1461,2026-10-22,Web,Organic Search,Desktop,9,775,0,0,0,0.0,N/A
+S12233,U1753,2026-10-22,App,Direct,Mobile,1,9,1,0,0,0.0,N/A
+S12234,U2119,2026-10-22,App,Email,Mobile,3,201,0,0,0,0.0,N/A
+S12235,U1402,2026-10-22,App,Paid Search,Mobile,1,4,1,0,0,0.0,N/A
+S12236,U1396,2026-10-22,Web,Organic Search,Desktop,1,26,1,0,0,0.0,N/A
+S12237,U1602,2026-10-22,App,Paid Search,Mobile,3,143,0,0,0,0.0,N/A
+S12238,U1919,2026-10-22,Web,Paid Search,Mobile,9,543,0,1,0,136.28,Checkout Friction
+S12239,U1363,2026-10-22,Web,Paid Search,Mobile,5,253,0,0,0,0.0,N/A
+S12240,U1152,2026-10-22,Web,Direct,Desktop,6,288,0,1,1,141.98,Completed
+S12241,U1382,2026-10-22,App,Direct,Mobile,5,208,0,1,0,31.92,Just Browsing
+S12242,U1355,2026-10-22,Web,Organic Search,Mobile,8,536,0,1,0,39.46,High Shipping Cost
+S12243,U2052,2026-10-22,Web,Organic Search,Desktop,1,6,1,0,0,0.0,N/A
+S12244,U1244,2026-10-22,App,Referral,Mobile,9,336,0,0,0,0.0,N/A
+S12245,U1772,2026-10-22,App,Organic Search,Mobile,4,195,0,0,0,0.0,N/A
+S12246,U1083,2026-10-22,Web,Organic Search,Desktop,11,513,0,0,0,0.0,N/A
+S12247,U1877,2026-10-22,Web,Organic Search,Mobile,1,14,1,0,0,0.0,N/A
+S12248,U1571,2026-10-22,App,Organic Search,Mobile,6,257,0,0,0,0.0,N/A
+S12249,U2139,2026-10-22,Web,Paid Search,Desktop,12,441,0,0,0,0.0,N/A
+S12250,U1541,2026-10-23,Web,Social Media,Mobile,3,178,0,0,0,0.0,N/A
+S12251,U1266,2026-10-23,Web,Paid Search,Mobile,1,4,1,0,0,0.0,N/A
+S12252,U1329,2026-10-23,App,Paid Search,Tablet,1,27,1,0,0,0.0,N/A
+S12253,U2196,2026-10-23,App,Direct,Mobile,1,24,1,0,0,0.0,N/A
+S12254,U1522,2026-10-23,App,Paid Search,Tablet,8,292,0,0,0,0.0,N/A
+S12255,U1011,2026-10-23,App,Social Media,Mobile,10,661,0,0,0,0.0,N/A
+S12256,U1676,2026-10-23,Web,Social Media,Mobile,6,384,0,0,0,0.0,N/A
+S12257,U1955,2026-10-23,Web,Organic Search,Desktop,1,22,1,0,0,0.0,N/A
+S12258,U1317,2026-10-23,Web,Social Media,Desktop,1,28,1,0,0,0.0,N/A
+S12259,U1081,2026-10-23,Web,Paid Search,Mobile,5,231,0,1,0,290.22,High Shipping Cost
+S12260,U1314,2026-10-23,Web,Referral,Desktop,12,879,0,1,0,185.84,Payment Declined
+S12261,U1660,2026-10-23,App,Paid Search,Mobile,5,192,0,1,1,261.64,Completed
+S12262,U1104,2026-10-23,Web,Referral,Desktop,1,11,1,0,0,0.0,N/A
+S12263,U1616,2026-10-23,App,Social Media,Mobile,1,26,1,0,0,0.0,N/A
+S12264,U2004,2026-10-23,Web,Organic Search,Desktop,1,6,1,0,0,0.0,N/A
+S12265,U2172,2026-10-23,Web,Paid Search,Mobile,10,783,0,0,0,0.0,N/A
+S12266,U2126,2026-10-23,App,Referral,Mobile,4,303,0,1,1,178.67,Completed
+S12267,U1733,2026-10-23,Web,Social Media,Desktop,1,14,1,0,0,0.0,N/A
+S12268,U1149,2026-10-23,App,Organic Search,Mobile,1,18,1,0,0,0.0,N/A
+S12269,U1650,2026-10-23,Web,Direct,Desktop,1,27,1,0,0,0.0,N/A
+S12270,U2076,2026-10-23,Web,Paid Search,Desktop,9,571,0,0,0,0.0,N/A
+S12271,U1450,2026-10-23,Web,Organic Search,Desktop,1,5,1,0,0,0.0,N/A
+S12272,U1376,2026-10-23,Web,Paid Search,Tablet,3,188,0,0,0,0.0,N/A
+S12273,U2066,2026-10-23,Web,Organic Search,Mobile,7,354,0,1,0,414.02,Payment Declined
+S12274,U1139,2026-10-23,App,Social Media,Mobile,1,14,1,0,0,0.0,N/A
+S12275,U2034,2026-10-23,App,Paid Search,Mobile,5,281,0,1,0,256.05,Just Browsing
+S12276,U1326,2026-10-23,Web,Social Media,Mobile,1,17,1,0,0,0.0,N/A
+S12277,U1851,2026-10-24,App,Organic Search,Mobile,15,468,0,0,0,0.0,N/A
+S12278,U2112,2026-10-24,Web,Organic Search,Desktop,6,279,0,0,0,0.0,N/A
+S12279,U2099,2026-10-24,App,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S12280,U1826,2026-10-24,Web,Organic Search,Mobile,5,176,0,0,0,0.0,N/A
+S12281,U1188,2026-10-24,Web,Organic Search,Mobile,1,7,1,0,0,0.0,N/A
+S12282,U1715,2026-10-24,Web,Organic Search,Desktop,4,159,0,0,0,0.0,N/A
+S12283,U1453,2026-10-24,Web,Paid Search,Desktop,9,515,0,1,0,321.76,Payment Declined
+S12284,U1436,2026-10-24,Web,Organic Search,Mobile,3,158,0,0,0,0.0,N/A
+S12285,U1679,2026-10-24,Web,Paid Search,Desktop,9,682,0,0,0,0.0,N/A
+S12286,U1678,2026-10-24,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S12287,U1738,2026-10-24,App,Social Media,Mobile,4,186,0,0,0,0.0,N/A
+S12288,U1601,2026-10-24,Web,Email,Desktop,10,833,0,1,0,369.97,High Shipping Cost
+S12289,U1447,2026-10-24,Web,Paid Search,Tablet,1,14,1,0,0,0.0,N/A
+S12290,U2086,2026-10-24,Web,Paid Search,Mobile,4,280,0,0,0,0.0,N/A
+S12291,U1972,2026-10-24,Web,Organic Search,Mobile,1,22,1,0,0,0.0,N/A
+S12292,U2149,2026-10-24,Web,Email,Desktop,6,347,0,1,0,36.47,Price Comparison
+S12293,U1018,2026-10-24,Web,Organic Search,Desktop,7,424,0,0,0,0.0,N/A
+S12294,U1234,2026-10-24,Web,Organic Search,Desktop,6,191,0,0,0,0.0,N/A
+S12295,U1708,2026-10-24,Web,Organic Search,Desktop,1,24,1,0,0,0.0,N/A
+S12296,U1912,2026-10-24,Web,Paid Search,Tablet,6,218,0,1,1,262.53,Completed
+S12297,U1492,2026-10-24,Web,Organic Search,Desktop,6,369,0,0,0,0.0,N/A
+S12298,U1499,2026-10-24,Web,Social Media,Desktop,1,15,1,0,0,0.0,N/A
+S12299,U1081,2026-10-24,Web,Organic Search,Desktop,9,401,0,0,0,0.0,N/A
+S12300,U1657,2026-10-24,Web,Direct,Mobile,3,131,0,1,0,50.6,Payment Declined
+S12301,U1781,2026-10-24,App,Organic Search,Mobile,9,531,0,0,0,0.0,N/A
+S12302,U1232,2026-10-24,Web,Organic Search,Desktop,8,356,0,0,0,0.0,N/A
+S12303,U1790,2026-10-24,Web,Email,Desktop,3,134,0,0,0,0.0,N/A
+S12304,U1525,2026-10-24,Web,Organic Search,Mobile,5,200,0,0,0,0.0,N/A
+S12305,U2106,2026-10-24,App,Social Media,Mobile,9,257,0,0,0,0.0,N/A
+S12306,U1579,2026-10-24,Web,Paid Search,Mobile,1,20,1,0,0,0.0,N/A
+S12307,U1050,2026-10-24,Web,Organic Search,Mobile,4,349,0,1,0,189.75,Just Browsing
+S12308,U2058,2026-10-24,Web,Email,Desktop,3,134,0,0,0,0.0,N/A
+S12309,U1767,2026-10-24,Web,Organic Search,Mobile,6,199,0,0,0,0.0,N/A
+S12310,U2053,2026-10-24,Web,Social Media,Desktop,6,298,0,0,0,0.0,N/A
+S12311,U2041,2026-10-24,Web,Organic Search,Tablet,3,104,0,0,0,0.0,N/A
+S12312,U1912,2026-10-25,App,Social Media,Mobile,5,363,0,0,0,0.0,N/A
+S12313,U1996,2026-10-25,Web,Organic Search,Desktop,1,8,1,0,0,0.0,N/A
+S12314,U1089,2026-10-25,App,Paid Search,Mobile,5,412,0,0,0,0.0,N/A
+S12315,U1607,2026-10-25,App,Social Media,Mobile,1,9,1,0,0,0.0,N/A
+S12316,U1394,2026-10-25,Web,Email,Tablet,3,222,0,1,0,121.01,Checkout Friction
+S12317,U1656,2026-10-25,Web,Email,Desktop,5,244,0,1,1,305.09,Completed
+S12318,U2052,2026-10-25,Web,Social Media,Mobile,4,207,0,0,0,0.0,N/A
+S12319,U1168,2026-10-25,Web,Email,Desktop,3,175,0,0,0,0.0,N/A
+S12320,U1196,2026-10-25,Web,Organic Search,Tablet,5,383,0,1,0,138.93,Payment Declined
+S12321,U1342,2026-10-25,App,Organic Search,Mobile,3,162,0,1,0,307.76,Payment Declined
+S12322,U2101,2026-10-25,App,Organic Search,Mobile,1,26,1,0,0,0.0,N/A
+S12323,U2092,2026-10-25,Web,Paid Search,Desktop,6,282,0,0,0,0.0,N/A
+S12324,U1015,2026-10-25,Web,Paid Search,Mobile,3,140,0,1,0,176.77,Checkout Friction
+S12325,U1134,2026-10-25,App,Paid Search,Mobile,1,10,1,0,0,0.0,N/A
+S12326,U1431,2026-10-25,App,Organic Search,Mobile,4,178,0,1,0,168.84,High Shipping Cost
+S12327,U1436,2026-10-25,App,Direct,Mobile,4,262,0,0,0,0.0,N/A
+S12328,U1868,2026-10-25,Web,Organic Search,Mobile,8,410,0,0,0,0.0,N/A
+S12329,U1212,2026-10-25,App,Organic Search,Mobile,4,260,0,0,0,0.0,N/A
+S12330,U1421,2026-10-25,Web,Paid Search,Mobile,9,634,0,0,0,0.0,N/A
+S12331,U2101,2026-10-25,Web,Social Media,Desktop,1,19,1,0,0,0.0,N/A
+S12332,U1891,2026-10-25,Web,Direct,Mobile,5,139,0,1,0,147.18,Price Comparison
+S12333,U1147,2026-10-25,Web,Direct,Tablet,1,28,1,0,0,0.0,N/A
+S12334,U1314,2026-10-25,App,Organic Search,Mobile,5,182,0,1,1,206.43,Completed
+S12335,U1048,2026-10-25,Web,Paid Search,Desktop,8,682,0,0,0,0.0,N/A
+S12336,U1940,2026-10-25,Web,Organic Search,Desktop,9,464,0,1,0,64.04,High Shipping Cost
+S12337,U1679,2026-10-25,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S12338,U1077,2026-10-25,Web,Paid Search,Desktop,5,439,0,0,0,0.0,N/A
+S12339,U1179,2026-10-25,Web,Organic Search,Mobile,3,112,0,0,0,0.0,N/A
+S12340,U1150,2026-10-25,Web,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S12341,U1111,2026-10-25,App,Email,Tablet,15,615,0,1,0,308.37,Payment Declined
+S12342,U1364,2026-10-26,Web,Email,Desktop,4,208,0,1,0,318.53,Checkout Friction
+S12343,U1515,2026-10-26,Web,Paid Search,Mobile,5,208,0,1,0,107.05,High Shipping Cost
+S12344,U2142,2026-10-26,Web,Organic Search,Desktop,3,194,0,1,0,373.25,Just Browsing
+S12345,U1144,2026-10-26,App,Organic Search,Mobile,4,133,0,0,0,0.0,N/A
+S12346,U2177,2026-10-26,App,Paid Search,Mobile,4,237,0,1,0,257.8,High Shipping Cost
+S12347,U1466,2026-10-26,App,Email,Mobile,4,142,0,1,1,382.47,Completed
+S12348,U1529,2026-10-26,Web,Organic Search,Desktop,4,281,0,0,0,0.0,N/A
+S12349,U1834,2026-10-26,Web,Social Media,Mobile,2,170,0,0,0,0.0,N/A
+S12350,U1794,2026-10-26,Web,Organic Search,Tablet,1,17,1,0,0,0.0,N/A
+S12351,U1923,2026-10-26,App,Referral,Mobile,8,513,0,1,0,225.38,High Shipping Cost
+S12352,U1828,2026-10-26,App,Paid Search,Mobile,2,99,0,0,0,0.0,N/A
+S12353,U1886,2026-10-26,Web,Social Media,Desktop,1,12,1,0,0,0.0,N/A
+S12354,U1647,2026-10-26,App,Paid Search,Mobile,3,190,0,0,0,0.0,N/A
+S12355,U1034,2026-10-26,App,Direct,Mobile,1,28,1,0,0,0.0,N/A
+S12356,U1797,2026-10-26,Web,Organic Search,Mobile,5,290,0,1,0,409.87,Checkout Friction
+S12357,U1242,2026-10-26,App,Organic Search,Tablet,1,6,1,0,0,0.0,N/A
+S12358,U2095,2026-10-26,Web,Email,Tablet,7,515,0,1,0,365.5,High Shipping Cost
+S12359,U1012,2026-10-26,Web,Email,Desktop,3,242,0,1,0,67.94,Price Comparison
+S12360,U1129,2026-10-26,Web,Email,Mobile,1,13,1,0,0,0.0,N/A
+S12361,U2199,2026-10-26,Web,Direct,Mobile,1,20,1,0,0,0.0,N/A
+S12362,U1093,2026-10-26,Web,Social Media,Desktop,1,25,1,0,0,0.0,N/A
+S12363,U1148,2026-10-26,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S12364,U1732,2026-10-26,Web,Paid Search,Mobile,1,25,1,0,0,0.0,N/A
+S12365,U2029,2026-10-26,Web,Organic Search,Desktop,1,9,1,0,0,0.0,N/A
+S12366,U1217,2026-10-26,Web,Direct,Desktop,1,16,1,0,0,0.0,N/A
+S12367,U1593,2026-10-26,Web,Paid Search,Desktop,7,583,0,0,0,0.0,N/A
+S12368,U1617,2026-10-26,Web,Organic Search,Mobile,1,20,1,0,0,0.0,N/A
+S12369,U1177,2026-10-26,Web,Direct,Desktop,4,307,0,0,0,0.0,N/A
+S12370,U1576,2026-10-26,App,Social Media,Tablet,9,422,0,0,0,0.0,N/A
+S12371,U1896,2026-10-26,App,Paid Search,Mobile,7,592,0,1,1,145.96,Completed
+S12372,U1781,2026-10-26,App,Organic Search,Mobile,11,563,0,1,1,247.5,Completed
+S12373,U1809,2026-10-26,App,Organic Search,Mobile,1,16,1,0,0,0.0,N/A
+S12374,U1063,2026-10-27,Web,Organic Search,Mobile,1,17,1,0,0,0.0,N/A
+S12375,U1970,2026-10-27,App,Organic Search,Mobile,6,479,0,0,0,0.0,N/A
+S12376,U1320,2026-10-27,Web,Direct,Desktop,8,245,0,1,0,308.09,High Shipping Cost
+S12377,U2092,2026-10-27,Web,Direct,Mobile,1,14,1,0,0,0.0,N/A
+S12378,U1450,2026-10-27,App,Direct,Mobile,5,275,0,0,0,0.0,N/A
+S12379,U1279,2026-10-27,Web,Paid Search,Mobile,7,565,0,0,0,0.0,N/A
+S12380,U1800,2026-10-27,App,Social Media,Mobile,1,12,1,0,0,0.0,N/A
+S12381,U2117,2026-10-27,App,Organic Search,Mobile,1,11,1,0,0,0.0,N/A
+S12382,U1604,2026-10-27,App,Paid Search,Mobile,1,27,1,0,0,0.0,N/A
+S12383,U1295,2026-10-27,App,Social Media,Tablet,1,27,1,0,0,0.0,N/A
+S12384,U1610,2026-10-27,Web,Organic Search,Mobile,5,169,0,0,0,0.0,N/A
+S12385,U1764,2026-10-27,Web,Organic Search,Mobile,6,366,0,1,0,264.65,High Shipping Cost
+S12386,U1022,2026-10-27,Web,Email,Desktop,1,24,1,0,0,0.0,N/A
+S12387,U2133,2026-10-27,Web,Paid Search,Desktop,1,21,1,0,0,0.0,N/A
+S12388,U2136,2026-10-27,Web,Direct,Tablet,2,88,0,0,0,0.0,N/A
+S12389,U1289,2026-10-27,App,Organic Search,Mobile,8,277,0,0,0,0.0,N/A
+S12390,U1252,2026-10-27,App,Direct,Mobile,3,240,0,0,0,0.0,N/A
+S12391,U1085,2026-10-27,Web,Organic Search,Mobile,3,195,0,0,0,0.0,N/A
+S12392,U1010,2026-10-27,Web,Organic Search,Desktop,5,271,0,0,0,0.0,N/A
+S12393,U2172,2026-10-27,Web,Direct,Mobile,9,603,0,0,0,0.0,N/A
+S12394,U1807,2026-10-27,Web,Organic Search,Mobile,5,179,0,0,0,0.0,N/A
+S12395,U2100,2026-10-27,App,Paid Search,Mobile,5,390,0,0,0,0.0,N/A
+S12396,U2121,2026-10-27,Web,Organic Search,Desktop,11,882,0,0,0,0.0,N/A
+S12397,U1174,2026-10-27,Web,Organic Search,Desktop,1,14,1,0,0,0.0,N/A
+S12398,U1624,2026-10-27,Web,Organic Search,Mobile,7,421,0,1,0,292.68,Price Comparison
+S12399,U1430,2026-10-27,App,Organic Search,Mobile,1,27,1,0,0,0.0,N/A
+S12400,U1704,2026-10-28,App,Email,Mobile,8,296,0,0,0,0.0,N/A
+S12401,U1433,2026-10-28,Web,Organic Search,Desktop,12,988,0,0,0,0.0,N/A
+S12402,U1845,2026-10-28,Web,Paid Search,Mobile,4,149,0,0,0,0.0,N/A
+S12403,U2049,2026-10-28,Web,Organic Search,Mobile,11,369,0,0,0,0.0,N/A
+S12404,U1291,2026-10-28,Web,Organic Search,Desktop,1,21,1,0,0,0.0,N/A
+S12405,U1329,2026-10-28,App,Email,Mobile,7,468,0,0,0,0.0,N/A
+S12406,U1376,2026-10-28,Web,Organic Search,Desktop,6,386,0,0,0,0.0,N/A
+S12407,U1452,2026-10-28,Web,Referral,Mobile,5,315,0,0,0,0.0,N/A
+S12408,U1517,2026-10-28,Web,Organic Search,Tablet,11,406,0,0,0,0.0,N/A
+S12409,U1397,2026-10-28,App,Social Media,Mobile,5,199,0,0,0,0.0,N/A
+S12410,U1234,2026-10-28,Web,Paid Search,Mobile,13,625,0,1,0,372.81,Checkout Friction
+S12411,U1371,2026-10-28,App,Email,Mobile,8,268,0,0,0,0.0,N/A
+S12412,U2161,2026-10-28,Web,Paid Search,Desktop,1,20,1,0,0,0.0,N/A
+S12413,U1111,2026-10-28,Web,Paid Search,Desktop,12,936,0,0,0,0.0,N/A
+S12414,U2124,2026-10-28,Web,Organic Search,Mobile,1,13,1,0,0,0.0,N/A
+S12415,U1944,2026-10-28,Web,Organic Search,Desktop,1,16,1,0,0,0.0,N/A
+S12416,U2125,2026-10-28,App,Email,Mobile,1,11,1,0,0,0.0,N/A
+S12417,U1149,2026-10-28,Web,Paid Search,Desktop,1,8,1,0,0,0.0,N/A
+S12418,U1595,2026-10-28,Web,Paid Search,Desktop,1,11,1,0,0,0.0,N/A
+S12419,U1137,2026-10-28,Web,Social Media,Desktop,4,321,0,0,0,0.0,N/A
+S12420,U1513,2026-10-28,Web,Paid Search,Mobile,6,273,0,0,0,0.0,N/A
+S12421,U1201,2026-10-28,Web,Email,Desktop,5,396,0,1,0,330.33,Payment Declined
+S12422,U1404,2026-10-28,Web,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S12423,U2189,2026-10-28,App,Direct,Mobile,6,491,0,0,0,0.0,N/A
+S12424,U1997,2026-10-29,Web,Email,Desktop,4,141,0,0,0,0.0,N/A
+S12425,U1677,2026-10-29,Web,Organic Search,Desktop,9,646,0,1,1,89.5,Completed
+S12426,U1731,2026-10-29,App,Organic Search,Mobile,1,10,1,0,0,0.0,N/A
+S12427,U1262,2026-10-29,Web,Paid Search,Desktop,7,210,0,0,0,0.0,N/A
+S12428,U1480,2026-10-29,App,Organic Search,Mobile,2,83,0,1,1,367.68,Completed
+S12429,U1204,2026-10-29,Web,Social Media,Mobile,1,5,1,0,0,0.0,N/A
+S12430,U1583,2026-10-29,App,Email,Mobile,5,272,0,1,1,175.3,Completed
+S12431,U1142,2026-10-29,Web,Paid Search,Desktop,1,9,1,0,0,0.0,N/A
+S12432,U1396,2026-10-29,App,Paid Search,Mobile,9,621,0,1,0,323.86,High Shipping Cost
+S12433,U1650,2026-10-29,App,Referral,Mobile,6,415,0,0,0,0.0,N/A
+S12434,U1995,2026-10-29,Web,Paid Search,Desktop,1,10,1,0,0,0.0,N/A
+S12435,U1922,2026-10-29,App,Paid Search,Mobile,1,6,1,0,0,0.0,N/A
+S12436,U1672,2026-10-29,Web,Paid Search,Mobile,20,1075,0,1,0,69.24,Checkout Friction
+S12437,U1626,2026-10-29,Web,Email,Desktop,1,17,1,0,0,0.0,N/A
+S12438,U2196,2026-10-29,Web,Direct,Desktop,3,243,0,0,0,0.0,N/A
+S12439,U1312,2026-10-29,Web,Social Media,Desktop,4,321,0,0,0,0.0,N/A
+S12440,U2158,2026-10-29,Web,Social Media,Desktop,6,293,0,0,0,0.0,N/A
+S12441,U2160,2026-10-29,Web,Paid Search,Mobile,1,24,1,0,0,0.0,N/A
+S12442,U1746,2026-10-29,Web,Paid Search,Desktop,13,766,0,0,0,0.0,N/A
+S12443,U1647,2026-10-29,App,Social Media,Mobile,1,24,1,0,0,0.0,N/A
+S12444,U1877,2026-10-29,App,Paid Search,Mobile,6,186,0,0,0,0.0,N/A
+S12445,U1345,2026-10-29,Web,Social Media,Desktop,1,4,1,0,0,0.0,N/A
+S12446,U1009,2026-10-29,Web,Email,Mobile,1,8,1,0,0,0.0,N/A
+S12447,U1641,2026-10-29,Web,Direct,Mobile,1,19,1,0,0,0.0,N/A
+S12448,U1504,2026-10-29,Web,Social Media,Desktop,8,287,0,0,0,0.0,N/A
+S12449,U1453,2026-10-29,Web,Social Media,Mobile,7,507,0,1,0,188.88,Checkout Friction
+S12450,U1893,2026-10-29,Web,Social Media,Desktop,1,20,1,0,0,0.0,N/A
+S12451,U1566,2026-10-29,Web,Paid Search,Mobile,4,304,0,0,0,0.0,N/A
+S12452,U1736,2026-10-30,App,Organic Search,Mobile,6,475,0,1,0,105.61,Just Browsing
+S12453,U1275,2026-10-30,Web,Paid Search,Desktop,6,499,0,0,0,0.0,N/A
+S12454,U1679,2026-10-30,Web,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S12455,U1982,2026-10-30,Web,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S12456,U1947,2026-10-30,Web,Social Media,Tablet,1,8,1,0,0,0.0,N/A
+S12457,U1912,2026-10-30,Web,Paid Search,Mobile,9,307,0,1,0,261.41,Just Browsing
+S12458,U1734,2026-10-30,App,Direct,Mobile,1,4,1,0,0,0.0,N/A
+S12459,U1625,2026-10-30,Web,Organic Search,Desktop,1,11,1,0,0,0.0,N/A
+S12460,U1997,2026-10-30,Web,Social Media,Desktop,1,6,1,0,0,0.0,N/A
+S12461,U2129,2026-10-30,App,Paid Search,Mobile,1,19,1,0,0,0.0,N/A
+S12462,U1222,2026-10-30,App,Organic Search,Mobile,6,355,0,0,0,0.0,N/A
+S12463,U1359,2026-10-30,App,Organic Search,Tablet,3,268,0,1,1,213.12,Completed
+S12464,U1167,2026-10-30,Web,Social Media,Desktop,1,14,1,0,0,0.0,N/A
+S12465,U1574,2026-10-30,App,Paid Search,Mobile,7,395,0,0,0,0.0,N/A
+S12466,U1286,2026-10-30,Web,Organic Search,Desktop,1,19,1,0,0,0.0,N/A
+S12467,U2103,2026-10-30,Web,Referral,Mobile,5,441,0,1,0,111.63,High Shipping Cost
+S12468,U1402,2026-10-30,Web,Direct,Mobile,6,254,0,0,0,0.0,N/A
+S12469,U1539,2026-10-30,Web,Email,Mobile,6,312,0,1,0,114.36,High Shipping Cost
+S12470,U1156,2026-10-30,Web,Paid Search,Desktop,5,269,0,0,0,0.0,N/A
+S12471,U1154,2026-10-30,Web,Paid Search,Mobile,8,530,0,0,0,0.0,N/A
+S12472,U1038,2026-10-30,App,Email,Mobile,1,17,1,0,0,0.0,N/A
+S12473,U2038,2026-10-30,App,Paid Search,Mobile,5,217,0,0,0,0.0,N/A
+S12474,U1063,2026-10-30,App,Direct,Mobile,6,471,0,0,0,0.0,N/A
+S12475,U2191,2026-10-31,Web,Organic Search,Desktop,4,149,0,1,1,38.48,Completed
+S12476,U2185,2026-10-31,App,Paid Search,Mobile,1,14,1,0,0,0.0,N/A
+S12477,U1829,2026-10-31,Web,Organic Search,Mobile,1,19,1,0,0,0.0,N/A
+S12478,U1435,2026-10-31,App,Organic Search,Mobile,3,153,0,0,0,0.0,N/A
+S12479,U1075,2026-10-31,Web,Organic Search,Mobile,8,538,0,0,0,0.0,N/A
+S12480,U2129,2026-10-31,App,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S12481,U1533,2026-10-31,Web,Referral,Desktop,1,18,1,0,0,0.0,N/A
+S12482,U2113,2026-10-31,App,Organic Search,Mobile,1,12,1,0,0,0.0,N/A
+S12483,U2105,2026-10-31,App,Direct,Mobile,13,812,0,1,0,377.55,Payment Declined
+S12484,U1966,2026-10-31,Web,Social Media,Desktop,4,264,0,0,0,0.0,N/A
+S12485,U1304,2026-10-31,Web,Paid Search,Desktop,1,14,1,0,0,0.0,N/A
+S12486,U1749,2026-10-31,App,Organic Search,Mobile,9,403,0,0,0,0.0,N/A
+S12487,U1803,2026-10-31,Web,Direct,Desktop,4,143,0,1,0,114.71,Checkout Friction
+S12488,U1457,2026-10-31,App,Direct,Tablet,1,21,1,0,0,0.0,N/A
+S12489,U1595,2026-10-31,Web,Direct,Mobile,3,121,0,1,1,197.28,Completed
+S12490,U1274,2026-10-31,Web,Social Media,Mobile,1,20,1,0,0,0.0,N/A
+S12491,U1951,2026-10-31,Web,Referral,Desktop,1,20,1,0,0,0.0,N/A
+S12492,U2026,2026-10-31,Web,Direct,Desktop,1,25,1,0,0,0.0,N/A
+S12493,U2045,2026-10-31,App,Paid Search,Mobile,1,4,1,0,0,0.0,N/A
+S12494,U1185,2026-10-31,Web,Direct,Mobile,1,27,1,0,0,0.0,N/A
+S12495,U1812,2026-10-31,Web,Organic Search,Mobile,1,23,1,0,0,0.0,N/A
+S12496,U1745,2026-10-31,Web,Email,Desktop,7,480,0,0,0,0.0,N/A
+S12497,U2028,2026-10-31,Web,Organic Search,Desktop,12,655,0,1,0,399.13,Price Comparison
+S12498,U1021,2026-10-31,App,Paid Search,Mobile,4,139,0,0,0,0.0,N/A
+S12499,U1489,2026-10-31,App,Social Media,Mobile,11,478,0,0,0,0.0,N/A
+S12500,U1339,2026-10-31,Web,Direct,Mobile,5,282,0,1,1,403.83,Completed
